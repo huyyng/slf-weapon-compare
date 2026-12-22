@@ -1,0 +1,438 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kho Tư Liệu 3D Donghua — Vũ Khí, Pháp Bảo & Chiến Giáp (Đợt 1)</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --card: #131a2e;
+    --border: #24304f;
+    --text: #e8eefc;
+    --muted: #8fa0c4;
+    --gold: #f5c84c;
+    --cyan: #4fd1ff;
+    --ok: #3ad29f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(11, 16, 32, 0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 20px;
+  }
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  h1 { margin: 0; font-size: 18px; color: var(--gold); }
+  .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    background: #1a2440;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .tab {
+    background: #161f38;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 12.5px;
+  }
+  .tab.active {
+    background: #233055;
+    border-color: var(--gold);
+    color: var(--gold);
+    font-weight: 600;
+  }
+  select {
+    background: #161f38;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12.5px;
+  }
+  main {
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 20px 20px 60px;
+  }
+  .section {
+    margin-bottom: 36px;
+  }
+  .sec-title {
+    font-size: 18px;
+    color: var(--gold);
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(245, 200, 76, 0.25);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.12s, border-color 0.12s;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--cyan); }
+  .img-wrap {
+    aspect-ratio: 16 / 10;
+    background: #0a0f1d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .no-img {
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+    padding: 16px;
+  }
+  .body {
+    padding: 12px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .cat-badge {
+    align-self: flex-start;
+    background: #1f2e52;
+    color: var(--cyan);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 5px;
+    border: 1px solid rgba(79,209,255,0.25);
+  }
+  .name { font-size: 15px; font-weight: 700; color: var(--text); }
+  .desc { font-size: 12.5px; color: var(--muted); flex: 1; }
+  .foot {
+    padding: 8px 12px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+  }
+  .foot a { color: var(--cyan); text-decoration: none; }
+  .foot a:hover { text-decoration: underline; }
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 18, 0.94);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    max-width: 92vw;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .modal img {
+    max-width: 90vw;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .modal-bar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 14px;
+  }
+  .modal-bar button {
+    background: #1a2440;
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>⚔️ Kho Tư Liệu 3D Donghua — Vũ Khí, Pháp Bảo & Chiến Giáp (Nguồn Wiki Chính Thức)</h1>
+    <div class="nav-links">
+      <a class="nav-link" href="/">← 154 Model Studio</a>
+      <a class="nav-link" href="/picker.html">Bộ Duyệt 52 Bộ</a>
+    </div>
+  </div>
+  <div class="filters">
+    <div id="seriesTabs" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+    <select id="catFilter"><option value="">Tất cả phân loại</option></select>
+  </div>
+</header>
+<main id="main"></main>
+
+<div class="modal-bg" id="modalBg" onclick="if(event.target.id==='modalBg') closeModal()">
+  <div class="modal">
+    <img id="modalImg" src="">
+    <div class="modal-bar">
+      <span id="modalCaption"></span>
+      <button onclick="closeModal()">✕ Đóng</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const ITEMS = [
+    {
+        "id":  1,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Thanh Trúc Phong Vân Kiếm (青竹蜂云剑)",
+        "cat":  "Kiếm/Đao",
+        "tier":  "Pháp bảo bản mệnh → Tiên khí",
+        "desc":  "Bộ 72 thanh phi kiếm bản mảnh màu xanh lục ngọc trong suốt khắc vân đạo sét vàng kim (Tịch Tà Thần Lôi).",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Bamboo_Cloudswarm_Swords",
+        "file":  "images/rmji/rmji_01.png"
+    },
+    {
+        "id":  3,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Lục Hoàng Kiếm (绿煌剑)",
+        "cat":  "Kiếm/Đao",
+        "tier":  "Pháp bảo",
+        "desc":  "Thanh kiếm sắc bén màu xanh lục ngọc ánh hoàng kim, sống kiếm thanh thoát tỏa lục quang.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Green_Brilliance_Sword",
+        "file":  "images/rmji/rmji_03.png"
+    },
+    {
+        "id":  10,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Chưởng Thiên Bình (掌天瓶)",
+        "cat":  "Đỉnh/Lô/Bình",
+        "tier":  "Chí Bảo Hỗn Độn",
+        "desc":  "Bình nhỏ vừa lòng bàn tay màu xanh lục bảo đậm, chạm nổi hoa văn chiếc lá xanh đen tinh xảo.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Mysterious_Small_Bottle",
+        "file":  "images/rmji/rmji_10.png"
+    },
+    {
+        "id":  11,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Hư Thiên Đỉnh (虚天鼎)",
+        "cat":  "Đỉnh/Lô/Bình",
+        "tier":  "Thông Thiên Linh Bảo",
+        "desc":  "Đỉnh đồng cổ đáy phẳng 3 chân 2 tai, nắp khắc sơn thủy cổ thú; gặp Càn Lam Băng Diễm hóa xanh lam.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Heaven-Void_Cauldron",
+        "file":  "images/rmji/rmji_11.png"
+    },
+    {
+        "id":  14,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Thất Tinh Cương Bình (七星钢瓶)",
+        "cat":  "Đỉnh/Lô/Bình",
+        "tier":  "Pháp khí / Pháp bảo",
+        "desc":  "Bình kim loại bạc xám dáng tròn thuôn, thân bình khảm 7 điểm sáng chòm sao Thất Tinh.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Seven_Star_Silver_Phial",
+        "file":  "images/rmji/rmji_14.png"
+    },
+    {
+        "id":  18,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Huyễn Hồn Chung (幻魂钟)",
+        "cat":  "Chuông/Linh",
+        "tier":  "Pháp bảo phòng ngự",
+        "desc":  "Chuông pháp bảo chạm phù văn mê hoặc thần hồn, màu kim loại tối ánh tím/vàng.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Illusion_Soul_Bell",
+        "file":  "images/rmji/rmji_18.png"
+    },
+    {
+        "id":  23,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Phong Lôi Sí (风雷翅)",
+        "cat":  "Khiên/Giáp/Cánh",
+        "tier":  "Thông Thiên Linh Bảo",
+        "desc":  "Đôi cánh đeo lưng cốt bạc hóa pha lê trong suốt ánh xanh lam, sương cầu vồng và tia sét bạc.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Thunderstorm_Wings",
+        "file":  "images/rmji/rmji_23.png"
+    },
+    {
+        "id":  27,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Tị Hỏa Thánh Y (避火圣衣)",
+        "cat":  "Khiên/Giáp/Cánh",
+        "tier":  "Pháp bảo phòng ngự",
+        "desc":  "Chiến y/áo choàng lụa tiên dệt vân hỏa và phù văn hộ thân màu đỏ cam/trắng bạc.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Fire-Repelling_Sacred_Garment",
+        "file":  "images/rmji/rmji_27.png"
+    },
+    {
+        "id":  30,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Hắc Nhật Kính (黑日镜)",
+        "cat":  "Vòng/Châu/Gương",
+        "tier":  "Pháp bảo phòng ngự",
+        "desc":  "Gương đồng cổ mặt gương đen tuyền như nhật thực, khung tròn chạm tia nắng đen ánh vàng kim.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Black_Sun_Mirror",
+        "file":  "images/rmji/rmji_30.png"
+    },
+    {
+        "id":  35,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Xích Nhật Tán (赤日伞)",
+        "cat":  "Pháp bảo dị hình",
+        "tier":  "Tiên khí phòng ngự",
+        "desc":  "Ô pháp bảo tán tròn màu đỏ rực như mặt trời, nan ô kim loại vàng chạm hoa văn nhật luân.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Red_Sun_Umbrella",
+        "file":  "images/rmji/rmji_35.png"
+    },
+    {
+        "id":  38,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Ngự Phong Xa (御风车)",
+        "cat":  "Pháp bảo dị hình",
+        "tier":  "Cổ bảo phi hành",
+        "desc":  "Chiến xa bay cổ điển bằng linh mộc \u0026 đồng cổ chạm phong văn uốn lượn, tạo luồng gió xanh.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Wind-Riding_Chariot",
+        "file":  "images/rmji/rmji_38.png"
+    }
+]
+;
+let activeSeries = 'all';
+
+// Populate categories
+const cats = [...new Set(ITEMS.map(x => x.cat))];
+const cf = document.getElementById('catFilter');
+cats.forEach(c => {
+  const o = document.createElement('option');
+  o.value = c;
+  o.textContent = c;
+  cf.appendChild(o);
+});
+
+const seriesOrder = [];
+const seriesMap = new Map();
+ITEMS.forEach(x => {
+  if (!seriesMap.has(x.sid)) {
+    seriesMap.set(x.sid, x.series);
+    seriesOrder.push(x.sid);
+  }
+});
+
+function renderTabs() {
+  const okCount = ITEMS.filter(x => x.file).length;
+  const tabs = [{ id: 'all', label: `Tất cả (${okCount}/${ITEMS.length} có ảnh)` }].concat(
+    seriesOrder.map(sid => {
+      const cnt = ITEMS.filter(x => x.sid === sid).length;
+      return { id: sid, label: `${seriesMap.get(sid).split('(')[0].trim()} (${cnt})` };
+    })
+  );
+  document.getElementById('seriesTabs').innerHTML = tabs.map(t =>
+    `<button class="tab ${activeSeries===t.id?'active':''}" onclick="setSeries('${t.id}')">${t.label}</button>`
+  ).join('');
+}
+
+function setSeries(id) {
+  activeSeries = id;
+  renderTabs();
+  render();
+}
+
+function render() {
+  const cat = cf.value;
+  const sids = activeSeries === 'all' ? seriesOrder : [activeSeries];
+  document.getElementById('main').innerHTML = sids.map(sid => {
+    const list = ITEMS.filter(x => x.sid === sid && (!cat || x.cat === cat));
+    if (!list.length) return '';
+    return `
+      <section class="section">
+        <h2 class="sec-title">${seriesMap.get(sid)} — ${list.length} mục</h2>
+        <div class="grid">
+          ${list.map(it => `
+            <div class="card">
+              <div class="img-wrap" onclick="${it.file ? `openModal('${it.file}', '${it.name.replace(/'/g,"\\'")}')` : `window.open('${it.wikiUrl}','_blank')`}">
+                ${it.file ? `<img src="${it.file}" loading="lazy" alt="${it.name}">` : `<div class="no-img">Trang Wiki chưa có ảnh đại diện<br>Bấm để mở Gallery Wiki</div>`}
+              </div>
+              <div class="body">
+                <span class="cat-badge">${it.cat}</span>
+                <div class="name">${it.name}</div>
+                <div class="desc">${it.desc}</div>
+              </div>
+              <div class="foot">
+                <a href="${it.wikiUrl}" target="_blank" rel="noopener">Mở Wiki Fandom →</a>
+                <a href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(it.name + ' ' + it.series.split('(')[0])}" target="_blank" rel="noopener">Google Images</a>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    `;
+  }).join('');
+}
+
+function openModal(src, cap) {
+  document.getElementById('modalImg').src = src;
+  document.getElementById('modalCaption').textContent = cap;
+  document.getElementById('modalBg').classList.add('open');
+}
+function closeModal() { document.getElementById('modalBg').classList.remove('open'); }
+cf.onchange = render;
+window.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+renderTabs();
+render();
+</script>
+</body>
+</html>

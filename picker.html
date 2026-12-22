@@ -218,9 +218,14 @@
       </div>
     </div>
     <div class="search-bar">
-      <input type="text" id="queryInput" placeholder="Từ khóa tìm ảnh (tiếng Trung + 动画)...">
-      <input type="text" id="labelInput" placeholder="Tên vũ khí/giáp sẽ lưu (VD: Hắc Thần Sáo Trang)" style="max-width:280px;">
-      <button id="searchBtn">🔍 Tìm 20 ảnh</button>
+      <input type="text" id="queryInput" placeholder="Từ khóa tìm ảnh...">
+      <input type="text" id="labelInput" placeholder="Tên vũ khí/giáp sẽ lưu (VD: Hắc Thần Sáo Trang)" style="max-width:260px;">
+      <button id="googleBtn" style="border-color:var(--cyan);color:var(--cyan);">🌐 Mở Google Images</button>
+      <button id="searchBtn">🔍 Tìm Bing</button>
+    </div>
+    <div id="pasteZone" style="margin:8px 0;padding:10px 14px;border:2px dashed var(--cyan);border-radius:10px;background:rgba(79,209,255,0.06);font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+      <span>📋 <b>Dán nhanh từ Google Images:</b> Chuột phải ảnh trên Google → <i>Copy image</i> (hoặc <i>Copy image address</i>) → bấm <b>Ctrl+V</b> ở bất kỳ đâu trên trang này để lưu thẳng vào bộ đang chọn!</span>
+      <span id="pasteStatus" style="color:var(--ok);font-weight:600;"></span>
     </div>
     <div class="presets" id="presets"></div>
   </div>
@@ -293,15 +298,17 @@ const CATALOG = [
 ];
 
 const PRESETS = [
-  ['⚔️ Vũ khí', '动画 武器', 'Vũ khí'],
-  ['🏮 Pháp bảo', '动画 法宝', 'Pháp bảo'],
-  ['🛡️ Chiến giáp / Cơ giáp', '动画 战甲 机甲', 'Chiến giáp / Cơ giáp'],
-  ['🖌️ Cọ / Bút', '动画 笔 武器', 'Bút pháp khí'],
-  ['🔔 Chuông', '动画 钟 法宝', 'Chuông pháp khí'],
-  ['🔨 Chùy / Búa', '动画 锤 武器', 'Chùy / Búa'],
-  ['🪭 Quạt', '动画 扇 武器', 'Quạt pháp khí'],
-  ['🗼 Tháp / Đỉnh', '动画 宝塔 鼎', 'Tháp / Đỉnh'],
-  ['🗡️ Kiếm / Đao', '动画 剑 刀 武器', 'Kiếm / Đao']
+  ['⚔️ Vũ khí (VN)', 'vũ khí hoạt hình 3D', 'Vũ khí', 'vi'],
+  ['🏮 Pháp bảo (VN)', 'pháp bảo hoạt hình 3D', 'Pháp bảo', 'vi'],
+  ['🛡️ Chiến giáp (VN)', 'chiến giáp hoạt hình 3D', 'Chiến giáp', 'vi'],
+  ['⚔️ Vũ khí (TQ)', '动画 武器', 'Vũ khí', 'cn'],
+  ['🏮 Pháp bảo (TQ)', '动画 法宝', 'Pháp bảo', 'cn'],
+  ['🛡️ Chiến giáp (TQ)', '动画 战甲 机甲', 'Chiến giáp / Cơ giáp', 'cn'],
+  ['🖌️ Cọ / Bút', '动画 笔 武器', 'Bút pháp khí', 'cn'],
+  ['🔔 Chuông', '动画 钟 法宝', 'Chuông pháp khí', 'cn'],
+  ['🔨 Chùy / Búa', '动画 锤 武器', 'Chùy / Búa', 'cn'],
+  ['🪭 Quạt', '动画 扇 武器', 'Quạt pháp khí', 'cn'],
+  ['🗼 Tháp / Đỉnh', '动画 宝塔 鼎', 'Tháp / Đỉnh', 'cn']
 ];
 
 let selected = { id: 'tunshi', name: 'Thôn Phệ Tinh Không', cn: '吞噬星空', type: 'Donghua 3D · Cơ Giáp' };
@@ -322,8 +329,8 @@ function renderSidebar() {
 }
 
 function renderPresets() {
-  document.getElementById('presets').innerHTML = PRESETS.map(([btn, suffix, label]) =>
-    `<button class="preset" onclick="runPreset('${suffix}','${label}')">${btn}</button>`
+  document.getElementById('presets').innerHTML = PRESETS.map(([btn, suffix, label, lang]) =>
+    `<button class="preset" onclick="runPreset('${suffix}','${label}','${lang}')">${btn}</button>`
   ).join('');
 }
 
@@ -331,11 +338,12 @@ function selectSeries(id, name, cn, type) {
   selected = { id, name, cn, type };
   document.getElementById('curTitle').textContent = `${name} (${cn})`;
   renderSidebar();
-  runPreset(type.includes('Cơ Giáp') ? '动画 战甲 机甲' : '动画 武器 法宝', type.includes('Cơ Giáp') ? 'Chiến giáp / Cơ giáp' : 'Vũ khí / Pháp bảo');
+  runPreset(type.includes('Cơ Giáp') ? 'chiến giáp hoạt hình 3D' : 'vũ khí pháp bảo hoạt hình 3D', type.includes('Cơ Giáp') ? 'Chiến giáp / Cơ giáp' : 'Vũ khí / Pháp bảo', 'vi');
 }
 
-function runPreset(suffix, label) {
-  document.getElementById('queryInput').value = `${selected.cn} ${suffix}`;
+function runPreset(suffix, label, lang) {
+  const prefix = lang === 'vi' ? selected.name : selected.cn;
+  document.getElementById('queryInput').value = `${prefix} ${suffix}`;
   document.getElementById('labelInput').value = label;
   doSearch();
 }
@@ -404,7 +412,74 @@ async function saveImg(idx, url) {
 
 document.getElementById('filterSeries').oninput = renderSidebar;
 document.getElementById('searchBtn').onclick = doSearch;
+document.getElementById('googleBtn').onclick = () => {
+  const q = document.getElementById('queryInput').value.trim();
+  if (q) window.open(`https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}`, '_blank');
+};
 document.getElementById('queryInput').onkeydown = e => { if (e.key === 'Enter') doSearch(); };
+
+// Ctrl+V paste image or image URL directly from Google Images!
+window.addEventListener('paste', async (e) => {
+  if (document.activeElement && document.activeElement.tagName === 'INPUT') return;
+  const ps = document.getElementById('pasteStatus');
+  const weapon = document.getElementById('labelInput').value.trim() || 'Vũ khí / Pháp bảo';
+  const query = document.getElementById('queryInput').value.trim();
+  const items = e.clipboardData?.items || [];
+  for (const item of items) {
+    if (item.type.startsWith('image/')) {
+      ps.textContent = 'Đang lưu ảnh vừa dán...';
+      const blob = item.getAsFile();
+      const reader = new FileReader();
+      reader.onload = async () => {
+        const r = await fetch('/api/save', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            seriesId: selected.id,
+            seriesName: `${selected.name} (${selected.cn})`,
+            type: selected.type,
+            weapon,
+            query,
+            dataUrl: reader.result,
+            url: ''
+          })
+        });
+        const res = await r.json();
+        if (res.ok) {
+          savedCount++;
+          ps.textContent = `✅ Đã lưu vào ${selected.name}! (Tổng: ${savedCount})`;
+        } else {
+          ps.textContent = '❌ Lưu thất bại';
+        }
+      };
+      reader.readAsDataURL(blob);
+      return;
+    }
+  }
+  const text = e.clipboardData?.getData('text')?.trim();
+  if (text && /^https?:\/\//i.test(text)) {
+    ps.textContent = 'Đang tải ảnh từ link vừa dán...';
+    const r = await fetch('/api/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        seriesId: selected.id,
+        seriesName: `${selected.name} (${selected.cn})`,
+        type: selected.type,
+        weapon,
+        query,
+        url: text
+      })
+    });
+    const res = await r.json();
+    if (res.ok) {
+      savedCount++;
+      ps.textContent = `✅ Đã lưu từ link vào ${selected.name}! (Tổng: ${savedCount})`;
+    } else {
+      ps.textContent = '❌ Không tải được link ảnh này (thử Copy Image thay vì Copy Link)';
+    }
+  }
+});
 
 renderSidebar();
 renderPresets();

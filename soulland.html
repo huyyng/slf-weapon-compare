@@ -1,0 +1,312 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đấu La Đại Lục 1 & 2 — Vũ Khí, Thần Khí & Chiến Giáp 3D</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --card: #131a2e;
+    --border: #24304f;
+    --text: #e8eefc;
+    --muted: #8fa0c4;
+    --gold: #f5c84c;
+    --cyan: #4fd1ff;
+    --ok: #3ad29f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(11, 16, 32, 0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 20px;
+  }
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  h1 { margin: 0; font-size: 18px; color: var(--gold); }
+  .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12.5px;
+    background: #1a2440;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .tab {
+    background: #161f38;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 12.5px;
+  }
+  .tab.active {
+    background: #233055;
+    border-color: var(--gold);
+    color: var(--gold);
+    font-weight: 600;
+  }
+  select {
+    background: #161f38;
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 12.5px;
+  }
+  main {
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 20px 20px 60px;
+  }
+  .section {
+    margin-bottom: 36px;
+  }
+  .sec-title {
+    font-size: 18px;
+    color: var(--gold);
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(245, 200, 76, 0.25);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.12s, border-color 0.12s;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--cyan); }
+  .img-wrap {
+    aspect-ratio: 16 / 10;
+    background: #0a0f1d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .no-img {
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+    padding: 16px;
+  }
+  .body {
+    padding: 12px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .cat-badge {
+    align-self: flex-start;
+    background: #1f2e52;
+    color: var(--cyan);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 5px;
+    border: 1px solid rgba(79,209,255,0.25);
+  }
+  .name { font-size: 15px; font-weight: 700; color: var(--text); }
+  .desc { font-size: 12.5px; color: var(--muted); flex: 1; }
+  .foot {
+    padding: 8px 12px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+  }
+  .foot a { color: var(--cyan); text-decoration: none; }
+  .foot a:hover { text-decoration: underline; }
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 18, 0.94);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    max-width: 92vw;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .modal img {
+    max-width: 90vw;
+    max-height: 78vh;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .modal-bar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 14px;
+  }
+  .modal-bar button {
+    background: #1a2440;
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>⚔️ Kho Tư Liệu 3D Donghua — Vũ Khí, Pháp Bảo & Chiến Giáp (Nguồn Wiki Chính Thức)</h1>
+    <div class="nav-links">
+      <a class="nav-link" href="/">← 154 Model Studio</a>
+      <a class="nav-link" href="/picker.html">Bộ Duyệt 52 Bộ</a>
+    </div>
+  </div>
+  <div class="filters">
+    <div id="seriesTabs" style="display:flex;flex-wrap:wrap;gap:6px;"></div>
+    <select id="catFilter"><option value="">Tất cả phân loại</option></select>
+  </div>
+</header>
+<main id="main"></main>
+
+<div class="modal-bg" id="modalBg" onclick="if(event.target.id==='modalBg') closeModal()">
+  <div class="modal">
+    <img id="modalImg" src="">
+    <div class="modal-bar">
+      <span id="modalCaption"></span>
+      <button onclick="closeModal()">✕ Đóng</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const ITEMS = [{"id":1,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Hạo Thiên Chùy (昊天锤)","cat":"Chùy/Búa","desc":"Đường Hạo, Đường Tam (ĐL1) — Cự chùy đen tuyền bằng kim loại nặng, chạm hoa văn đỏ thẫm/vàng kim phát sáng, tỏa lôi điện đỏ đen.","wikiUrl":"https://soulland.fandom.com/wiki/Clear_Sky_Hammer","file":"images/soulland/sl_01.jpeg"},{"id":2,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Tu La Ma Kiếm (修罗魔剑)","cat":"Kiếm/Đao","desc":"Đường Tam (ĐL1) — Đại kiếm thần khí dài \u003e2m, lưỡi đỏ huyết thẫm pha đen tuyền, chắn kiếm cánh ác ma sắc nhọn.","wikiUrl":"https://soulland.fandom.com/wiki/Asura_Demon_Sword","file":""},{"id":3,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Thiên Sứ Thánh Kiếm (天使圣剑)","cat":"Kiếm/Đao","desc":"Thiên Nhận Tuyết (ĐL1) — Trường kiếm vàng kim chói lòa, chắn kiếm đôi cánh thiên sứ ôm bảo thạch rực sáng.","wikiUrl":"https://soulland.fandom.com/wiki/Angelic_Sacred_Sword","file":"images/soulland/sl_03.jpg"},{"id":4,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Thất Sát Kiếm (七杀剑)","cat":"Kiếm/Đao","desc":"Trần Tâm (ĐL1) — Trường kiếm cổ điển thanh mảnh màu trắng bạc ánh xanh lam lạnh lẽo.","wikiUrl":"https://soulland.fandom.com/wiki/Seven_Kill_Sword","file":"images/soulland/sl_04.jpg"},{"id":5,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Thất Tinh Kiếm (七星剑)","cat":"Kiếm/Đao","desc":"Lý Úc Tùng (ĐL1) — Trường kiếm thép bạc khảm 7 viên tinh thạch xếp theo chòm Bắc Đẩu.","wikiUrl":"https://soulland.fandom.com/wiki/Seven_Star_Sword","file":"images/soulland/sl_05.jpeg"},{"id":6,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Phệ Linh Khắc Đao (噬灵刻刀)","cat":"Kiếm/Đao","desc":"Hoắc Vũ Hạo (ĐL2) — Đoản đao điêu khắc nhỏ gọn màu đen ánh lục đậm ma mị, sống đao chạm phù văn cổ.","wikiUrl":"https://soulland.fandom.com/wiki/Spirit_Devouring_Engraving_Knife","file":""},{"id":7,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Bạch Hổ Chủy Thủ (白虎匕)","cat":"Kiếm/Đao","desc":"Hoắc Vũ Hạo (ĐL2) — Dao găm dài ~30cm, lưỡi thép trắng vân hổ, chuôi bạc khắc đầu bạch hổ.","wikiUrl":"https://soulland.fandom.com/wiki/White_Tiger_Dagger","file":"images/soulland/sl_07.png"},{"id":8,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Hải Thần Tam Xoa Kích (海神三叉戟)","cat":"Thương/Kích/Côn","desc":"Đường Tam (ĐL1) — Đinh ba khổng lồ vàng kim, ba mũi uốn lượn như sóng biển, cổ kích khảm Hải Thần Chi Tâm xanh dương.","wikiUrl":"https://soulland.fandom.com/wiki/Sea_God%27s_Trident","file":""},{"id":9,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Phá Hồn Thương (破魂枪)","cat":"Thương/Kích/Côn","desc":"Dương Vô Địch (ĐL1) — Trường thương dài \u003e3m màu đen ánh tím sẫm, mũi mảnh có ngạnh phụ, thân chạm gân xoắn ốc.","wikiUrl":"https://soulland.fandom.com/wiki/Soul-Breaking_Spear","file":""},{"id":10,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Bàn Long Côn (盘龙棍)","cat":"Thương/Kích/Côn","desc":"Thiên Quân \u0026 Hàng Ma (ĐL1) — Trường côn vàng đồng chạm nổi cự long quấn quanh từ đầu đến đuôi.","wikiUrl":"https://soulland.fandom.com/wiki/Coiling_Dragon_Staff","file":"images/soulland/sl_10.jpeg"},{"id":11,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Bát Chu Mâu (八蛛矛)","cat":"Thương/Kích/Côn","desc":"Đường Tam (ĐL1) — 8 chân nhện ngoại phụ cốt sau lưng, tím đen độc tố tiến hóa thành vàng kim pha lam pha lê.","wikiUrl":"https://soulland.fandom.com/wiki/Eight_Spider_Lances","file":"images/soulland/sl_11.jpg"},{"id":12,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Hoàng Kim Long Thương (黄金龙枪)","cat":"Thương/Kích/Côn","desc":"Vương Thu Nhi / Vũ Hạo (ĐL2) — Trường thương vàng kim sáng rực mang hoa văn vảy rồng hoàng kim.","wikiUrl":"https://soulland.fandom.com/wiki/Golden_Dragon_Spear","file":"images/soulland/sl_12.jpeg"},{"id":13,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Xà Mâu (蛇矛)","cat":"Thương/Kích/Côn","desc":"Xà Mâu Đấu La (ĐL1) — Trường mâu uốn lượn hình thân rắn màu tím sẫm pha bạc, mũi chẻ đôi như lưỡi rắn.","wikiUrl":"https://soulland.fandom.com/wiki/Serpent_Spear","file":""},{"id":14,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Thất Bảo Lưu Ly Tháp (七宝琉璃塔)","cat":"Tháp/Pháp bảo","desc":"Ninh Phong Trí, Vinh Vinh (ĐL1) — Bảo tháp 7 tầng pha lê trong suốt đa sắc (vàng, lam, tím, ngọc), mái cong phát sáng.","wikiUrl":"https://soulland.fandom.com/wiki/Seven_Treasure_Glazed_Tile_Pagoda","file":"images/soulland/sl_14.png"},{"id":15,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Cửu Bảo Lưu Ly Tháp (九宝琉璃塔)","cat":"Tháp/Pháp bảo","desc":"Ninh Vinh Vinh (ĐL1) — Bản tiến hóa 9 tầng cao thanh thoát, pha lê chín màu lấp lánh cầu vồng.","wikiUrl":"https://soulland.fandom.com/wiki/Nine_Treasure_Glazed_Tile_Pagoda","file":"images/soulland/sl_15.png"},{"id":16,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Hải Thần Chi Tâm (海神之心)","cat":"Tháp/Pháp bảo","desc":"Đường Tam (ĐL1) — Tinh thể trái tim/kim cương màu xanh lam đại dương trong suốt phát gợn sóng nước.","wikiUrl":"https://soulland.fandom.com/wiki/Sea_God%27s_Heart","file":"images/soulland/sl_16.png"},{"id":17,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Cửu Tâm Hải Đường (九心海棠)","cat":"Tháp/Pháp bảo","desc":"Diệp Linh Linh (ĐL1) — Hoa hải đường 9 cánh trắng hồng pha xanh lục trị liệu, nhụy phát sáng dịu.","wikiUrl":"https://soulland.fandom.com/wiki/Nine_Heart_Flowering_Apple","file":"images/soulland/sl_17.jpeg"},{"id":18,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Nhị Thập Tứ Kiều Minh Nguyệt Dạ (二十四桥明月夜)","cat":"Tháp/Pháp bảo","desc":"Đường Tam (ĐL1) — Thắt lưng trắng ngà đính 24 viên ngọc trắng tròn viền vàng mảnh.","wikiUrl":"https://soulland.fandom.com/wiki/Twenty-Four_Moonlit_Bridges","file":""},{"id":19,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Như Ý Bách Bảo Nang (如意百宝囊)","cat":"Tháp/Pháp bảo","desc":"Đường Tam (ĐL1) — Túi gấm trữ vật vàng kim/đỏ sẫm thêu mây cổ, dây rút đính hạt ngọc.","wikiUrl":"https://soulland.fandom.com/wiki/Wishful_Hundred_Treasure_Pouch","file":""},{"id":20,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Chư Cát Thần Nỏ (诸葛神弩)","cat":"Ám khí/Cơ khí","desc":"Đường Tam / Đường Môn (ĐL1\u00262) — Nỏ cơ khí hộp vuông gỗ tối bọc đồng/thép đen, 16 lỗ bắn tên cơ giới.","wikiUrl":"https://soulland.fandom.com/wiki/Zhuge_Godly_Crossbow","file":""},{"id":21,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Phật Nộ Đường Liên (佛怒唐莲)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Đóa sen vàng kim nhiều lớp cánh cơ khí phức tạp, lõi năng lượng đỏ rực.","wikiUrl":"https://soulland.fandom.com/wiki/Buddha_Fury_Tang_Lotus","file":""},{"id":22,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Bạo Vũ Lê Hoa Châm (暴雨梨花针)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Ống trụ bạc/thép đen chạm hoa lê, chứa 27 mũi ngân châm cực mảnh.","wikiUrl":"https://soulland.fandom.com/wiki/Storm_Pear_Blossom_Needle","file":""},{"id":23,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Khổng Tước Linh (孔雀翎)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Ống trụ vàng kim dáng lông đuôi công, đỉnh chạm mắt công xanh lục bảo.","wikiUrl":"https://soulland.fandom.com/wiki/Peacock_Plume","file":"images/soulland/sl_23.jpg"},{"id":24,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Quan Âm Lệ (观音泪)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Giọt nước/tinh thể trong suốt ánh bạc-lam xuyên phá không gian.","wikiUrl":"https://soulland.fandom.com/wiki/Guanyin%27s_Tears","file":""},{"id":25,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Vô Thanh Tụ Tiễn (无声袖箭)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Ống phóng tên cơ khí 3 nòng thép đen pha đồng cổ gắn cổ tay áo.","wikiUrl":"https://soulland.fandom.com/wiki/Silent_Sleeve_Arrow","file":""},{"id":26,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Tử Mẫu Truy Hồn Đoạt Mệnh Đảm (子母追魂夺命胆)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Đôi cầu sắt đen tuyền có rãnh cơ khí và khe thoát khói độc xanh tím.","wikiUrl":"https://soulland.fandom.com/wiki/Mother-and-Child_Soul-Chasing_Life-Taking_Gall","file":""},{"id":27,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Diêm Vương Thiếp (阎王帖)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Kim châm cực mảnh màu đen tuyền dài 1 tấc, đầu kim ánh độc tím đen.","wikiUrl":"https://soulland.fandom.com/wiki/Yama%27s_Invitation","file":"images/soulland/sl_27.jpeg"},{"id":28,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Phi Thiên Thần Trảo (飞天神爪)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Móc câu cơ khí 5 móng vuốt thép nối dây xích cuốn trong ống đeo tay.","wikiUrl":"https://soulland.fandom.com/wiki/Flying_Godly_Claw","file":""},{"id":29,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Hàm Sa Xạ Ảnh (含沙射影)","cat":"Ám khí/Cơ khí","desc":"Đường Tam (ĐL1) — Hộp cơ khí mỏng dẹt đeo cổ tay màu bạc/thép tối phóng 36 mũi kim độc.","wikiUrl":"https://soulland.fandom.com/wiki/Shooting_Shadow_with_Sand","file":""},{"id":30,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Hải Thần Thần Trang (海神神装)","cat":"Chiến giáp/Đấu Khải","desc":"Đường Tam (ĐL1) — Chiến giáp thần thánh vàng kim pha xanh dương đại dương, áo choàng xanh thẫm \u0026 vương miện.","wikiUrl":"https://soulland.fandom.com/wiki/Sea_God","file":"images/soulland/sl_30.png"},{"id":31,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Thiên Sứ Thần Trang (天使神装)","cat":"Chiến giáp/Đấu Khải","desc":"Thiên Nhận Tuyết (ĐL1) — Chiến giáp vàng kim lót trắng tinh khiết kèm 6 cánh thiên sứ vàng lớn.","wikiUrl":"https://soulland.fandom.com/wiki/Angel_God","file":"images/soulland/sl_31.png"},{"id":32,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Tu La Thần Trang (修罗神装)","cat":"Chiến giáp/Đấu Khải","desc":"Đường Tam (ĐL1) — Chiến giáp ma thần góc cạnh đỏ thẫm pha đen tuyền viền bạc, cầu vai sắc nhọn.","wikiUrl":"https://soulland.fandom.com/wiki/Asura_God","file":"images/soulland/sl_32.png"},{"id":33,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"La Sát Thần Trang (罗刹神装)","cat":"Chiến giáp/Đấu Khải","desc":"Bỉ Bỉ Đông (ĐL1) — Chiến giáp tím sẫm pha đen tuyền ánh xanh lục ma dị, nhiều gai nhọn \u0026 vương miện ma nữ.","wikiUrl":"https://soulland.fandom.com/wiki/Rakshasa_God","file":"images/soulland/sl_33.jpg"},{"id":34,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Đấu Khải 1–4 Chữ (斗铠)","cat":"Chiến giáp/Đấu Khải","desc":"Đấu La 2 \u0026 3 — Giáp chiến đấu bọc sát từng bộ phận bằng kim loại thiên đoạn chạm pháp trận phát sáng.","wikiUrl":"https://soulland.fandom.com/wiki/Battle_Armor","file":"images/soulland/sl_34.jpg"},{"id":35,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Tam Sinh Trấn Hồn Đỉnh (三生镇魂鼎)","cat":"Quạt/Chuông/Đàn/Khác","desc":"Tiêu Tiêu (ĐL2) — Đỉnh đồng cổ 3 chân 2 tai đen tuyền/đồng sẫm khắc cổ thú \u0026 phù văn tím vàng.","wikiUrl":"https://soulland.fandom.com/wiki/Three_Lives_Soul_Crushing_Cauldron","file":""},{"id":36,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"Cửu Phượng Lai Nghi Tiêu (九凤来仪箫)","cat":"Quạt/Chuông/Đàn/Khác","desc":"Tiêu Tiêu (ĐL2) — Ống tiêu dài xanh ngọc bích/vàng nhạt chạm nổi 9 phượng hoàng, tua rua đỏ.","wikiUrl":"https://soulland.fandom.com/wiki/Nine_Phoenixes_Coming_to_Court_Flute","file":""},{"id":37,"series":"Đấu La Đại Lục 1 \u0026 2 (斗罗大陆)","sid":"soulland","name":"La Sát Ma Liêm (罗刹魔镰)","cat":"Quạt/Chuông/Đàn/Khác","desc":"Bỉ Bỉ Đông (ĐL1) — Cự liêm tử thần dài \u003e2.5m màu tím đen, lưỡi cong phát lục/tử quang ma dị.","wikiUrl":"https://soulland.fandom.com/wiki/Rakshasa_Demon_Scythe","file":""}];
+const cf = document.getElementById('catFilter');
+cats.forEach(c => {
+  const o = document.createElement('option');
+  o.value = c;
+  o.textContent = c;
+  cf.appendChild(o);
+});
+
+const seriesOrder = [];
+const seriesMap = new Map();
+ITEMS.forEach(x => {
+  if (!seriesMap.has(x.sid)) {
+    seriesMap.set(x.sid, x.series);
+    seriesOrder.push(x.sid);
+  }
+});
+
+function renderTabs() {
+  const okCount = ITEMS.filter(x => x.file).length;
+  const tabs = [{ id: 'all', label: `Tất cả (${okCount}/${ITEMS.length} có ảnh)` }].concat(
+    seriesOrder.map(sid => {
+      const cnt = ITEMS.filter(x => x.sid === sid).length;
+      return { id: sid, label: `${seriesMap.get(sid).split('(')[0].trim()} (${cnt})` };
+    })
+  );
+  document.getElementById('seriesTabs').innerHTML = tabs.map(t =>
+    `<button class="tab ${activeSeries===t.id?'active':''}" onclick="setSeries('${t.id}')">${t.label}</button>`
+  ).join('');
+}
+
+function setSeries(id) {
+  activeSeries = id;
+  renderTabs();
+  render();
+}
+
+function render() {
+  const cat = cf.value;
+  const sids = activeSeries === 'all' ? seriesOrder : [activeSeries];
+  document.getElementById('main').innerHTML = sids.map(sid => {
+    const list = ITEMS.filter(x => x.sid === sid && (!cat || x.cat === cat));
+    if (!list.length) return '';
+    return `
+      <section class="section">
+        <h2 class="sec-title">${seriesMap.get(sid)} — ${list.length} mục</h2>
+        <div class="grid">
+          ${list.map(it => `
+            <div class="card">
+              <div class="img-wrap" onclick="${it.file ? `openModal('${it.file}', '${it.name.replace(/'/g,"\\'")}')` : `window.open('${it.wikiUrl}','_blank')`}">
+                ${it.file ? `<img src="${it.file}" loading="lazy" alt="${it.name}">` : `<div class="no-img">Trang Wiki chưa có ảnh đại diện<br>Bấm để mở Gallery Wiki</div>`}
+              </div>
+              <div class="body">
+                <span class="cat-badge">${it.cat}</span>
+                <div class="name">${it.name}</div>
+                <div class="desc">${it.desc}</div>
+              </div>
+              <div class="foot">
+                <a href="${it.wikiUrl}" target="_blank" rel="noopener">Mở Wiki Fandom →</a>
+                <a href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(it.name + ' ' + it.series.split('(')[0])}" target="_blank" rel="noopener">Google Images</a>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    `;
+  }).join('');
+}
+
+function openModal(src, cap) {
+  document.getElementById('modalImg').src = src;
+  document.getElementById('modalCaption').textContent = cap;
+  document.getElementById('modalBg').classList.add('open');
+}
+function closeModal() { document.getElementById('modalBg').classList.remove('open'); }
+cf.onchange = render;
+window.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+renderTabs();
+render();
+</script>
+</body>
+</html>
+

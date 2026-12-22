@@ -1,0 +1,123 @@
+﻿[
+    {
+        "id":  1,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Thanh Trúc Phong Vân Kiếm (青竹蜂云剑)",
+        "cat":  "Kiếm/Đao",
+        "tier":  "Pháp bảo bản mệnh → Tiên khí",
+        "desc":  "Bộ 72 thanh phi kiếm bản mảnh màu xanh lục ngọc trong suốt khắc vân đạo sét vàng kim (Tịch Tà Thần Lôi).",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Bamboo_Cloudswarm_Swords",
+        "file":  "images/rmji/rmji_01.png"
+    },
+    {
+        "id":  3,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Lục Hoàng Kiếm (绿煌剑)",
+        "cat":  "Kiếm/Đao",
+        "tier":  "Pháp bảo",
+        "desc":  "Thanh kiếm sắc bén màu xanh lục ngọc ánh hoàng kim, sống kiếm thanh thoát tỏa lục quang.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Green_Brilliance_Sword",
+        "file":  "images/rmji/rmji_03.png"
+    },
+    {
+        "id":  10,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Chưởng Thiên Bình (掌天瓶)",
+        "cat":  "Đỉnh/Lô/Bình",
+        "tier":  "Chí Bảo Hỗn Độn",
+        "desc":  "Bình nhỏ vừa lòng bàn tay màu xanh lục bảo đậm, chạm nổi hoa văn chiếc lá xanh đen tinh xảo.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Mysterious_Small_Bottle",
+        "file":  "images/rmji/rmji_10.png"
+    },
+    {
+        "id":  11,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Hư Thiên Đỉnh (虚天鼎)",
+        "cat":  "Đỉnh/Lô/Bình",
+        "tier":  "Thông Thiên Linh Bảo",
+        "desc":  "Đỉnh đồng cổ đáy phẳng 3 chân 2 tai, nắp khắc sơn thủy cổ thú; gặp Càn Lam Băng Diễm hóa xanh lam.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Heaven-Void_Cauldron",
+        "file":  "images/rmji/rmji_11.png"
+    },
+    {
+        "id":  14,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Thất Tinh Cương Bình (七星钢瓶)",
+        "cat":  "Đỉnh/Lô/Bình",
+        "tier":  "Pháp khí / Pháp bảo",
+        "desc":  "Bình kim loại bạc xám dáng tròn thuôn, thân bình khảm 7 điểm sáng chòm sao Thất Tinh.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Seven_Star_Silver_Phial",
+        "file":  "images/rmji/rmji_14.png"
+    },
+    {
+        "id":  18,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Huyễn Hồn Chung (幻魂钟)",
+        "cat":  "Chuông/Linh",
+        "tier":  "Pháp bảo phòng ngự",
+        "desc":  "Chuông pháp bảo chạm phù văn mê hoặc thần hồn, màu kim loại tối ánh tím/vàng.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Illusion_Soul_Bell",
+        "file":  "images/rmji/rmji_18.png"
+    },
+    {
+        "id":  23,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Phong Lôi Sí (风雷翅)",
+        "cat":  "Khiên/Giáp/Cánh",
+        "tier":  "Thông Thiên Linh Bảo",
+        "desc":  "Đôi cánh đeo lưng cốt bạc hóa pha lê trong suốt ánh xanh lam, sương cầu vồng và tia sét bạc.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Thunderstorm_Wings",
+        "file":  "images/rmji/rmji_23.png"
+    },
+    {
+        "id":  27,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Tị Hỏa Thánh Y (避火圣衣)",
+        "cat":  "Khiên/Giáp/Cánh",
+        "tier":  "Pháp bảo phòng ngự",
+        "desc":  "Chiến y/áo choàng lụa tiên dệt vân hỏa và phù văn hộ thân màu đỏ cam/trắng bạc.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Fire-Repelling_Sacred_Garment",
+        "file":  "images/rmji/rmji_27.png"
+    },
+    {
+        "id":  30,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Hắc Nhật Kính (黑日镜)",
+        "cat":  "Vòng/Châu/Gương",
+        "tier":  "Pháp bảo phòng ngự",
+        "desc":  "Gương đồng cổ mặt gương đen tuyền như nhật thực, khung tròn chạm tia nắng đen ánh vàng kim.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Black_Sun_Mirror",
+        "file":  "images/rmji/rmji_30.png"
+    },
+    {
+        "id":  35,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Xích Nhật Tán (赤日伞)",
+        "cat":  "Pháp bảo dị hình",
+        "tier":  "Tiên khí phòng ngự",
+        "desc":  "Ô pháp bảo tán tròn màu đỏ rực như mặt trời, nan ô kim loại vàng chạm hoa văn nhật luân.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Red_Sun_Umbrella",
+        "file":  "images/rmji/rmji_35.png"
+    },
+    {
+        "id":  38,
+        "series":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "sid":  "rmji",
+        "name":  "Ngự Phong Xa (御风车)",
+        "cat":  "Pháp bảo dị hình",
+        "tier":  "Cổ bảo phi hành",
+        "desc":  "Chiến xa bay cổ điển bằng linh mộc \u0026 đồng cổ chạm phong văn uốn lượn, tạo luồng gió xanh.",
+        "wikiUrl":  "https://a-record-of-a-mortal-is-journey-to-immortality.fandom.com/wiki/Wind-Riding_Chariot",
+        "file":  "images/rmji/rmji_38.png"
+    }
+]
