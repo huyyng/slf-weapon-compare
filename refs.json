@@ -1,0 +1,1542 @@
+﻿[
+    {
+        "code":  "B01",
+        "anime":  "DQ",
+        "weapon":  "CYPRESS STICK",
+        "status":  "ok",
+        "refFile":  "images/ref/B01.png",
+        "refUrl":  "https://static.wikia.nocookie.net/dragonquest/images/b/ba/DQVIII_-_Cypress_stick.png/revision/latest?cb=20171129045032",
+        "sourceUrl":  "https://dragonquest.fandom.com/wiki/Cypress_stick",
+        "pageTitle":  "Cypress stick"
+    },
+    {
+        "code":  "B02",
+        "anime":  "ER",
+        "weapon":  "CLUB",
+        "status":  "ok",
+        "refFile":  "images/ref/B02.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/b/b6/ER_Icon_weapon_Club.png/revision/latest/scale-to-width-down/640?cb=20220411004619",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Club",
+        "pageTitle":  "Club"
+    },
+    {
+        "code":  "B03",
+        "anime":  "ER",
+        "weapon":  "SHORT SPEAR",
+        "status":  "ok",
+        "refFile":  "images/ref/B03.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/b/b1/ER_Icon_weapon_Short_Spear.png/revision/latest/scale-to-width-down/640?cb=20220411005021",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Short_Spear",
+        "pageTitle":  "Short Spear"
+    },
+    {
+        "code":  "B04",
+        "anime":  "DQ",
+        "weapon":  "COPPER SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B04.png",
+        "refUrl":  "https://static.wikia.nocookie.net/dragonquest/images/e/eb/DQVDS_-_Copper_sword.png/revision/latest?cb=20170903001304",
+        "sourceUrl":  "https://dragonquest.fandom.com/wiki/Copper_sword",
+        "pageTitle":  "Copper sword"
+    },
+    {
+        "code":  "B05",
+        "anime":  "TERRARIA",
+        "weapon":  "COPPER SHORTSWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B05.png",
+        "refUrl":  "https://static.wikia.nocookie.net/terraria_gamepedia/images/b/bf/Copper_Shortsword_%28demo%29.gif/revision/latest?cb=20211230172415",
+        "sourceUrl":  "https://terraria.fandom.com/wiki/Copper_Shortsword",
+        "pageTitle":  "Copper Shortsword"
+    },
+    {
+        "code":  "B06",
+        "anime":  "ER",
+        "weapon":  "LONGSWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B06.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/4/44/ER_Icon_weapon_Longsword.png/revision/latest/scale-to-width-down/640?cb=20220411003858",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Longsword",
+        "pageTitle":  "Longsword"
+    },
+    {
+        "code":  "B07",
+        "anime":  "ER",
+        "weapon":  "BROADSWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B07.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/b/bf/ER_Icon_weapon_Broadsword.png/revision/latest/scale-to-width-down/640?cb=20220411003907",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Broadsword",
+        "pageTitle":  "Broadsword"
+    },
+    {
+        "code":  "B08",
+        "anime":  "ER",
+        "weapon":  "SHORT SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B08.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/b/b2/ER_Icon_weapon_Short_Sword.png/revision/latest/scale-to-width-down/640?cb=20220411003902",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Short_Sword",
+        "pageTitle":  "Short Sword"
+    },
+    {
+        "code":  "B09",
+        "anime":  "ER",
+        "weapon":  "ESTOC",
+        "status":  "ok",
+        "refFile":  "images/ref/B09.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/2/20/ER_Icon_weapon_Estoc.png/revision/latest/scale-to-width-down/640?cb=20220411004247",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Estoc",
+        "pageTitle":  "Estoc"
+    },
+    {
+        "code":  "B10",
+        "anime":  "ER",
+        "weapon":  "GREAT KNIFE",
+        "status":  "ok",
+        "refFile":  "images/ref/B10.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/3/31/ER_Icon_weapon_Great_Knife.png/revision/latest/scale-to-width-down/640?cb=20220411003828",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Great_Knife",
+        "pageTitle":  "Great Knife"
+    },
+    {
+        "code":  "B11",
+        "anime":  "ER",
+        "weapon":  "SCIMITAR",
+        "status":  "ok",
+        "refFile":  "images/ref/B11.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/1/1f/ER_Icon_weapon_Scimitar.png/revision/latest/scale-to-width-down/640?cb=20220411004428",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Scimitar",
+        "pageTitle":  "Scimitar"
+    },
+    {
+        "code":  "B12",
+        "anime":  "ER",
+        "weapon":  "BATTLE AXE",
+        "status":  "ok",
+        "refFile":  "images/ref/B12.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/2/2e/ER_Icon_weapon_Battle_Axe.png/revision/latest/scale-to-width-down/640?cb=20220411004827",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Battle_Axe",
+        "pageTitle":  "Battle Axe"
+    },
+    {
+        "code":  "B13",
+        "anime":  "SAO",
+        "weapon":  "SMALL SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B13.jpg",
+        "refUrl":  "https://wallpapers.com/images/hd/sword-art-online-pictures-jl75sff32bvfssru.jpg",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Items",
+        "pageTitle":  "Web: Sword Art Online Small Sword Kirito anime"
+    },
+    {
+        "code":  "B14",
+        "anime":  "SAO",
+        "weapon":  "BRONZE SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B14.jpg",
+        "refUrl":  "https://static1.cbrimages.com/wordpress/wp-content/uploads/sharedimages/2024/05/sword-art-online.jpg",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Items",
+        "pageTitle":  "Web: Sword Art Online Bronze Sword anime"
+    },
+    {
+        "code":  "B15",
+        "anime":  "OG",
+        "weapon":  "MAMON\u0027S GREATSWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B15.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/4/4c/Mamon%27s_Greatsword.png/revision/latest?cb=20200419180019",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Mamon\u0027s_Greatsword",
+        "pageTitle":  "Mamon\u0027s Greatsword"
+    },
+    {
+        "code":  "B16",
+        "anime":  "OG",
+        "weapon":  "SMITH\u0027S OLD AXE",
+        "status":  "ok",
+        "refFile":  "images/ref/B16.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/6/6c/Smith%27s_Old_Axe.png/revision/latest?cb=20200822104227",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Smith\u0027s_Old_Axe",
+        "pageTitle":  "Smith\u0027s Old Axe"
+    },
+    {
+        "code":  "B17",
+        "anime":  "OG",
+        "weapon":  "BLACKSMITH\u0027S HAMMER",
+        "status":  "ok",
+        "refFile":  "images/ref/B17.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/1/17/Blacksmiths_Hammer_WT2020.png/revision/latest?cb=20200420215856",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Blacksmith\u0027s_Hammer",
+        "pageTitle":  "Blacksmith\u0027s Hammer"
+    },
+    {
+        "code":  "B18",
+        "anime":  "OG",
+        "weapon":  "IDEAL DAGGER",
+        "status":  "ok",
+        "refFile":  "images/ref/B18.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/8/8b/Ideal_Dagger.png/revision/latest/scale-to-width-down/595?cb=20200424204407",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Ideal_Dagger",
+        "pageTitle":  "Ideal Dagger"
+    },
+    {
+        "code":  "B19",
+        "anime":  "SL",
+        "weapon":  "KIM SANGSHIKS STEEL SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B19.png",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/5/56/Kim_Sangshik%27s_Sword1.png/revision/latest/scale-to-width-down/640?cb=20251001195347",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Kim_Sangshik\u0027s_Sword",
+        "pageTitle":  "Kim Sangshik\u0027s Sword"
+    },
+    {
+        "code":  "B20",
+        "anime":  "SL",
+        "weapon":  "KASAKAS VENOM FANG",
+        "status":  "ok",
+        "refFile":  "images/ref/B20.png",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/8/87/Rasaka%27s_Fang.png/revision/latest?cb=20190327030546",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Kasaka\u0027s_Venom_Fang",
+        "pageTitle":  "Kasaka\u0027s Venom Fang"
+    },
+    {
+        "code":  "B21",
+        "anime":  "BF",
+        "weapon":  "STARTER GREAT SHIELD",
+        "status":  "ok",
+        "refFile":  "images/ref/B21.png",
+        "refUrl":  "https://images4.alphacoders.com/106/1063129.png",
+        "sourceUrl":  "https://bofuri.fandom.com/wiki/Chrome",
+        "pageTitle":  "Web: BOFURI Maple Great Shield anime"
+    },
+    {
+        "code":  "B22",
+        "anime":  "BF",
+        "weapon":  "STARTER SHORT SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B22.jpg",
+        "refUrl":  "https://static1.cbrimages.com/wordpress/wp-content/uploads/2021/11/Maples-sword.jpg",
+        "sourceUrl":  "https://bofuri.fandom.com/wiki/Payne",
+        "pageTitle":  "Web: BOFURI Maple Short Sword anime"
+    },
+    {
+        "code":  "B23",
+        "anime":  "BF",
+        "weapon":  "STARTER TWIN KNIVES",
+        "status":  "ok",
+        "refFile":  "images/ref/B23.jpg",
+        "refUrl":  "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/08/sally-bofuri-dual-wielding-weapons.jpg",
+        "sourceUrl":  "https://bofuri.fandom.com/wiki/NewWorld_Online",
+        "pageTitle":  "Web: BOFURI Sally daggers anime"
+    },
+    {
+        "code":  "B24",
+        "anime":  "BF",
+        "weapon":  "NEW MOON",
+        "status":  "ok",
+        "refFile":  "images/ref/B24.jpg",
+        "refUrl":  "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5b5eed03-3715-42fd-8716-9b189aa554ad/deybuf3-235f7376-3505-4f35-b56e-792ac095b4f2.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzViNWVlZDAzLTM3MTUtNDJmZC04NzE2LTliMTg5YWE1NTRhZFwvZGV5YnVmMy0yMzVmNzM3Ni0zNTA1LTRmMzUtYjU2ZS03OTJhYzA5NWI0ZjIuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.oClTocQtacXhP0iZia3n-50ss8TCQWJUbsQ2XHcIYu4",
+        "sourceUrl":  "https://bofuri.fandom.com/wiki/File%3ARico_Sasaki_-_Play_the_world_-MV-_(TV_Anime_%22BOFURI%22_ED_Theme)",
+        "pageTitle":  "Web: BOFURI Maple New Moon sword anime"
+    },
+    {
+        "code":  "B25",
+        "anime":  "BF",
+        "weapon":  "MIRROR OF THE DARK NIGHT",
+        "status":  "ok",
+        "refFile":  "images/ref/B25.jpg",
+        "refUrl":  "https://cdnb.artstation.com/p/assets/images/images/036/507/471/large/jayson-alfon-screenshot001.jpg?1617855001",
+        "sourceUrl":  "https://bofuri.fandom.com/wiki/File%3ARico_Sasaki_-_Play_the_world_-MV-_(TV_Anime_%22BOFURI%22_ED_Theme)",
+        "pageTitle":  "Web: BOFURI Maple Mirror of the Dark Night shield anime"
+    },
+    {
+        "code":  "B26",
+        "anime":  "LMS",
+        "weapon":  "HARD IRON SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B26.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/the-legendary-moonlight-sculptor/images/5/58/HardIronSwordWeed.jpg/revision/latest?cb=20160405070755",
+        "sourceUrl":  "https://the-legendary-moonlight-sculptor.fandom.com/wiki/Hard_Iron_Sword",
+        "pageTitle":  "Hard Iron Sword"
+    },
+    {
+        "code":  "B27",
+        "anime":  "LMS",
+        "weapon":  "ZAHAB SCULPTING KNIFE",
+        "status":  "ok",
+        "refFile":  "images/ref/B27.jpg",
+        "refUrl":  "https://www.manga-sanctuary.com/img/o/manhwa-the-legendary-moonlight-sculptor-vol-1-simple-s49665-p421360.jpg",
+        "sourceUrl":  "https://the-legendary-moonlight-sculptor.fandom.com/wiki/Zahab",
+        "pageTitle":  "Web: Legendary Moonlight Sculptor Zahab sculpting knife manhwa"
+    },
+    {
+        "code":  "B28",
+        "anime":  "LMS",
+        "weapon":  "SCULPTURE HAMMER AND CHISEL",
+        "status":  "ok",
+        "refFile":  "images/ref/B28.jpg",
+        "refUrl":  "https://www.manga-sanctuary.com/img/o/manhwa-the-legendary-moonlight-sculptor-vol-1-simple-s49665-p421360.jpg",
+        "sourceUrl":  "https://the-legendary-moonlight-sculptor.fandom.com/wiki/Weed",
+        "pageTitle":  "Web: Legendary Moonlight Sculptor Weed sculpture hammer chisel manhwa"
+    },
+    {
+        "code":  "B29",
+        "anime":  "TKA",
+        "weapon":  "MYRIAD MANIFESTATIONS UMBRELLA",
+        "status":  "ok",
+        "refFile":  "images/ref/B29.png",
+        "refUrl":  "https://static.wikia.nocookie.net/the-kings-avatar/images/3/3c/Myriad_Manifestation_Umbrella_-_Episode_1_%28YouTube%2C_17m%29.png/revision/latest/scale-to-width-down/640?cb=20170521051413",
+        "sourceUrl":  "https://the-kings-avatar.fandom.com/wiki/Myriad_Manifestation_Umbrella",
+        "pageTitle":  "Myriad Manifestation Umbrella"
+    },
+    {
+        "code":  "B30",
+        "anime":  "G01",
+        "weapon":  "OAK BUCKLER",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B31",
+        "anime":  "G02",
+        "weapon":  "ASH KITE",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B32",
+        "anime":  "G03",
+        "weapon":  "IRON TOWER",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B33",
+        "anime":  "G04",
+        "weapon":  "SUN DISC",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B34",
+        "anime":  "G05",
+        "weapon":  "THORN GUARD",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B35",
+        "anime":  "G06",
+        "weapon":  "FROST WARD",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B36",
+        "anime":  "G07",
+        "weapon":  "ROOT STAFF",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B37",
+        "anime":  "G08",
+        "weapon":  "TIDE TRIDENT",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B38",
+        "anime":  "G09",
+        "weapon":  "DAWN ROD",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B39",
+        "anime":  "G10",
+        "weapon":  "FLAME MAUL",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B40",
+        "anime":  "G11",
+        "weapon":  "CLOUD FAN",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B41",
+        "anime":  "G12",
+        "weapon":  "STAR LANCE",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B42",
+        "anime":  "G13",
+        "weapon":  "LOTUS BELL",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B43",
+        "anime":  "G14",
+        "weapon":  "WILLOW BOW",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B44",
+        "anime":  "G15",
+        "weapon":  "FALCON BOW",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B45",
+        "anime":  "G16",
+        "weapon":  "MOON RING",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B46",
+        "anime":  "G17",
+        "weapon":  "RUNE TOME",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B47",
+        "anime":  "G18",
+        "weapon":  "JADE CLAWS",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B48",
+        "anime":  "G19",
+        "weapon":  "SKY HARP",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B49",
+        "anime":  "G20",
+        "weapon":  "FROST SCYTHE",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B50",
+        "anime":  "ER",
+        "weapon":  "UCHIGATANA",
+        "status":  "ok",
+        "refFile":  "images/ref/B50.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/b/b3/ER_Icon_weapon_Uchigatana.png/revision/latest/scale-to-width-down/640?cb=20220411004514",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Uchigatana",
+        "pageTitle":  "Uchigatana"
+    },
+    {
+        "code":  "B51",
+        "anime":  "SAO",
+        "weapon":  "LAMBENT LIGHT",
+        "status":  "ok",
+        "refFile":  "images/ref/B51.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/8/8e/Lambent_Light.png/revision/latest/scale-to-width-down/640?cb=20140719085705",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Lambent_Light",
+        "pageTitle":  "Lambent Light"
+    },
+    {
+        "code":  "B52",
+        "anime":  "JJK",
+        "weapon":  "PLAYFUL CLOUD",
+        "status":  "ok",
+        "refFile":  "images/ref/B52.png",
+        "refUrl":  "https://static.wikia.nocookie.net/jujutsu-kaisen/images/4/47/Special_Grade_Cursed_Tool_Playful_Cloud_%28Anime%29.png/revision/latest/scale-to-width-down/640?cb=20210219200158",
+        "sourceUrl":  "https://jujutsu-kaisen.fandom.com/wiki/Playful_Cloud",
+        "pageTitle":  "Playful Cloud"
+    },
+    {
+        "code":  "B53",
+        "anime":  "JJK",
+        "weapon":  "INVERTED SPEAR OF HEAVEN",
+        "status":  "ok",
+        "refFile":  "images/ref/B53.png",
+        "refUrl":  "https://static.wikia.nocookie.net/jujutsu-kaisen/images/f/f6/Inverted_Spear_of_Heaven_%28Anime%29.png/revision/latest/scale-to-width-down/640?cb=20230813192750",
+        "sourceUrl":  "https://jujutsu-kaisen.fandom.com/wiki/Inverted_Spear_of_Heaven",
+        "pageTitle":  "Inverted Spear of Heaven"
+    },
+    {
+        "code":  "B54",
+        "anime":  "TOG",
+        "weapon":  "BLACK MARCH",
+        "status":  "ok",
+        "refFile":  "images/ref/B54.png",
+        "refUrl":  "https://static.wikia.nocookie.net/towerofgod/images/0/08/Black_march_needle.png/revision/latest?cb=20200313031404",
+        "sourceUrl":  "https://towerofgod.fandom.com/wiki/Black_March",
+        "pageTitle":  "Black March"
+    },
+    {
+        "code":  "B55",
+        "anime":  "BB",
+        "weapon":  "SAW CLEAVER",
+        "status":  "ok",
+        "refFile":  "images/ref/B55.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/bloodborne/images/7/7f/Saw_Cleaver.jpg/revision/latest?cb=20170606124524",
+        "sourceUrl":  "https://bloodborne.fandom.com/wiki/Saw_Cleaver",
+        "pageTitle":  "Saw Cleaver"
+    },
+    {
+        "code":  "B56",
+        "anime":  "FF",
+        "weapon":  "BUSTER SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B56.png",
+        "refUrl":  "https://static.wikia.nocookie.net/finalfantasy/images/4/47/Sld-1865-umezawa-s-jitte.png/revision/latest/scale-to-width-down/458?cb=20260906172232",
+        "sourceUrl":  "https://finalfantasy.fandom.com/wiki/Buster_sword",
+        "pageTitle":  "Buster sword"
+    },
+    {
+        "code":  "B57",
+        "anime":  "G21",
+        "weapon":  "IRON CROSSBOW",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B58",
+        "anime":  "G22",
+        "weapon":  "STEEL GAUNTLETS",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B59",
+        "anime":  "G23",
+        "weapon":  "ROYAL HALBERD",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B60",
+        "anime":  "G24",
+        "weapon":  "SHADOW KUSARIGAMA",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B61",
+        "anime":  "G25",
+        "weapon":  "DESERT KHOPESH",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B62",
+        "anime":  "G26",
+        "weapon":  "STAR ASTROLABE",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B63",
+        "anime":  "G27",
+        "weapon":  "INK BRUSH",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B64",
+        "anime":  "ER",
+        "weapon":  "MOONLIGHT GREATSWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B64.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/8/8c/ER_Icon_weapon_Dark_Moon_Greatsword.png/revision/latest/scale-to-width-down/640?cb=20220411004114",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Dark_Moon_Greatsword",
+        "pageTitle":  "Dark Moon Greatsword"
+    },
+    {
+        "code":  "B65",
+        "anime":  "SH",
+        "weapon":  "SMALL SHIELD",
+        "status":  "ok",
+        "refFile":  "images/ref/B65.png",
+        "refUrl":  "https://static.wikia.nocookie.net/the-rising-of-the-shield-hero/images/2/2c/Leaf_Shield.png/revision/latest?cb=20150209233708",
+        "sourceUrl":  "https://shield-hero.fandom.com/wiki/Legendary_Shield_(Web_Novel)",
+        "pageTitle":  "Legendary Shield (Web Novel)"
+    },
+    {
+        "code":  "B66",
+        "anime":  "FR",
+        "weapon":  "FRIEREN STAFF",
+        "status":  "ok",
+        "refFile":  "images/ref/B66.webp",
+        "refUrl":  "https://cdn.essential-japan.com/wp-content/uploads/2025/10/frieren-wand-staff-replica-bandai-9.webp",
+        "sourceUrl":  "https://frieren.fandom.com/wiki/File%3ACourt_of_the_Sacred_Staff.png",
+        "pageTitle":  "Web: Frieren staff anime weapon"
+    },
+    {
+        "code":  "B67",
+        "anime":  "HK",
+        "weapon":  "PURE NAIL",
+        "status":  "ok",
+        "refFile":  "images/ref/B67.png",
+        "refUrl":  "https://cdn.wikimg.net/en/hkwiki/images/4/4a/Nail_5_Pure_Nail.png",
+        "sourceUrl":  "https://hollowknight.fandom.com/wiki/Dream_Nail",
+        "pageTitle":  "Web: Hollow Knight Pure Nail sprite icon"
+    },
+    {
+        "code":  "B68",
+        "anime":  "FF",
+        "weapon":  "BROTHERHOOD",
+        "status":  "ok",
+        "refFile":  "images/ref/B68.jpg",
+        "refUrl":  "https://img-new.cgtrader.com/items/3864943/ecdb5f389f/tidus-brotherhood-sword-final-fantasy-x-3d-model-ecdb5f389f.jpg",
+        "sourceUrl":  "https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_weapons",
+        "pageTitle":  "Web: Final Fantasy X Brotherhood Tidus sword"
+    },
+    {
+        "code":  "B69",
+        "anime":  "SL",
+        "weapon":  "KNIGHT KILLER",
+        "status":  "ok",
+        "refFile":  "images/ref/B69.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/e/ef/KnightKiller2.jpg/revision/latest/scale-to-width-down/487?cb=20210705163836",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Knight_Killer",
+        "pageTitle":  "Knight Killer"
+    },
+    {
+        "code":  "B70",
+        "anime":  "G28",
+        "weapon":  "FLINTLOCK PISTOL",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B71",
+        "anime":  "G29",
+        "weapon":  "MORNINGSTAR FLAIL",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B72",
+        "anime":  "G30",
+        "weapon":  "AZURE NAGINATA",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B73",
+        "anime":  "G31",
+        "weapon":  "IRON TONFA",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B74",
+        "anime":  "G32",
+        "weapon":  "OBSIDIAN MACUAHUITL",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B75",
+        "anime":  "G33",
+        "weapon":  "SOUL LANTERN",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B76",
+        "anime":  "G34",
+        "weapon":  "SHIP ANCHOR",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B77",
+        "anime":  "G35",
+        "weapon":  "DRILL LANCE",
+        "status":  "generic",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B78",
+        "anime":  "ID",
+        "weapon":  "NEMESIS BLACK GREATSWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B78.jpg",
+        "refUrl":  "https://s1.zerochan.net/Nemesis.(Infinite.Dendrogram).600.3338077.jpg",
+        "sourceUrl":  "https://dendrogram.fandom.com/wiki/Special:Search?query=Nemesis",
+        "pageTitle":  "Web: Infinite Dendrogram Nemesis black greatsword anime"
+    },
+    {
+        "code":  "B79",
+        "anime":  "HLW",
+        "weapon":  "ETHANS GOLDEN SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B79.png",
+        "refUrl":  "https://static.wikia.nocookie.net/hardcorelevelingwarrior/images/e/e5/Image_of_Hardcore_Leveling_Warrior_with_the_Black_Golden_Armor_and_the_Black_Treasured_Sword_of_the_Knights_%28Season_3_Episode_48%29.png/revision/latest?cb=20240928172440",
+        "sourceUrl":  "https://hardcorelevelingwarrior.fandom.com/wiki/File%3AImage_of_Hardcore_Leveling_Warrior_with_the_Black_Golden_Armor_and_the_Black_Treasured_Sword_of_the_Knights_(Season_3_Episode_48).png",
+        "pageTitle":  "File:Image of Hardcore Leveling Warrior with the Black Golden Armor and the Black Treasured Sword of the Knights (Season 3 Episode 48).png"
+    },
+    {
+        "code":  "B80",
+        "anime":  "LH",
+        "weapon":  "KRUSTYS DOUBLE BATTLE AXE",
+        "status":  "ok",
+        "refFile":  "images/ref/B80.png",
+        "refUrl":  "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/39cc6795-662c-4bea-aed7-c1fc667e3162/d79zzgz-a34070cc-3744-41ad-a6df-43967cc9f04d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzM5Y2M2Nzk1LTY2MmMtNGJlYS1hZWQ3LWMxZmM2NjdlMzE2MlwvZDc5enpnei1hMzQwNzBjYy0zNzQ0LTQxYWQtYTZkZi00Mzk2N2NjOWYwNGQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.T0g8fBleQadkm0Tgz366xTtx3mZ-DQgds_JwhzJMVyU",
+        "sourceUrl":  "https://log-horizon.fandom.com/wiki/File%3AKrusty-Sergiatte.jpg",
+        "pageTitle":  "Web: Log Horizon Krusty battle axe anime"
+    },
+    {
+        "code":  "B81",
+        "anime":  "LH",
+        "weapon":  "STAFF OF THE GREAT SAGE",
+        "status":  "ok",
+        "refFile":  "images/ref/B81.png",
+        "refUrl":  "https://static.wikia.nocookie.net/log-horizon/images/4/42/Shiroe_sng_lr.png/revision/latest/scale-to-width-down/512?cb=20151108191249",
+        "sourceUrl":  "https://log-horizon.fandom.com/wiki/Shiroe",
+        "pageTitle":  "Shiroe"
+    },
+    {
+        "code":  "B82",
+        "anime":  "LH",
+        "weapon":  "HAKUUN",
+        "status":  "ok",
+        "refFile":  "images/ref/B82.jpg",
+        "refUrl":  "https://static.zerochan.net/Akatsuki.(Log.Horizon).full.3004443.jpg",
+        "sourceUrl":  "https://log-horizon.fandom.com/wiki/Akatsuki",
+        "pageTitle":  "Web: Log Horizon Akatsuki Hakuun sword anime"
+    },
+    {
+        "code":  "B83",
+        "anime":  "DM",
+        "weapon":  "HESTIA KNIFE",
+        "status":  "ok",
+        "refFile":  "images/ref/B83.png",
+        "refUrl":  "https://static.wikia.nocookie.net/dungeon-ni-deai-o-motomeru/images/1/14/Hestia_Knife.png/revision/latest/scale-to-width-down/640?cb=20180716000125",
+        "sourceUrl":  "https://danmachi.fandom.com/wiki/Bell_Cranel%2FEquipment",
+        "pageTitle":  "Bell Cranel/Equipment"
+    },
+    {
+        "code":  "B84",
+        "anime":  "ORV",
+        "weapon":  "UNBROKEN FAITH",
+        "status":  "ok",
+        "refFile":  "images/ref/B84.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/omniscient-readers-viewpoint/images/0/02/Unbreakable_faith.jpg/revision/latest?cb=20210519065144",
+        "sourceUrl":  "https://omniscient-readers-viewpoint.fandom.com/wiki/Unbreakable_Faith",
+        "pageTitle":  "Unbreakable Faith"
+    },
+    {
+        "code":  "B85",
+        "anime":  "SMLN",
+        "weapon":  "TWIN FANG DAGGERS",
+        "status":  "ok",
+        "refFile":  "images/ref/B85.jpg",
+        "refUrl":  "https://fbi.cults3d.com/uploaders/15891207/illustration-file/6bb6d9a4-7385-4dc2-b893-c4cbaef2c3da/photo_2024-02-19_20-54-02.jpg",
+        "sourceUrl":  "https://solo-max-level-newbie.fandom.com/wiki/Special:Search?query=Twin%20Fang%20Daggers",
+        "pageTitle":  "Web: Solo Max-Level Newbie Kang Jinhyuk daggers manhwa"
+    },
+    {
+        "code":  "B86",
+        "anime":  "RWL",
+        "weapon":  "VIGRID",
+        "status":  "ok",
+        "refFile":  "images/ref/B86.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/second-life-ranker/images/5/59/Final_Vigrid.jpg/revision/latest?cb=20241102202207",
+        "sourceUrl":  "https://second-life-ranker.fandom.com/wiki/File%3AFinal_Vigrid.jpg",
+        "pageTitle":  "File:Final Vigrid.jpg"
+    },
+    {
+        "code":  "B87",
+        "anime":  "SSSK",
+        "weapon":  "HAN BINS GREATSWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B87.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/survival-story-of-a-sword-king-in-a-fantasy-world/images/3/3a/F_%28Sword_King%29.jpg/revision/latest/scale-to-width-down/640?cb=20210205171643",
+        "sourceUrl":  "https://survival-story-of-a-sword-king-in-a-fantasy-world.fandom.com/wiki/File%3AF_(Sword_King).jpg",
+        "pageTitle":  "File:F (Sword King).jpg"
+    },
+    {
+        "code":  "B88",
+        "anime":  "RC",
+        "weapon":  "SILVERINE SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B88.png",
+        "refUrl":  "https://static.wikia.nocookie.net/ragnacrimson/images/8/83/Silver_Comet_Sword_mode.png/revision/latest/scale-to-width-down/640?cb=20240905195941",
+        "sourceUrl":  "https://ragna-crimson.fandom.com/wiki/File%3ASilver_Comet_Sword_mode.png",
+        "pageTitle":  "File:Silver Comet Sword mode.png"
+    },
+    {
+        "code":  "B89",
+        "anime":  "DME",
+        "weapon":  "KENSUKE",
+        "status":  "ok",
+        "refFile":  "images/ref/B89.png",
+        "refUrl":  "https://static.wikia.nocookie.net/delicious-in-dungeon/images/2/2d/Kensuke_Anime_Appearance.png/revision/latest/scale-to-width-down/640?cb=20240118195849",
+        "sourceUrl":  "https://delicious-in-dungeon.fandom.com/wiki/Kensuke",
+        "pageTitle":  "Kensuke"
+    },
+    {
+        "code":  "B90",
+        "anime":  "DME",
+        "weapon":  "SENSHIS MITHRIL WOK AND LADLE",
+        "status":  "ok",
+        "refFile":  "images/ref/B90.png",
+        "refUrl":  "https://w.wallhaven.cc/full/vq/wallhaven-vqjr7l.png",
+        "sourceUrl":  "https://delicious-in-dungeon.fandom.com/wiki/Senshi",
+        "pageTitle":  "Web: Delicious in Dungeon Senshi mithril wok ladle anime"
+    },
+    {
+        "code":  "B91",
+        "anime":  "TOG",
+        "weapon":  "GREEN APRIL",
+        "status":  "ok",
+        "refFile":  "images/ref/B91.png",
+        "refUrl":  "https://static.wikia.nocookie.net/towerofgod/images/9/95/Green_april_hook_shape.png/revision/latest/scale-to-width-down/275?cb=20200313043823",
+        "sourceUrl":  "https://towerofgod.fandom.com/wiki/Green_April",
+        "pageTitle":  "Green April"
+    },
+    {
+        "code":  "B92",
+        "anime":  "GOH",
+        "weapon":  "YEOUI",
+        "status":  "ok",
+        "refFile":  "images/ref/B92.png",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/2/2c/Ryui2.png/revision/latest/scale-to-width-down/460?cb=20130731014340",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Yeoui",
+        "pageTitle":  "Yeoui"
+    },
+    {
+        "code":  "B93",
+        "anime":  "GOH",
+        "weapon":  "CRIMSON GOLD SEALING GOURD",
+        "status":  "ok",
+        "refFile":  "images/ref/B93.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/5/50/Gourd.jpg/revision/latest?cb=20131211220415",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Gourd",
+        "pageTitle":  "Gourd"
+    },
+    {
+        "code":  "B94",
+        "anime":  "GOH",
+        "weapon":  "PACHO FAN",
+        "status":  "ok",
+        "refFile":  "images/ref/B94.png",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/6/63/PlantainFlower.png/revision/latest/scale-to-width-down/539?cb=20131208114447",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Pacho_Fan",
+        "pageTitle":  "Pacho Fan"
+    },
+    {
+        "code":  "B95",
+        "anime":  "GOH",
+        "weapon":  "MANDALA",
+        "status":  "ok",
+        "refFile":  "images/ref/B95.png",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/1/1e/GOH_Mandala_Appearance.png/revision/latest/scale-to-width-down/484?cb=20221001090443",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Mandala",
+        "pageTitle":  "Mandala"
+    },
+    {
+        "code":  "B96",
+        "anime":  "GOH",
+        "weapon":  "INDRAS SCEPTER",
+        "status":  "ok",
+        "refFile":  "images/ref/B96.jpg",
+        "refUrl":  "https://www.animesenpai.net/wp-content/uploads/2022/09/20220924_164543_compress57-1024x1024.jpg",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Tathagata\u0027s_Eight_Symbols",
+        "pageTitle":  "Web: God of High School Indra scepter manhwa"
+    },
+    {
+        "code":  "B97",
+        "anime":  "GOH",
+        "weapon":  "BLADE OF TATHAGATA",
+        "status":  "ok",
+        "refFile":  "images/ref/B97.png",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/5/57/Blade_of_tathagata_3.png/revision/latest/scale-to-width-down/349?cb=20200505042146",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Blade_of_Tathagata",
+        "pageTitle":  "Blade of Tathagata"
+    },
+    {
+        "code":  "B98",
+        "anime":  "GOH",
+        "weapon":  "HEAVENLY HALBERD",
+        "status":  "missing",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Chapter_21",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B99",
+        "anime":  "GOH",
+        "weapon":  "CANE OF THE SAGE",
+        "status":  "ok",
+        "refFile":  "images/ref/B99.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/2/23/Blade_of_Tathagata.jpg/revision/latest/scale-to-width-down/298?cb=20160604122344",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Cane_of_the_Sage",
+        "pageTitle":  "Cane of the Sage"
+    },
+    {
+        "code":  "B100",
+        "anime":  "OL",
+        "weapon":  "STAFF OF AINZ OOAL GOWN",
+        "status":  "ok",
+        "refFile":  "images/ref/B100.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overlordmaruyama/images/3/30/Staff_of_Ainz_Ooal_Gown_Databook.png/revision/latest/scale-to-width-down/157?cb=20170317003113",
+        "sourceUrl":  "https://overlordmaruyama.fandom.com/wiki/Staff_of_Ainz_Ooal_Gown",
+        "pageTitle":  "Staff of Ainz Ooal Gown"
+    },
+    {
+        "code":  "B101",
+        "anime":  "OL",
+        "weapon":  "SPUIT LANCE",
+        "status":  "ok",
+        "refFile":  "images/ref/B101.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overlordmaruyama/images/c/ce/Spuit_Lance.png/revision/latest/scale-to-width-down/464?cb=20170316024036",
+        "sourceUrl":  "https://overlordmaruyama.fandom.com/wiki/Spuit_Lance",
+        "pageTitle":  "Spuit Lance"
+    },
+    {
+        "code":  "B102",
+        "anime":  "OL",
+        "weapon":  "TAKEMIKAZUCHI MK8",
+        "status":  "ok",
+        "refFile":  "images/ref/B102.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overlordmaruyama/images/f/fe/Overlord_EP13_016.png/revision/latest/scale-to-width-down/640?cb=20151012032009",
+        "sourceUrl":  "https://overlordmaruyama.fandom.com/wiki/Takemikazuchi_MK_8",
+        "pageTitle":  "Takemikazuchi MK 8"
+    },
+    {
+        "code":  "B103",
+        "anime":  "OL",
+        "weapon":  "HOUYIS BOW",
+        "status":  "ok",
+        "refFile":  "images/ref/B103.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overlordmaruyama/images/a/ab/Overlord_EP13_032.png/revision/latest/scale-to-width-down/640?cb=20151012035020",
+        "sourceUrl":  "https://overlordmaruyama.fandom.com/wiki/Houyi\u0027s_Bow",
+        "pageTitle":  "Houyi\u0027s Bow"
+    },
+    {
+        "code":  "B104",
+        "anime":  "OL",
+        "weapon":  "GOD SLAYING EMPEROR BLADE",
+        "status":  "ok",
+        "refFile":  "images/ref/B104.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overlordmaruyama/images/c/ce/God_Slaying_Emperor_Blade_Databook.png/revision/latest/scale-to-width-down/640?cb=20190102050336",
+        "sourceUrl":  "https://overlordmaruyama.fandom.com/wiki/God_Slaying_Emperor_Blade",
+        "pageTitle":  "God Slaying Emperor Blade"
+    },
+    {
+        "code":  "B105",
+        "anime":  "OL",
+        "weapon":  "SHADOW OF YGGDRASIL",
+        "status":  "ok",
+        "refFile":  "images/ref/B105.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overlordmaruyama/images/a/a5/Shadow_of_Yggdrasil.png/revision/latest/scale-to-width-down/640?cb=20170316174220",
+        "sourceUrl":  "https://overlordmaruyama.fandom.com/wiki/Shadow_of_Yggdrasil",
+        "pageTitle":  "Shadow of Yggdrasil"
+    },
+    {
+        "code":  "B106",
+        "anime":  "SAO",
+        "weapon":  "ELUCIDATOR",
+        "status":  "ok",
+        "refFile":  "images/ref/B106.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/3/39/Elucidator.png/revision/latest/scale-to-width-down/640?cb=20120819055524",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Elucidator",
+        "pageTitle":  "Elucidator"
+    },
+    {
+        "code":  "B107",
+        "anime":  "SAO",
+        "weapon":  "DARK REPULSER",
+        "status":  "ok",
+        "refFile":  "images/ref/B107.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/d/d8/Dark_Repulser.png/revision/latest/scale-to-width-down/640?cb=20140723144712",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Dark_Repulser",
+        "pageTitle":  "Dark Repulser"
+    },
+    {
+        "code":  "B108",
+        "anime":  "SAO",
+        "weapon":  "BLUE ROSE SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B108.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/7/7e/Sword_of_Blue_Rose.png/revision/latest/scale-to-width-down/237?cb=20160927014459",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Blue_Rose_Sword",
+        "pageTitle":  "Blue Rose Sword"
+    },
+    {
+        "code":  "B109",
+        "anime":  "SAO",
+        "weapon":  "NIGHT SKY SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B109.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/2/2f/Night_Sky_Sword.png/revision/latest/scale-to-width-down/233?cb=20160927014200",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Night_Sky_Sword",
+        "pageTitle":  "Night Sky Sword"
+    },
+    {
+        "code":  "B110",
+        "anime":  "SAO",
+        "weapon":  "FRAGRANT OLIVE SWORD",
+        "status":  "ok",
+        "refFile":  "images/ref/B110.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/0/0b/Fragrant_Olive_Sword.png/revision/latest/scale-to-width-down/640?cb=20161002174734",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Fragrant_Olive_Sword",
+        "pageTitle":  "Fragrant Olive Sword"
+    },
+    {
+        "code":  "B111",
+        "anime":  "SAO",
+        "weapon":  "KAGEMITSU G4",
+        "status":  "ok",
+        "refFile":  "images/ref/B111.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/8/89/Kagemitsu_G4.png/revision/latest/scale-to-width-down/640?cb=20140726193042",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/Kagemitsu_G4",
+        "pageTitle":  "Kagemitsu G4"
+    },
+    {
+        "code":  "B112",
+        "anime":  "SAO",
+        "weapon":  "PGMULTIMA RATIO HECATE II",
+        "status":  "ok",
+        "refFile":  "images/ref/B112.png",
+        "refUrl":  "https://static.wikia.nocookie.net/swordartonline/images/f/fb/PGM_Ultima_Ratio_Hecate_II.png/revision/latest/scale-to-width-down/640?cb=20240219003145",
+        "sourceUrl":  "https://swordartonline.fandom.com/wiki/PGM_Ultima_Ratio_Hecate_II",
+        "pageTitle":  "PGM Ultima Ratio Hecate II"
+    },
+    {
+        "code":  "B113",
+        "anime":  "AS",
+        "weapon":  "TRIAL MUSKET",
+        "status":  "ok",
+        "refFile":  "images/ref/B113.jpg",
+        "refUrl":  "https://img.god-manga.com/img/Arcane-Sniper1205c8604ee82b386c.jpg",
+        "sourceUrl":  "https://arcane-sniper.fandom.com/wiki/Special:Search?query=Trial%20Musket",
+        "pageTitle":  "Web: Arcane Sniper Leeha musket manhwa"
+    },
+    {
+        "code":  "B114",
+        "anime":  "SL",
+        "weapon":  "KAMISH\u0027S WRATH",
+        "status":  "ok",
+        "refFile":  "images/ref/B114.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/5/5b/Kamish8.jpg/revision/latest/scale-to-width-down/307?cb=20210525160140",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Kamish\u0027s_Wrath",
+        "pageTitle":  "Kamish\u0027s Wrath"
+    },
+    {
+        "code":  "B115",
+        "anime":  "SL",
+        "weapon":  "DEMON KINGS DAGGERS",
+        "status":  "ok",
+        "refFile":  "images/ref/B115.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/e/ea/Baran6.jpg/revision/latest/scale-to-width-down/640?cb=20210418202008",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Demon_King\u0027s_Daggers",
+        "pageTitle":  "Demon King\u0027s Daggers"
+    },
+    {
+        "code":  "B116",
+        "anime":  "SL",
+        "weapon":  "KNIGHT KILLER HEAVY",
+        "status":  "ok",
+        "refFile":  "images/ref/B116.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/e/ef/KnightKiller2.jpg/revision/latest/scale-to-width-down/487?cb=20210705163836",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Knight_Killer",
+        "pageTitle":  "Knight Killer"
+    },
+    {
+        "code":  "B117",
+        "anime":  "SL",
+        "weapon":  "VULCANS HORN",
+        "status":  "ok",
+        "refFile":  "images/ref/B117.png",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/1/18/Vulcan_horn.png/revision/latest?cb=20250323134708",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Vulcan\u0027s_Horn",
+        "pageTitle":  "Vulcan\u0027s Horn"
+    },
+    {
+        "code":  "B118",
+        "anime":  "SL",
+        "weapon":  "FANG OF RAKAN",
+        "status":  "ok",
+        "refFile":  "images/ref/B118.png",
+        "refUrl":  "https://static.wikia.nocookie.net/solo-leveling/images/e/ee/Fang_of_Rakan1.png/revision/latest/scale-to-width-down/346?cb=20241227152637",
+        "sourceUrl":  "https://solo-leveling.fandom.com/wiki/Fang_of_Rakan",
+        "pageTitle":  "Fang of Rakan"
+    },
+    {
+        "code":  "B119",
+        "anime":  "OG",
+        "weapon":  "FAILURE",
+        "status":  "ok",
+        "refFile":  "images/ref/B119.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/5/54/Failure.png/revision/latest/scale-to-width-down/179?cb=20200423111501",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Failure_(Item_1)",
+        "pageTitle":  "Failure (Item 1)"
+    },
+    {
+        "code":  "B120",
+        "anime":  "OG",
+        "weapon":  "BELIALS STAFF",
+        "status":  "ok",
+        "refFile":  "images/ref/B120.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/6/68/Belial%27s_Staff_%28Original%29.png/revision/latest?cb=20250701015624",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Belial\u0027s_Staff_(Original)",
+        "pageTitle":  "Belial\u0027s Staff (Original)"
+    },
+    {
+        "code":  "B121",
+        "anime":  "OG",
+        "weapon":  "RED PHOENIX BOW",
+        "status":  "ok",
+        "refFile":  "images/ref/B121.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/d/d5/Red_Phoenix_Bow_%28Reproduction%29.png/revision/latest?cb=20250208052549",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Red_Phoenix_Bow_(Reproduction)",
+        "pageTitle":  "Red Phoenix Bow (Reproduction)"
+    },
+    {
+        "code":  "B122",
+        "anime":  "OG",
+        "weapon":  "IYARUGT",
+        "status":  "ok",
+        "refFile":  "images/ref/B122.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/3/3b/Iyarugt_%28Demon_Form%29_-_Portrait.png/revision/latest/scale-to-width-down/326?cb=20241023224111",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Iyarugt_(Demon_Form)",
+        "pageTitle":  "Iyarugt (Demon Form)"
+    },
+    {
+        "code":  "B123",
+        "anime":  "OG",
+        "weapon":  "RAPHAELS SPEAR",
+        "status":  "ok",
+        "refFile":  "images/ref/B123.png",
+        "refUrl":  "https://static.wikia.nocookie.net/overgeared/images/7/7b/Sealed_Raphael%27s_Spear.png/revision/latest/scale-to-width-down/218?cb=20200920165631",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Sealed_Raphael\u0027s_Spear",
+        "pageTitle":  "Sealed Raphael\u0027s Spear"
+    },
+    {
+        "code":  "B124",
+        "anime":  "OG",
+        "weapon":  "ALEXS MAGIC ENGINEERING GUN",
+        "status":  "ok",
+        "refFile":  "images/ref/B124.jpg",
+        "refUrl":  "https://i.ytimg.com/vi/hl3-CDypt1I/maxresdefault.jpg",
+        "sourceUrl":  "https://overgeared.fandom.com/wiki/Alex",
+        "pageTitle":  "Web: Overgeared Alex magic engineering gun manhwa"
+    },
+    {
+        "code":  "B125",
+        "anime":  "GOH",
+        "weapon":  "19YEOUIJU",
+        "status":  "missing",
+        "refFile":  "",
+        "refUrl":  "",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Yeoui",
+        "pageTitle":  ""
+    },
+    {
+        "code":  "B126",
+        "anime":  "GOH",
+        "weapon":  "BONGSEON",
+        "status":  "ok",
+        "refFile":  "images/ref/B126.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/3/32/Yimarin%27s_charyeok_sword.jpg/revision/latest?cb=20120715150418",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Bongseon",
+        "pageTitle":  "Bongseon"
+    },
+    {
+        "code":  "B127",
+        "anime":  "GOH",
+        "weapon":  "BOW OF HERACLES",
+        "status":  "ok",
+        "refFile":  "images/ref/B127.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/godofhighschool/images/5/58/Bow_of_Heracles_First_Appearance.jpg/revision/latest/scale-to-width-down/496?cb=20160621101942",
+        "sourceUrl":  "https://godofhighschool.fandom.com/wiki/Bow_of_Heracles",
+        "pageTitle":  "Bow of Heracles"
+    },
+    {
+        "code":  "B128",
+        "anime":  "TKA",
+        "weapon":  "EVIL ANNIHILATION",
+        "status":  "ok",
+        "refFile":  "images/ref/B128.png",
+        "refUrl":  "https://www.kindpng.com/picc/m/592-5928027_evil-annihilation-kings-avatar-hd-png-download.png",
+        "sourceUrl":  "https://the-kings-avatar.fandom.com/wiki/Silver_Equipment",
+        "pageTitle":  "Web: The Kings Avatar Evil Annihilation spear donghua 却邪"
+    },
+    {
+        "code":  "B129",
+        "anime":  "TKA",
+        "weapon":  "DANCING FIRE FLOWING FLAME",
+        "status":  "ok",
+        "refFile":  "images/ref/B129.jpg",
+        "refUrl":  "https://i.ytimg.com/vi/3b5IS7sr_xs/maxresdefault.jpg",
+        "sourceUrl":  "https://the-kings-avatar.fandom.com/wiki/Silver_Equipment",
+        "pageTitle":  "Web: The Kings Avatar Dancing Fire Flowing Flame spear donghua 火舞流炎"
+    },
+    {
+        "code":  "B130",
+        "anime":  "TKA",
+        "weapon":  "DEVOURING SUN",
+        "status":  "ok",
+        "refFile":  "images/ref/B130.png",
+        "refUrl":  "https://wallpaperaccess.com/full/2025373.png",
+        "sourceUrl":  "https://the-kings-avatar.fandom.com/wiki/All-Star_Account",
+        "pageTitle":  "Web: The Kings Avatar Devouring Sun cannon donghua 吞日"
+    },
+    {
+        "code":  "B131",
+        "anime":  "TKA",
+        "weapon":  "ICE RAIN",
+        "status":  "ok",
+        "refFile":  "images/ref/B131.jpg",
+        "refUrl":  "https://www.kaorinusantara.or.id/wp-content/uploads/2016/08/donghua-the-kings-avatar-cmposter.jpg",
+        "sourceUrl":  "https://the-kings-avatar.fandom.com/wiki/God-Level_Account%2FTroubling_Rain",
+        "pageTitle":  "Web: The Kings Avatar Ice Rain sword donghua 冰雨"
+    },
+    {
+        "code":  "B132",
+        "anime":  "TKA",
+        "weapon":  "DEATH\u0027S HAND",
+        "status":  "ok",
+        "refFile":  "images/ref/B132.png",
+        "refUrl":  "https://static.wikia.nocookie.net/the-kings-avatar/images/4/4a/Death%27s_Hand_Anime.png/revision/latest/scale-to-width-down/640?cb=20240805081715",
+        "sourceUrl":  "https://the-kings-avatar.fandom.com/wiki/Death\u0027s_Hand",
+        "pageTitle":  "Death\u0027s Hand"
+    },
+    {
+        "code":  "B133",
+        "anime":  "TKA",
+        "weapon":  "SHATTERED FROST AND WILDFIRE",
+        "status":  "ok",
+        "refFile":  "images/ref/B133.jpg",
+        "refUrl":  "https://kyoucdn.id/items/471349-zhou-zekai-cloud-piercer-20-gold-foil-vershikishi-the-kings-avatar.jpg",
+        "sourceUrl":  "https://the-kings-avatar.fandom.com/wiki/God-Level_Account%2FCloud_Piercer",
+        "pageTitle":  "Web: The Kings Avatar Cloud Piercer Shattered Frost Wildfire guns donghua"
+    },
+    {
+        "code":  "B134",
+        "anime":  "TOG",
+        "weapon":  "BLACK MARCH AMBER",
+        "status":  "ok",
+        "refFile":  "images/ref/B134.png",
+        "refUrl":  "https://static.wikia.nocookie.net/towerofgod/images/0/08/Black_march_needle.png/revision/latest?cb=20200313031404",
+        "sourceUrl":  "https://towerofgod.fandom.com/wiki/Black_March",
+        "pageTitle":  "Black March"
+    },
+    {
+        "code":  "B135",
+        "anime":  "TOG",
+        "weapon":  "ENRYUS THORN",
+        "status":  "ok",
+        "refFile":  "images/ref/B135.png",
+        "refUrl":  "https://static.wikia.nocookie.net/towerofgod/images/b/b2/Thorn_reacting_to_bam.png/revision/latest/scale-to-width-down/425?cb=20191123104145",
+        "sourceUrl":  "https://towerofgod.fandom.com/wiki/Enryu\u0027s_Thorn",
+        "pageTitle":  "Enryu\u0027s Thorn"
+    },
+    {
+        "code":  "B136",
+        "anime":  "TOG",
+        "weapon":  "COLORLESS DECEMBER",
+        "status":  "ok",
+        "refFile":  "images/ref/B136.png",
+        "refUrl":  "https://static.wikia.nocookie.net/towerofgod/images/b/bb/Diciembre_incoloro.PNG/revision/latest?cb=20170321210755",
+        "sourceUrl":  "https://towerofgod.fandom.com/wiki/Colorless_December",
+        "pageTitle":  "Colorless December"
+    },
+    {
+        "code":  "B137",
+        "anime":  "TOG",
+        "weapon":  "DONGHAE",
+        "status":  "ok",
+        "refFile":  "images/ref/B137.png",
+        "refUrl":  "https://static.wikia.nocookie.net/towerofgod/images/a/a0/459_donghae_sword.png/revision/latest/scale-to-width-down/394?cb=20200314004546",
+        "sourceUrl":  "https://towerofgod.fandom.com/wiki/Donghae",
+        "pageTitle":  "Donghae"
+    },
+    {
+        "code":  "B138",
+        "anime":  "AW",
+        "weapon":  "PILE DRIVER",
+        "status":  "ok",
+        "refFile":  "images/ref/B138.png",
+        "refUrl":  "https://rei.animecharactersdatabase.com/uploads/chars/8998-528008689.png",
+        "sourceUrl":  "https://accelworld.fandom.com/wiki/Mayuzumi_Takumu",
+        "pageTitle":  "Web: Accel World Ash Roller Pile Driver anime"
+    },
+    {
+        "code":  "B139",
+        "anime":  "AW",
+        "weapon":  "GALE THRUSTER",
+        "status":  "ok",
+        "refFile":  "images/ref/B139.jpg",
+        "refUrl":  "https://d2j6dbq0eux0bg.cloudfront.net/images/77862788/5082654154.jpg",
+        "sourceUrl":  "https://accelworld.fandom.com/wiki/Kurasaki_Fuuko",
+        "pageTitle":  "Web: Accel World Sky Raker Gale Thruster anime"
+    },
+    {
+        "code":  "B140",
+        "anime":  "AW",
+        "weapon":  "LUCID BLADE",
+        "status":  "ok",
+        "refFile":  "images/ref/B140.jpg",
+        "refUrl":  "https://static.animecorner.me/2012/04/3733-c5ecce04-3b10-11f1-a86d-c602ef77c9d1.jpg",
+        "sourceUrl":  "https://accelworld.fandom.com/wiki/Enhanced_Armament",
+        "pageTitle":  "Web: Accel World Lucid Blade anime"
+    },
+    {
+        "code":  "B141",
+        "anime":  "AW",
+        "weapon":  "CHOIR CHIME",
+        "status":  "ok",
+        "refFile":  "images/ref/B141.jpg",
+        "refUrl":  "https://thepk.gg/cdn/shop/products/0c874503-38cb-5b56-9357-7202bebe7f32_1000x1000.jpg?v=1708255290",
+        "sourceUrl":  "https://accelworld.fandom.com/wiki/Kurashima_Chiyuri",
+        "pageTitle":  "Web: Accel World Lime Bell Choir Chime anime"
+    },
+    {
+        "code":  "B143",
+        "anime":  "RK",
+        "weapon":  "SAKABATO",
+        "status":  "ok",
+        "refFile":  "images/ref/B143.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/kenshin/images/d/d6/004r.jpg/revision/latest/scale-to-width-down/640?cb=20130917155002",
+        "sourceUrl":  "https://kenshin.fandom.com/wiki/Sakabat%C5%8D",
+        "pageTitle":  "Sakabatō"
+    },
+    {
+        "code":  "B144",
+        "anime":  "JJK",
+        "weapon":  "SPLIT SOUL",
+        "status":  "ok",
+        "refFile":  "images/ref/B144.png",
+        "refUrl":  "https://static.wikia.nocookie.net/jujutsu-kaisen/images/c/cc/Toji_wielding_the_Split_Soul_Katana_%28Anime%29.png/revision/latest/scale-to-width-down/640?cb=20230727194916",
+        "sourceUrl":  "https://jujutsu-kaisen.fandom.com/wiki/Split_Soul_Katana",
+        "pageTitle":  "Split Soul Katana"
+    },
+    {
+        "code":  "B145",
+        "anime":  "SK",
+        "weapon":  "MORTAL BLADE",
+        "status":  "ok",
+        "refFile":  "images/ref/B145.png",
+        "refUrl":  "https://static.wikia.nocookie.net/shadowsdietwice/images/d/d1/Mortal_Blade_Revealed.png/revision/latest/scale-to-width-down/640?cb=20190421223508",
+        "sourceUrl":  "https://sekiro.fandom.com/wiki/Mortal_Blade",
+        "pageTitle":  "Mortal Blade"
+    },
+    {
+        "code":  "B146",
+        "anime":  "ER",
+        "weapon":  "RIVERS OF BLOOD",
+        "status":  "ok",
+        "refFile":  "images/ref/B146.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/a/a9/ER_Icon_weapon_Rivers_of_Blood.png/revision/latest/scale-to-width-down/640?cb=20220411004531",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Rivers_of_Blood",
+        "pageTitle":  "Rivers of Blood"
+    },
+    {
+        "code":  "B147",
+        "anime":  "INU",
+        "weapon":  "TESSAIGA",
+        "status":  "ok",
+        "refFile":  "images/ref/B147.jpg",
+        "refUrl":  "https://static.wikia.nocookie.net/inuyasha/images/b/b6/Inuyasha_and_Tessaiga_Sword.jpg/revision/latest/scale-to-width-down/640?cb=20131027085858",
+        "sourceUrl":  "https://inuyasha.fandom.com/wiki/Tessaiga",
+        "pageTitle":  "Tessaiga"
+    },
+    {
+        "code":  "B148",
+        "anime":  "MGR",
+        "weapon":  "HF MURASAMA",
+        "status":  "ok",
+        "refFile":  "images/ref/B148.jpg",
+        "refUrl":  "https://gamefreaks365.com/wp-content/uploads/2022/12/HF-Murasama-Metal-Gear-Rising-Revengeance-screenshot.jpg",
+        "sourceUrl":  "https://metalgear.fandom.com/wiki/High-frequency_blade",
+        "pageTitle":  "Web: Metal Gear Rising HF Murasama blade red sword"
+    },
+    {
+        "code":  "B149",
+        "anime":  "NIER",
+        "weapon":  "VIRTUOUS CONTRACT",
+        "status":  "ok",
+        "refFile":  "images/ref/B149.png",
+        "refUrl":  "https://static.wikia.nocookie.net/nier/images/d/dc/Virtuous_contract-0.png/revision/latest/scale-to-width-down/640?cb=20210415191305",
+        "sourceUrl":  "https://nier.fandom.com/wiki/Virtuous_Contract",
+        "pageTitle":  "Virtuous Contract"
+    },
+    {
+        "code":  "B150",
+        "anime":  "ER",
+        "weapon":  "MOONVEIL",
+        "status":  "ok",
+        "refFile":  "images/ref/B150.png",
+        "refUrl":  "https://static.wikia.nocookie.net/eldenring/images/9/91/ER_Icon_weapon_Moonveil.png/revision/latest/scale-to-width-down/640?cb=20220411004535",
+        "sourceUrl":  "https://eldenring.fandom.com/wiki/Moonveil",
+        "pageTitle":  "Moonveil"
+    },
+    {
+        "code":  "B159",
+        "anime":  "DMC5",
+        "weapon":  "BALROG",
+        "status":  "ok",
+        "refFile":  "images/ref/B159.png",
+        "refUrl":  "https://static.wikia.nocookie.net/devilmaycry/images/1/1f/DMC5_Balrog.png/revision/latest/scale-to-width-down/640?cb=20181028111101",
+        "sourceUrl":  "https://devilmaycry.fandom.com/wiki/Balrog_(Devil_Arm)",
+        "pageTitle":  "Balrog (Devil Arm)"
+    },
+    {
+        "code":  "B161",
+        "anime":  "HADES",
+        "weapon":  "MALPHON",
+        "status":  "ok",
+        "refFile":  "images/ref/B161.png",
+        "refUrl":  "https://static.wikia.nocookie.net/hades_gamepedia_en/images/c/cd/Zagreus_Aspect_Fists_02.png/revision/latest?cb=20210417075443",
+        "sourceUrl":  "https://hades.fandom.com/wiki/Twin_Fists",
+        "pageTitle":  "Twin Fists"
+    },
+    {
+        "code":  "P01",
+        "anime":  "ZZZ",
+        "weapon":  "LIGHTER",
+        "status":  "ok",
+        "refFile":  "images/ref/P01.png",
+        "refUrl":  "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/dd/Agent_Lighter_Portrait.png/revision/latest/scale-to-width-down/305?cb=20241127183114",
+        "sourceUrl":  "https://zenless-zone-zero.fandom.com/wiki/Lighter",
+        "pageTitle":  "Lighter"
+    },
+    {
+        "code":  "P02",
+        "anime":  "GI",
+        "weapon":  "WRIOTHESLEY",
+        "status":  "ok",
+        "refFile":  "images/ref/P02.png",
+        "refUrl":  "https://static.wikia.nocookie.net/gensin-impact/images/9/94/Wriothesley_Card.png/revision/latest/scale-to-width-down/320?cb=20230814130334",
+        "sourceUrl":  "https://genshin-impact.fandom.com/wiki/Wriothesley",
+        "pageTitle":  "Wriothesley"
+    },
+    {
+        "code":  "P04",
+        "anime":  "FFXIV",
+        "weapon":  "SPHAIRAI",
+        "status":  "ok",
+        "refFile":  "images/ref/P04.png",
+        "refUrl":  "https://static.wikia.nocookie.net/finalfantasy/images/1/1b/FFXIV_Spharai.png/revision/latest/scale-to-width-down/640?cb=20140421002620",
+        "sourceUrl":  "https://finalfantasy.fandom.com/wiki/Spharai",
+        "pageTitle":  "Spharai"
+    }
+]

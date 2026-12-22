@@ -1,0 +1,565 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SLF AnimTestStage — Đối chiếu Vũ khí (Studio vs Anime)</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --card: #131a2e;
+    --card-border: #24304f;
+    --text: #e8eefc;
+    --muted: #8fa0c4;
+    --gold: #f5c84c;
+    --cyan: #4fd1ff;
+    --ok: #3ad29f;
+    --warn: #f5b942;
+    --bad: #ff6b6b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.4;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(11, 16, 32, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--card-border);
+    padding: 14px 20px;
+  }
+  .header-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 18px;
+    margin: 0;
+    color: var(--gold);
+    letter-spacing: 0.3px;
+  }
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .pill {
+    background: #1a2440;
+    border: 1px solid var(--card-border);
+    padding: 4px 10px;
+    border-radius: 999px;
+    color: var(--muted);
+  }
+  .pill b { color: var(--text); }
+  .pill.ok b { color: var(--ok); }
+  .pill.miss b { color: var(--bad); }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  input[type="text"], select, button {
+    background: #161f38;
+    border: 1px solid var(--card-border);
+    color: var(--text);
+    padding: 7px 11px;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+  input[type="text"] { width: 240px; }
+  button { cursor: pointer; transition: 0.15s; }
+  button:hover { border-color: var(--gold); }
+  button.primary { background: #233055; border-color: var(--gold); color: var(--gold); }
+  label.toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--muted);
+    cursor: pointer;
+    padding: 4px 6px;
+  }
+  main {
+    padding: 18px 20px 60px;
+    max-width: 1700px;
+    margin: 0 auto;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.12s, border-color 0.12s;
+  }
+  .card:hover { border-color: var(--cyan); }
+  .card.mark-ok { border-color: rgba(58, 210, 159, 0.7); }
+  .card.mark-warn { border-color: rgba(245, 185, 66, 0.8); }
+  .card.mark-bad { border-color: rgba(255, 107, 107, 0.8); }
+  .card-head {
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .card-title-wrap { min-width: 0; }
+  .badges { display: flex; gap: 6px; align-items: center; margin-bottom: 3px; flex-wrap: wrap; }
+  .code-badge {
+    background: var(--gold);
+    color: #0b1020;
+    font-weight: 800;
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 5px;
+  }
+  .series-badge {
+    background: #1f2e52;
+    color: var(--cyan);
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 5px;
+    border: 1px solid rgba(79,209,255,0.25);
+  }
+  .series-badge.generic { color: #b5a4d6; border-color: rgba(181,164,214,0.25); }
+  .weapon-name {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: #0a0f1d;
+    cursor: pointer;
+  }
+  .img-box {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background: #0f1629;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #0f1629;
+  }
+  .img-label {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    background: rgba(0,0,0,0.68);
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    letter-spacing: 0.3px;
+  }
+  .img-placeholder {
+    text-align: center;
+    padding: 14px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .card-foot {
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    font-size: 12px;
+  }
+  .rate-btns { display: flex; gap: 4px; }
+  .rate-btn {
+    padding: 3px 8px;
+    font-size: 11px;
+    border-radius: 6px;
+    background: #1a2440;
+    border: 1px solid var(--card-border);
+    color: var(--muted);
+  }
+  .rate-btn.active-ok { background: rgba(58,210,159,0.2); border-color: var(--ok); color: var(--ok); }
+  .rate-btn.active-warn { background: rgba(245,185,66,0.2); border-color: var(--warn); color: var(--warn); }
+  .rate-btn.active-bad { background: rgba(255,107,107,0.2); border-color: var(--bad); color: var(--bad); }
+  .links a {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 11px;
+    margin-left: 8px;
+  }
+  .links a:hover { text-decoration: underline; }
+  /* Lightbox */
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 18, 0.92);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 14px;
+    max-width: 1280px;
+    width: 100%;
+    max-height: 94vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .modal-head {
+    padding: 12px 18px;
+    border-bottom: 1px solid var(--card-border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .modal-body {
+    padding: 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    overflow: auto;
+    flex: 1;
+  }
+  .modal-img-wrap {
+    background: #0a0f1d;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .modal-img-wrap img {
+    max-width: 100%;
+    max-height: 58vh;
+    object-fit: contain;
+    border-radius: 6px;
+  }
+  .modal-foot {
+    padding: 12px 18px;
+    border-top: 1px solid var(--card-border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .modal-note {
+    flex: 1;
+    min-width: 240px;
+  }
+  .empty {
+    text-align: center;
+    padding: 50px;
+    color: var(--muted);
+  }
+  @media (max-width: 800px) {
+    .grid { grid-template-columns: 1fr; }
+    .modal-body { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="header-top">
+    <h1>⚔️ SLF AnimTestStage — Đối chiếu Vũ khí (Studio vs Anime/Gốc)</h1>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="controls">
+    <input type="text" id="search" placeholder="Tìm mã (B64), vũ khí, anime...">
+    <select id="seriesFilter"><option value="">Tất cả bộ Anime/Game</option></select>
+    <select id="statusFilter">
+      <option value="">Tất cả trạng thái ảnh</option>
+      <option value="ok">Có ảnh đối chiếu</option>
+      <option value="missing">Chưa có ảnh</option>
+      <option value="generic">Original (G01–G35)</option>
+      <option value="mark-ok">Đã đánh dấu: ✅ Khớp</option>
+      <option value="mark-warn">Đã đánh dấu: ⚠️ Chỉnh nhẹ</option>
+      <option value="mark-bad">Đã đánh dấu: ❌ Sai</option>
+    </select>
+    <label class="toggle"><input type="checkbox" id="hideGeneric"> Ẩn G01–G35 (Original)</label>
+    <button class="primary" id="exportBtn">Xuất đánh giá JSON</button>
+  </div>
+</header>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">Không tìm thấy vũ khí phù hợp bộ lọc.</div>
+</main>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <div class="modal-head">
+      <div id="modalTitle"></div>
+      <div style="display:flex;gap:6px;">
+        <button id="prevBtn">← Trước</button>
+        <button id="nextBtn">Sau →</button>
+        <button id="closeBtn">✕ Đóng</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+    <div class="modal-foot">
+      <div class="rate-btns" id="modalRateBtns"></div>
+      <input type="text" class="modal-note" id="modalNote" placeholder="Ghi chú sửa model (tự lưu)...">
+      <div class="links" id="modalLinks"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const ITEMS = [{"code":"B01","anime":"DQ","seriesName":"Dragon Quest","weapon":"CYPRESS STICK","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B01.jpg","status":"ok","refFile":"images/ref/B01.png","sourceUrl":"https://dragonquest.fandom.com/wiki/Cypress_stick","pageTitle":"Cypress stick"},{"code":"B02","anime":"ER","seriesName":"Elden Ring","weapon":"CLUB","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B02.jpg","status":"ok","refFile":"images/ref/B02.png","sourceUrl":"https://eldenring.fandom.com/wiki/Club","pageTitle":"Club"},{"code":"B03","anime":"ER","seriesName":"Elden Ring","weapon":"SHORT SPEAR","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B03.jpg","status":"ok","refFile":"images/ref/B03.png","sourceUrl":"https://eldenring.fandom.com/wiki/Short_Spear","pageTitle":"Short Spear"},{"code":"B04","anime":"DQ","seriesName":"Dragon Quest","weapon":"COPPER SWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B04.jpg","status":"ok","refFile":"images/ref/B04.png","sourceUrl":"https://dragonquest.fandom.com/wiki/Copper_sword","pageTitle":"Copper sword"},{"code":"B05","anime":"TERRARIA","seriesName":"Terraria","weapon":"COPPER SHORTSWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B05.jpg","status":"ok","refFile":"images/ref/B05.png","sourceUrl":"https://terraria.fandom.com/wiki/Copper_Shortsword","pageTitle":"Copper Shortsword"},{"code":"B06","anime":"ER","seriesName":"Elden Ring","weapon":"LONGSWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B06.jpg","status":"ok","refFile":"images/ref/B06.png","sourceUrl":"https://eldenring.fandom.com/wiki/Longsword","pageTitle":"Longsword"},{"code":"B07","anime":"ER","seriesName":"Elden Ring","weapon":"BROADSWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B07.jpg","status":"ok","refFile":"images/ref/B07.png","sourceUrl":"https://eldenring.fandom.com/wiki/Broadsword","pageTitle":"Broadsword"},{"code":"B08","anime":"ER","seriesName":"Elden Ring","weapon":"SHORT SWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B08.jpg","status":"ok","refFile":"images/ref/B08.png","sourceUrl":"https://eldenring.fandom.com/wiki/Short_Sword","pageTitle":"Short Sword"},{"code":"B09","anime":"ER","seriesName":"Elden Ring","weapon":"ESTOC","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B09.jpg","status":"ok","refFile":"images/ref/B09.png","sourceUrl":"https://eldenring.fandom.com/wiki/Estoc","pageTitle":"Estoc"},{"code":"B10","anime":"ER","seriesName":"Elden Ring","weapon":"GREAT KNIFE","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B10.jpg","status":"ok","refFile":"images/ref/B10.png","sourceUrl":"https://eldenring.fandom.com/wiki/Great_Knife","pageTitle":"Great Knife"},{"code":"B11","anime":"ER","seriesName":"Elden Ring","weapon":"SCIMITAR","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B11.jpg","status":"ok","refFile":"images/ref/B11.png","sourceUrl":"https://eldenring.fandom.com/wiki/Scimitar","pageTitle":"Scimitar"},{"code":"B12","anime":"ER","seriesName":"Elden Ring","weapon":"BATTLE AXE","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B12.jpg","status":"ok","refFile":"images/ref/B12.png","sourceUrl":"https://eldenring.fandom.com/wiki/Battle_Axe","pageTitle":"Battle Axe"},{"code":"B13","anime":"SAO","seriesName":"Sword Art Online","weapon":"SMALL SWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B13.jpg","status":"ok","refFile":"images/ref/B13.jpg","sourceUrl":"https://swordartonline.fandom.com/wiki/Items","pageTitle":"Web: Sword Art Online Small Sword Kirito anime"},{"code":"B14","anime":"SAO","seriesName":"Sword Art Online","weapon":"BRONZE SWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B14.jpg","status":"ok","refFile":"images/ref/B14.jpg","sourceUrl":"https://swordartonline.fandom.com/wiki/Items","pageTitle":"Web: Sword Art Online Bronze Sword anime"},{"code":"B15","anime":"OG","seriesName":"Overgeared","weapon":"MAMON\u0027S GREATSWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B15.jpg","status":"ok","refFile":"images/ref/B15.png","sourceUrl":"https://overgeared.fandom.com/wiki/Mamon\u0027s_Greatsword","pageTitle":"Mamon\u0027s Greatsword"},{"code":"B16","anime":"OG","seriesName":"Overgeared","weapon":"SMITH\u0027S OLD AXE","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B16.jpg","status":"ok","refFile":"images/ref/B16.png","sourceUrl":"https://overgeared.fandom.com/wiki/Smith\u0027s_Old_Axe","pageTitle":"Smith\u0027s Old Axe"},{"code":"B17","anime":"OG","seriesName":"Overgeared","weapon":"BLACKSMITH\u0027S HAMMER","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B17.jpg","status":"ok","refFile":"images/ref/B17.png","sourceUrl":"https://overgeared.fandom.com/wiki/Blacksmith\u0027s_Hammer","pageTitle":"Blacksmith\u0027s Hammer"},{"code":"B18","anime":"OG","seriesName":"Overgeared","weapon":"IDEAL DAGGER","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B18.jpg","status":"ok","refFile":"images/ref/B18.png","sourceUrl":"https://overgeared.fandom.com/wiki/Ideal_Dagger","pageTitle":"Ideal Dagger"},{"code":"B19","anime":"SL","seriesName":"Solo Leveling","weapon":"KIM SANGSHIKS STEEL SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B19.jpg","status":"ok","refFile":"images/ref/B19.png","sourceUrl":"https://solo-leveling.fandom.com/wiki/Kim_Sangshik\u0027s_Sword","pageTitle":"Kim Sangshik\u0027s Sword"},{"code":"B20","anime":"SL","seriesName":"Solo Leveling","weapon":"KASAKAS VENOM FANG","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B20.jpg","status":"ok","refFile":"images/ref/B20.png","sourceUrl":"https://solo-leveling.fandom.com/wiki/Kasaka\u0027s_Venom_Fang","pageTitle":"Kasaka\u0027s Venom Fang"},{"code":"B21","anime":"BF","seriesName":"BOFURI","weapon":"STARTER GREAT SHIELD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B21.jpg","status":"ok","refFile":"images/ref/B21.png","sourceUrl":"https://bofuri.fandom.com/wiki/Chrome","pageTitle":"Web: BOFURI Maple Great Shield anime"},{"code":"B22","anime":"BF","seriesName":"BOFURI","weapon":"STARTER SHORT SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B22.jpg","status":"ok","refFile":"images/ref/B22.jpg","sourceUrl":"https://bofuri.fandom.com/wiki/Payne","pageTitle":"Web: BOFURI Maple Short Sword anime"},{"code":"B23","anime":"BF","seriesName":"BOFURI","weapon":"STARTER TWIN KNIVES","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B23.jpg","status":"ok","refFile":"images/ref/B23.jpg","sourceUrl":"https://bofuri.fandom.com/wiki/NewWorld_Online","pageTitle":"Web: BOFURI Sally daggers anime"},{"code":"B24","anime":"BF","seriesName":"BOFURI","weapon":"NEW MOON","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B24.jpg","status":"ok","refFile":"images/ref/B24.jpg","sourceUrl":"https://bofuri.fandom.com/wiki/File%3ARico_Sasaki_-_Play_the_world_-MV-_(TV_Anime_%22BOFURI%22_ED_Theme)","pageTitle":"Web: BOFURI Maple New Moon sword anime"},{"code":"B25","anime":"BF","seriesName":"BOFURI","weapon":"MIRROR OF THE DARK NIGHT","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B25.jpg","status":"ok","refFile":"images/ref/B25.jpg","sourceUrl":"https://bofuri.fandom.com/wiki/File%3ARico_Sasaki_-_Play_the_world_-MV-_(TV_Anime_%22BOFURI%22_ED_Theme)","pageTitle":"Web: BOFURI Maple Mirror of the Dark Night shield anime"},{"code":"B26","anime":"LMS","seriesName":"Legendary Moonlight Sculptor","weapon":"HARD IRON SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B26.jpg","status":"ok","refFile":"images/ref/B26.jpg","sourceUrl":"https://the-legendary-moonlight-sculptor.fandom.com/wiki/Hard_Iron_Sword","pageTitle":"Hard Iron Sword"},{"code":"B27","anime":"LMS","seriesName":"Legendary Moonlight Sculptor","weapon":"ZAHAB SCULPTING KNIFE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B27.jpg","status":"ok","refFile":"images/ref/B27.jpg","sourceUrl":"https://the-legendary-moonlight-sculptor.fandom.com/wiki/Zahab","pageTitle":"Web: Legendary Moonlight Sculptor Zahab sculpting knife manhwa"},{"code":"B28","anime":"LMS","seriesName":"Legendary Moonlight Sculptor","weapon":"SCULPTURE HAMMER AND CHISEL","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B28.jpg","status":"ok","refFile":"images/ref/B28.jpg","sourceUrl":"https://the-legendary-moonlight-sculptor.fandom.com/wiki/Weed","pageTitle":"Web: Legendary Moonlight Sculptor Weed sculpture hammer chisel manhwa"},{"code":"B29","anime":"TKA","seriesName":"The King\u0027s Avatar","weapon":"MYRIAD MANIFESTATIONS UMBRELLA","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B29.jpg","status":"ok","refFile":"images/ref/B29.png","sourceUrl":"https://the-kings-avatar.fandom.com/wiki/Myriad_Manifestation_Umbrella","pageTitle":"Myriad Manifestation Umbrella"},{"code":"B30","anime":"G01","seriesName":"Original / Generic","weapon":"OAK BUCKLER","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B30.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B31","anime":"G02","seriesName":"Original / Generic","weapon":"ASH KITE","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B31.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B32","anime":"G03","seriesName":"Original / Generic","weapon":"IRON TOWER","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B32.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B33","anime":"G04","seriesName":"Original / Generic","weapon":"SUN DISC","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B33.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B34","anime":"G05","seriesName":"Original / Generic","weapon":"THORN GUARD","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B34.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B35","anime":"G06","seriesName":"Original / Generic","weapon":"FROST WARD","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B35.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B36","anime":"G07","seriesName":"Original / Generic","weapon":"ROOT STAFF","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B36.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B37","anime":"G08","seriesName":"Original / Generic","weapon":"TIDE TRIDENT","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B37.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B38","anime":"G09","seriesName":"Original / Generic","weapon":"DAWN ROD","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B38.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B39","anime":"G10","seriesName":"Original / Generic","weapon":"FLAME MAUL","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B39.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B40","anime":"G11","seriesName":"Original / Generic","weapon":"CLOUD FAN","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B40.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B41","anime":"G12","seriesName":"Original / Generic","weapon":"STAR LANCE","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B41.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B42","anime":"G13","seriesName":"Original / Generic","weapon":"LOTUS BELL","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B42.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B43","anime":"G14","seriesName":"Original / Generic","weapon":"WILLOW BOW","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B43.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B44","anime":"G15","seriesName":"Original / Generic","weapon":"FALCON BOW","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B44.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B45","anime":"G16","seriesName":"Original / Generic","weapon":"MOON RING","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B45.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B46","anime":"G17","seriesName":"Original / Generic","weapon":"RUNE TOME","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B46.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B47","anime":"G18","seriesName":"Original / Generic","weapon":"JADE CLAWS","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B47.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B48","anime":"G19","seriesName":"Original / Generic","weapon":"SKY HARP","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B48.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B49","anime":"G20","seriesName":"Original / Generic","weapon":"FROST SCYTHE","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B49.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B50","anime":"ER","seriesName":"Elden Ring","weapon":"UCHIGATANA","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B50.jpg","status":"ok","refFile":"images/ref/B50.png","sourceUrl":"https://eldenring.fandom.com/wiki/Uchigatana","pageTitle":"Uchigatana"},{"code":"B51","anime":"SAO","seriesName":"Sword Art Online","weapon":"LAMBENT LIGHT","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B51.jpg","status":"ok","refFile":"images/ref/B51.png","sourceUrl":"https://swordartonline.fandom.com/wiki/Lambent_Light","pageTitle":"Lambent Light"},{"code":"B52","anime":"JJK","seriesName":"Jujutsu Kaisen","weapon":"PLAYFUL CLOUD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B52.jpg","status":"ok","refFile":"images/ref/B52.png","sourceUrl":"https://jujutsu-kaisen.fandom.com/wiki/Playful_Cloud","pageTitle":"Playful Cloud"},{"code":"B53","anime":"JJK","seriesName":"Jujutsu Kaisen","weapon":"INVERTED SPEAR OF HEAVEN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B53.jpg","status":"ok","refFile":"images/ref/B53.png","sourceUrl":"https://jujutsu-kaisen.fandom.com/wiki/Inverted_Spear_of_Heaven","pageTitle":"Inverted Spear of Heaven"},{"code":"B54","anime":"TOG","seriesName":"Tower of God","weapon":"BLACK MARCH","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B54.jpg","status":"ok","refFile":"images/ref/B54.png","sourceUrl":"https://towerofgod.fandom.com/wiki/Black_March","pageTitle":"Black March"},{"code":"B55","anime":"BB","seriesName":"Bloodborne","weapon":"SAW CLEAVER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B55.jpg","status":"ok","refFile":"images/ref/B55.jpg","sourceUrl":"https://bloodborne.fandom.com/wiki/Saw_Cleaver","pageTitle":"Saw Cleaver"},{"code":"B56","anime":"FF","seriesName":"Final Fantasy","weapon":"BUSTER SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B56.jpg","status":"ok","refFile":"images/ref/B56.png","sourceUrl":"https://finalfantasy.fandom.com/wiki/Buster_sword","pageTitle":"Buster sword"},{"code":"B57","anime":"G21","seriesName":"Original / Generic","weapon":"IRON CROSSBOW","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B57.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B58","anime":"G22","seriesName":"Original / Generic","weapon":"STEEL GAUNTLETS","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B58.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B59","anime":"G23","seriesName":"Original / Generic","weapon":"ROYAL HALBERD","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B59.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B60","anime":"G24","seriesName":"Original / Generic","weapon":"SHADOW KUSARIGAMA","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B60.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B61","anime":"G25","seriesName":"Original / Generic","weapon":"DESERT KHOPESH","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B61.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B62","anime":"G26","seriesName":"Original / Generic","weapon":"STAR ASTROLABE","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B62.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B63","anime":"G27","seriesName":"Original / Generic","weapon":"INK BRUSH","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B63.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B64","anime":"ER","seriesName":"Elden Ring","weapon":"MOONLIGHT GREATSWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B64.jpg","status":"ok","refFile":"images/ref/B64.png","sourceUrl":"https://eldenring.fandom.com/wiki/Dark_Moon_Greatsword","pageTitle":"Dark Moon Greatsword"},{"code":"B65","anime":"SH","seriesName":"The Rising of the Shield Hero","weapon":"SMALL SHIELD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B65.jpg","status":"ok","refFile":"images/ref/B65.png","sourceUrl":"https://shield-hero.fandom.com/wiki/Legendary_Shield_(Web_Novel)","pageTitle":"Legendary Shield (Web Novel)"},{"code":"B66","anime":"FR","seriesName":"Frieren: Beyond Journey\u0027s End","weapon":"FRIEREN STAFF","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B66.jpg","status":"ok","refFile":"images/ref/B66.webp","sourceUrl":"https://frieren.fandom.com/wiki/File%3ACourt_of_the_Sacred_Staff.png","pageTitle":"Web: Frieren staff anime weapon"},{"code":"B67","anime":"HK","seriesName":"Hollow Knight","weapon":"PURE NAIL","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B67.jpg","status":"ok","refFile":"images/ref/B67.png","sourceUrl":"https://hollowknight.fandom.com/wiki/Dream_Nail","pageTitle":"Web: Hollow Knight Pure Nail sprite icon"},{"code":"B68","anime":"FF","seriesName":"Final Fantasy","weapon":"BROTHERHOOD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B68.jpg","status":"ok","refFile":"images/ref/B68.jpg","sourceUrl":"https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_weapons","pageTitle":"Web: Final Fantasy X Brotherhood Tidus sword"},{"code":"B69","anime":"SL","seriesName":"Solo Leveling","weapon":"KNIGHT KILLER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B69.jpg","status":"ok","refFile":"images/ref/B69.jpg","sourceUrl":"https://solo-leveling.fandom.com/wiki/Knight_Killer","pageTitle":"Knight Killer"},{"code":"B70","anime":"G28","seriesName":"Original / Generic","weapon":"FLINTLOCK PISTOL","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B70.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B71","anime":"G29","seriesName":"Original / Generic","weapon":"MORNINGSTAR FLAIL","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B71.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B72","anime":"G30","seriesName":"Original / Generic","weapon":"AZURE NAGINATA","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B72.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B73","anime":"G31","seriesName":"Original / Generic","weapon":"IRON TONFA","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B73.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B74","anime":"G32","seriesName":"Original / Generic","weapon":"OBSIDIAN MACUAHUITL","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B74.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B75","anime":"G33","seriesName":"Original / Generic","weapon":"SOUL LANTERN","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B75.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B76","anime":"G34","seriesName":"Original / Generic","weapon":"SHIP ANCHOR","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B76.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B77","anime":"G35","seriesName":"Original / Generic","weapon":"DRILL LANCE","folder":"SLF_V2_120","isGeneric":true,"studioFile":"images/studio/B77.jpg","status":"generic","refFile":"","sourceUrl":"","pageTitle":""},{"code":"B78","anime":"ID","seriesName":"Infinite Dendrogram","weapon":"NEMESIS BLACK GREATSWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B78.jpg","status":"ok","refFile":"images/ref/B78.jpg","sourceUrl":"https://dendrogram.fandom.com/wiki/Special:Search?query=Nemesis","pageTitle":"Web: Infinite Dendrogram Nemesis black greatsword anime"},{"code":"B79","anime":"HLW","seriesName":"Hardcore Leveling Warrior","weapon":"ETHANS GOLDEN SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B79.jpg","status":"ok","refFile":"images/ref/B79.png","sourceUrl":"https://hardcorelevelingwarrior.fandom.com/wiki/File%3AImage_of_Hardcore_Leveling_Warrior_with_the_Black_Golden_Armor_and_the_Black_Treasured_Sword_of_the_Knights_(Season_3_Episode_48).png","pageTitle":"File:Image of Hardcore Leveling Warrior with the Black Golden Armor and the Black Treasured Sword of the Knights (Season 3 Episode 48).png"},{"code":"B80","anime":"LH","seriesName":"Log Horizon","weapon":"KRUSTYS DOUBLE BATTLE AXE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B80.jpg","status":"ok","refFile":"images/ref/B80.png","sourceUrl":"https://log-horizon.fandom.com/wiki/File%3AKrusty-Sergiatte.jpg","pageTitle":"Web: Log Horizon Krusty battle axe anime"},{"code":"B81","anime":"LH","seriesName":"Log Horizon","weapon":"STAFF OF THE GREAT SAGE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B81.jpg","status":"ok","refFile":"images/ref/B81.png","sourceUrl":"https://log-horizon.fandom.com/wiki/Shiroe","pageTitle":"Shiroe"},{"code":"B82","anime":"LH","seriesName":"Log Horizon","weapon":"HAKUUN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B82.jpg","status":"ok","refFile":"images/ref/B82.jpg","sourceUrl":"https://log-horizon.fandom.com/wiki/Akatsuki","pageTitle":"Web: Log Horizon Akatsuki Hakuun sword anime"},{"code":"B83","anime":"DM","seriesName":"DanMachi","weapon":"HESTIA KNIFE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B83.jpg","status":"ok","refFile":"images/ref/B83.png","sourceUrl":"https://danmachi.fandom.com/wiki/Bell_Cranel%2FEquipment","pageTitle":"Bell Cranel/Equipment"},{"code":"B84","anime":"ORV","seriesName":"Omniscient Reader\u0027s Viewpoint","weapon":"UNBROKEN FAITH","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B84.jpg","status":"ok","refFile":"images/ref/B84.jpg","sourceUrl":"https://omniscient-readers-viewpoint.fandom.com/wiki/Unbreakable_Faith","pageTitle":"Unbreakable Faith"},{"code":"B85","anime":"SMLN","seriesName":"Solo Max-Level Newbie","weapon":"TWIN FANG DAGGERS","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B85.jpg","status":"ok","refFile":"images/ref/B85.jpg","sourceUrl":"https://solo-max-level-newbie.fandom.com/wiki/Special:Search?query=Twin%20Fang%20Daggers","pageTitle":"Web: Solo Max-Level Newbie Kang Jinhyuk daggers manhwa"},{"code":"B86","anime":"RWL","seriesName":"Second Life Ranker","weapon":"VIGRID","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B86.jpg","status":"ok","refFile":"images/ref/B86.jpg","sourceUrl":"https://second-life-ranker.fandom.com/wiki/File%3AFinal_Vigrid.jpg","pageTitle":"File:Final Vigrid.jpg"},{"code":"B87","anime":"SSSK","seriesName":"Latna Saga (Sword King)","weapon":"HAN BINS GREATSWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B87.jpg","status":"ok","refFile":"images/ref/B87.jpg","sourceUrl":"https://survival-story-of-a-sword-king-in-a-fantasy-world.fandom.com/wiki/File%3AF_(Sword_King).jpg","pageTitle":"File:F (Sword King).jpg"},{"code":"B88","anime":"RC","seriesName":"Ragna Crimson","weapon":"SILVERINE SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B88.jpg","status":"ok","refFile":"images/ref/B88.png","sourceUrl":"https://ragna-crimson.fandom.com/wiki/File%3ASilver_Comet_Sword_mode.png","pageTitle":"File:Silver Comet Sword mode.png"},{"code":"B89","anime":"DME","seriesName":"Delicious in Dungeon","weapon":"KENSUKE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B89.jpg","status":"ok","refFile":"images/ref/B89.png","sourceUrl":"https://delicious-in-dungeon.fandom.com/wiki/Kensuke","pageTitle":"Kensuke"},{"code":"B90","anime":"DME","seriesName":"Delicious in Dungeon","weapon":"SENSHIS MITHRIL WOK AND LADLE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B90.jpg","status":"ok","refFile":"images/ref/B90.png","sourceUrl":"https://delicious-in-dungeon.fandom.com/wiki/Senshi","pageTitle":"Web: Delicious in Dungeon Senshi mithril wok ladle anime"},{"code":"B91","anime":"TOG","seriesName":"Tower of God","weapon":"GREEN APRIL","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B91.jpg","status":"ok","refFile":"images/ref/B91.png","sourceUrl":"https://towerofgod.fandom.com/wiki/Green_April","pageTitle":"Green April"},{"code":"B92","anime":"GOH","seriesName":"The God of High School","weapon":"YEOUI","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B92.jpg","status":"ok","refFile":"images/ref/B92.png","sourceUrl":"https://godofhighschool.fandom.com/wiki/Yeoui","pageTitle":"Yeoui"},{"code":"B93","anime":"GOH","seriesName":"The God of High School","weapon":"CRIMSON GOLD SEALING GOURD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B93.jpg","status":"ok","refFile":"images/ref/B93.jpg","sourceUrl":"https://godofhighschool.fandom.com/wiki/Gourd","pageTitle":"Gourd"},{"code":"B94","anime":"GOH","seriesName":"The God of High School","weapon":"PACHO FAN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B94.jpg","status":"ok","refFile":"images/ref/B94.png","sourceUrl":"https://godofhighschool.fandom.com/wiki/Pacho_Fan","pageTitle":"Pacho Fan"},{"code":"B95","anime":"GOH","seriesName":"The God of High School","weapon":"MANDALA","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B95.jpg","status":"ok","refFile":"images/ref/B95.png","sourceUrl":"https://godofhighschool.fandom.com/wiki/Mandala","pageTitle":"Mandala"},{"code":"B96","anime":"GOH","seriesName":"The God of High School","weapon":"INDRAS SCEPTER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B96.jpg","status":"ok","refFile":"images/ref/B96.jpg","sourceUrl":"https://godofhighschool.fandom.com/wiki/Tathagata\u0027s_Eight_Symbols","pageTitle":"Web: God of High School Indra scepter manhwa"},{"code":"B97","anime":"GOH","seriesName":"The God of High School","weapon":"BLADE OF TATHAGATA","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B97.jpg","status":"ok","refFile":"images/ref/B97.png","sourceUrl":"https://godofhighschool.fandom.com/wiki/Blade_of_Tathagata","pageTitle":"Blade of Tathagata"},{"code":"B98","anime":"GOH","seriesName":"The God of High School","weapon":"HEAVENLY HALBERD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B98.jpg","status":"missing","refFile":"","sourceUrl":"https://godofhighschool.fandom.com/wiki/Chapter_21","pageTitle":""},{"code":"B99","anime":"GOH","seriesName":"The God of High School","weapon":"CANE OF THE SAGE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B99.jpg","status":"ok","refFile":"images/ref/B99.jpg","sourceUrl":"https://godofhighschool.fandom.com/wiki/Cane_of_the_Sage","pageTitle":"Cane of the Sage"},{"code":"B100","anime":"OL","seriesName":"Overlord","weapon":"STAFF OF AINZ OOAL GOWN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B100.jpg","status":"ok","refFile":"images/ref/B100.png","sourceUrl":"https://overlordmaruyama.fandom.com/wiki/Staff_of_Ainz_Ooal_Gown","pageTitle":"Staff of Ainz Ooal Gown"},{"code":"B101","anime":"OL","seriesName":"Overlord","weapon":"SPUIT LANCE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B101.jpg","status":"ok","refFile":"images/ref/B101.png","sourceUrl":"https://overlordmaruyama.fandom.com/wiki/Spuit_Lance","pageTitle":"Spuit Lance"},{"code":"B102","anime":"OL","seriesName":"Overlord","weapon":"TAKEMIKAZUCHI MK8","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B102.jpg","status":"ok","refFile":"images/ref/B102.png","sourceUrl":"https://overlordmaruyama.fandom.com/wiki/Takemikazuchi_MK_8","pageTitle":"Takemikazuchi MK 8"},{"code":"B103","anime":"OL","seriesName":"Overlord","weapon":"HOUYIS BOW","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B103.jpg","status":"ok","refFile":"images/ref/B103.png","sourceUrl":"https://overlordmaruyama.fandom.com/wiki/Houyi\u0027s_Bow","pageTitle":"Houyi\u0027s Bow"},{"code":"B104","anime":"OL","seriesName":"Overlord","weapon":"GOD SLAYING EMPEROR BLADE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B104.jpg","status":"ok","refFile":"images/ref/B104.png","sourceUrl":"https://overlordmaruyama.fandom.com/wiki/God_Slaying_Emperor_Blade","pageTitle":"God Slaying Emperor Blade"},{"code":"B105","anime":"OL","seriesName":"Overlord","weapon":"SHADOW OF YGGDRASIL","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B105.jpg","status":"ok","refFile":"images/ref/B105.png","sourceUrl":"https://overlordmaruyama.fandom.com/wiki/Shadow_of_Yggdrasil","pageTitle":"Shadow of Yggdrasil"},{"code":"B106","anime":"SAO","seriesName":"Sword Art Online","weapon":"ELUCIDATOR","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B106.jpg","status":"ok","refFile":"images/ref/B106.png","sourceUrl":"https://swordartonline.fandom.com/wiki/Elucidator","pageTitle":"Elucidator"},{"code":"B107","anime":"SAO","seriesName":"Sword Art Online","weapon":"DARK REPULSER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B107.jpg","status":"ok","refFile":"images/ref/B107.png","sourceUrl":"https://swordartonline.fandom.com/wiki/Dark_Repulser","pageTitle":"Dark Repulser"},{"code":"B108","anime":"SAO","seriesName":"Sword Art Online","weapon":"BLUE ROSE SWORD","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B108.jpg","status":"ok","refFile":"images/ref/B108.png","sourceUrl":"https://swordartonline.fandom.com/wiki/Blue_Rose_Sword","pageTitle":"Blue Rose Sword"},{"code":"B109","anime":"SAO","seriesName":"Sword Art Online","weapon":"NIGHT SKY SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B109.jpg","status":"ok","refFile":"images/ref/B109.png","sourceUrl":"https://swordartonline.fandom.com/wiki/Night_Sky_Sword","pageTitle":"Night Sky Sword"},{"code":"B110","anime":"SAO","seriesName":"Sword Art Online","weapon":"FRAGRANT OLIVE SWORD","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B110.jpg","status":"ok","refFile":"images/ref/B110.png","sourceUrl":"https://swordartonline.fandom.com/wiki/Fragrant_Olive_Sword","pageTitle":"Fragrant Olive Sword"},{"code":"B111","anime":"SAO","seriesName":"Sword Art Online","weapon":"KAGEMITSU G4","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B111.jpg","status":"ok","refFile":"images/ref/B111.png","sourceUrl":"https://swordartonline.fandom.com/wiki/Kagemitsu_G4","pageTitle":"Kagemitsu G4"},{"code":"B112","anime":"SAO","seriesName":"Sword Art Online","weapon":"PGMULTIMA RATIO HECATE II","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B112.jpg","status":"ok","refFile":"images/ref/B112.png","sourceUrl":"https://swordartonline.fandom.com/wiki/PGM_Ultima_Ratio_Hecate_II","pageTitle":"PGM Ultima Ratio Hecate II"},{"code":"B113","anime":"AS","seriesName":"Arcane Sniper","weapon":"TRIAL MUSKET","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B113.jpg","status":"ok","refFile":"images/ref/B113.jpg","sourceUrl":"https://arcane-sniper.fandom.com/wiki/Special:Search?query=Trial%20Musket","pageTitle":"Web: Arcane Sniper Leeha musket manhwa"},{"code":"B114","anime":"SL","seriesName":"Solo Leveling","weapon":"KAMISH\u0027S WRATH","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B114.jpg","status":"ok","refFile":"images/ref/B114.jpg","sourceUrl":"https://solo-leveling.fandom.com/wiki/Kamish\u0027s_Wrath","pageTitle":"Kamish\u0027s Wrath"},{"code":"B115","anime":"SL","seriesName":"Solo Leveling","weapon":"DEMON KINGS DAGGERS","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B115.jpg","status":"ok","refFile":"images/ref/B115.jpg","sourceUrl":"https://solo-leveling.fandom.com/wiki/Demon_King\u0027s_Daggers","pageTitle":"Demon King\u0027s Daggers"},{"code":"B116","anime":"SL","seriesName":"Solo Leveling","weapon":"KNIGHT KILLER HEAVY","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B116.jpg","status":"ok","refFile":"images/ref/B116.jpg","sourceUrl":"https://solo-leveling.fandom.com/wiki/Knight_Killer","pageTitle":"Knight Killer"},{"code":"B117","anime":"SL","seriesName":"Solo Leveling","weapon":"VULCANS HORN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B117.jpg","status":"ok","refFile":"images/ref/B117.png","sourceUrl":"https://solo-leveling.fandom.com/wiki/Vulcan\u0027s_Horn","pageTitle":"Vulcan\u0027s Horn"},{"code":"B118","anime":"SL","seriesName":"Solo Leveling","weapon":"FANG OF RAKAN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B118.jpg","status":"ok","refFile":"images/ref/B118.png","sourceUrl":"https://solo-leveling.fandom.com/wiki/Fang_of_Rakan","pageTitle":"Fang of Rakan"},{"code":"B119","anime":"OG","seriesName":"Overgeared","weapon":"FAILURE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B119.jpg","status":"ok","refFile":"images/ref/B119.png","sourceUrl":"https://overgeared.fandom.com/wiki/Failure_(Item_1)","pageTitle":"Failure (Item 1)"},{"code":"B120","anime":"OG","seriesName":"Overgeared","weapon":"BELIALS STAFF","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B120.jpg","status":"ok","refFile":"images/ref/B120.png","sourceUrl":"https://overgeared.fandom.com/wiki/Belial\u0027s_Staff_(Original)","pageTitle":"Belial\u0027s Staff (Original)"},{"code":"B121","anime":"OG","seriesName":"Overgeared","weapon":"RED PHOENIX BOW","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B121.jpg","status":"ok","refFile":"images/ref/B121.png","sourceUrl":"https://overgeared.fandom.com/wiki/Red_Phoenix_Bow_(Reproduction)","pageTitle":"Red Phoenix Bow (Reproduction)"},{"code":"B122","anime":"OG","seriesName":"Overgeared","weapon":"IYARUGT","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B122.jpg","status":"ok","refFile":"images/ref/B122.png","sourceUrl":"https://overgeared.fandom.com/wiki/Iyarugt_(Demon_Form)","pageTitle":"Iyarugt (Demon Form)"},{"code":"B123","anime":"OG","seriesName":"Overgeared","weapon":"RAPHAELS SPEAR","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B123.jpg","status":"ok","refFile":"images/ref/B123.png","sourceUrl":"https://overgeared.fandom.com/wiki/Sealed_Raphael\u0027s_Spear","pageTitle":"Sealed Raphael\u0027s Spear"},{"code":"B124","anime":"OG","seriesName":"Overgeared","weapon":"ALEXS MAGIC ENGINEERING GUN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B124.jpg","status":"ok","refFile":"images/ref/B124.jpg","sourceUrl":"https://overgeared.fandom.com/wiki/Alex","pageTitle":"Web: Overgeared Alex magic engineering gun manhwa"},{"code":"B125","anime":"GOH","seriesName":"The God of High School","weapon":"19YEOUIJU","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B125.jpg","status":"missing","refFile":"","sourceUrl":"https://godofhighschool.fandom.com/wiki/Yeoui","pageTitle":""},{"code":"B126","anime":"GOH","seriesName":"The God of High School","weapon":"BONGSEON","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B126.jpg","status":"ok","refFile":"images/ref/B126.jpg","sourceUrl":"https://godofhighschool.fandom.com/wiki/Bongseon","pageTitle":"Bongseon"},{"code":"B127","anime":"GOH","seriesName":"The God of High School","weapon":"BOW OF HERACLES","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B127.jpg","status":"ok","refFile":"images/ref/B127.jpg","sourceUrl":"https://godofhighschool.fandom.com/wiki/Bow_of_Heracles","pageTitle":"Bow of Heracles"},{"code":"B128","anime":"TKA","seriesName":"The King\u0027s Avatar","weapon":"EVIL ANNIHILATION","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B128.jpg","status":"ok","refFile":"images/ref/B128.png","sourceUrl":"https://the-kings-avatar.fandom.com/wiki/Silver_Equipment","pageTitle":"Web: The Kings Avatar Evil Annihilation spear donghua 却邪"},{"code":"B129","anime":"TKA","seriesName":"The King\u0027s Avatar","weapon":"DANCING FIRE FLOWING FLAME","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B129.jpg","status":"ok","refFile":"images/ref/B129.jpg","sourceUrl":"https://the-kings-avatar.fandom.com/wiki/Silver_Equipment","pageTitle":"Web: The Kings Avatar Dancing Fire Flowing Flame spear donghua 火舞流炎"},{"code":"B130","anime":"TKA","seriesName":"The King\u0027s Avatar","weapon":"DEVOURING SUN","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B130.jpg","status":"ok","refFile":"images/ref/B130.png","sourceUrl":"https://the-kings-avatar.fandom.com/wiki/All-Star_Account","pageTitle":"Web: The Kings Avatar Devouring Sun cannon donghua 吞日"},{"code":"B131","anime":"TKA","seriesName":"The King\u0027s Avatar","weapon":"ICE RAIN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B131.jpg","status":"ok","refFile":"images/ref/B131.jpg","sourceUrl":"https://the-kings-avatar.fandom.com/wiki/God-Level_Account%2FTroubling_Rain","pageTitle":"Web: The Kings Avatar Ice Rain sword donghua 冰雨"},{"code":"B132","anime":"TKA","seriesName":"The King\u0027s Avatar","weapon":"DEATH\u0027S HAND","folder":"SLF_V2_Wave21","isGeneric":false,"studioFile":"images/studio/B132.jpg","status":"ok","refFile":"images/ref/B132.png","sourceUrl":"https://the-kings-avatar.fandom.com/wiki/Death\u0027s_Hand","pageTitle":"Death\u0027s Hand"},{"code":"B133","anime":"TKA","seriesName":"The King\u0027s Avatar","weapon":"SHATTERED FROST AND WILDFIRE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B133.jpg","status":"ok","refFile":"images/ref/B133.jpg","sourceUrl":"https://the-kings-avatar.fandom.com/wiki/God-Level_Account%2FCloud_Piercer","pageTitle":"Web: The Kings Avatar Cloud Piercer Shattered Frost Wildfire guns donghua"},{"code":"B134","anime":"TOG","seriesName":"Tower of God","weapon":"BLACK MARCH AMBER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B134.jpg","status":"ok","refFile":"images/ref/B134.png","sourceUrl":"https://towerofgod.fandom.com/wiki/Black_March","pageTitle":"Black March"},{"code":"B135","anime":"TOG","seriesName":"Tower of God","weapon":"ENRYUS THORN","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B135.jpg","status":"ok","refFile":"images/ref/B135.png","sourceUrl":"https://towerofgod.fandom.com/wiki/Enryu\u0027s_Thorn","pageTitle":"Enryu\u0027s Thorn"},{"code":"B136","anime":"TOG","seriesName":"Tower of God","weapon":"COLORLESS DECEMBER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B136.jpg","status":"ok","refFile":"images/ref/B136.png","sourceUrl":"https://towerofgod.fandom.com/wiki/Colorless_December","pageTitle":"Colorless December"},{"code":"B137","anime":"TOG","seriesName":"Tower of God","weapon":"DONGHAE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B137.jpg","status":"ok","refFile":"images/ref/B137.png","sourceUrl":"https://towerofgod.fandom.com/wiki/Donghae","pageTitle":"Donghae"},{"code":"B138","anime":"AW","seriesName":"Accel World","weapon":"PILE DRIVER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B138.jpg","status":"ok","refFile":"images/ref/B138.png","sourceUrl":"https://accelworld.fandom.com/wiki/Mayuzumi_Takumu","pageTitle":"Web: Accel World Ash Roller Pile Driver anime"},{"code":"B139","anime":"AW","seriesName":"Accel World","weapon":"GALE THRUSTER","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B139.jpg","status":"ok","refFile":"images/ref/B139.jpg","sourceUrl":"https://accelworld.fandom.com/wiki/Kurasaki_Fuuko","pageTitle":"Web: Accel World Sky Raker Gale Thruster anime"},{"code":"B140","anime":"AW","seriesName":"Accel World","weapon":"LUCID BLADE","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B140.jpg","status":"ok","refFile":"images/ref/B140.jpg","sourceUrl":"https://accelworld.fandom.com/wiki/Enhanced_Armament","pageTitle":"Web: Accel World Lucid Blade anime"},{"code":"B141","anime":"AW","seriesName":"Accel World","weapon":"CHOIR CHIME","folder":"SLF_V2_120","isGeneric":false,"studioFile":"images/studio/B141.jpg","status":"ok","refFile":"images/ref/B141.jpg","sourceUrl":"https://accelworld.fandom.com/wiki/Kurashima_Chiyuri","pageTitle":"Web: Accel World Lime Bell Choir Chime anime"},{"code":"B143","anime":"RK","seriesName":"Rurouni Kenshin","weapon":"SAKABATO","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B143.jpg","status":"ok","refFile":"images/ref/B143.jpg","sourceUrl":"https://kenshin.fandom.com/wiki/Sakabat%C5%8D","pageTitle":"Sakabatō"},{"code":"B144","anime":"JJK","seriesName":"Jujutsu Kaisen","weapon":"SPLIT SOUL","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B144.jpg","status":"ok","refFile":"images/ref/B144.png","sourceUrl":"https://jujutsu-kaisen.fandom.com/wiki/Split_Soul_Katana","pageTitle":"Split Soul Katana"},{"code":"B145","anime":"SK","seriesName":"Sekiro: Shadows Die Twice","weapon":"MORTAL BLADE","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B145.jpg","status":"ok","refFile":"images/ref/B145.png","sourceUrl":"https://sekiro.fandom.com/wiki/Mortal_Blade","pageTitle":"Mortal Blade"},{"code":"B146","anime":"ER","seriesName":"Elden Ring","weapon":"RIVERS OF BLOOD","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B146.jpg","status":"ok","refFile":"images/ref/B146.png","sourceUrl":"https://eldenring.fandom.com/wiki/Rivers_of_Blood","pageTitle":"Rivers of Blood"},{"code":"B147","anime":"INU","seriesName":"Inuyasha","weapon":"TESSAIGA","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B147.jpg","status":"ok","refFile":"images/ref/B147.jpg","sourceUrl":"https://inuyasha.fandom.com/wiki/Tessaiga","pageTitle":"Tessaiga"},{"code":"B148","anime":"MGR","seriesName":"Metal Gear Rising","weapon":"HF MURASAMA","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B148.jpg","status":"ok","refFile":"images/ref/B148.jpg","sourceUrl":"https://metalgear.fandom.com/wiki/High-frequency_blade","pageTitle":"Web: Metal Gear Rising HF Murasama blade red sword"},{"code":"B149","anime":"NIER","seriesName":"NieR: Automata","weapon":"VIRTUOUS CONTRACT","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B149.jpg","status":"ok","refFile":"images/ref/B149.png","sourceUrl":"https://nier.fandom.com/wiki/Virtuous_Contract","pageTitle":"Virtuous Contract"},{"code":"B150","anime":"ER","seriesName":"Elden Ring","weapon":"MOONVEIL","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B150.jpg","status":"ok","refFile":"images/ref/B150.png","sourceUrl":"https://eldenring.fandom.com/wiki/Moonveil","pageTitle":"Moonveil"},{"code":"B159","anime":"DMC5","seriesName":"Devil May Cry 5","weapon":"BALROG","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B159.jpg","status":"ok","refFile":"images/ref/B159.png","sourceUrl":"https://devilmaycry.fandom.com/wiki/Balrog_(Devil_Arm)","pageTitle":"Balrog (Devil Arm)"},{"code":"B161","anime":"HADES","seriesName":"Hades","weapon":"MALPHON","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/B161.jpg","status":"ok","refFile":"images/ref/B161.png","sourceUrl":"https://hades.fandom.com/wiki/Twin_Fists","pageTitle":"Twin Fists"},{"code":"P01","anime":"ZZZ","seriesName":"Zenless Zone Zero","weapon":"LIGHTER","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/P01.jpg","status":"ok","refFile":"images/ref/P01.png","sourceUrl":"https://zenless-zone-zero.fandom.com/wiki/Lighter","pageTitle":"Lighter"},{"code":"P02","anime":"GI","seriesName":"Genshin Impact","weapon":"WRIOTHESLEY","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/P02.jpg","status":"ok","refFile":"images/ref/P02.png","sourceUrl":"https://genshin-impact.fandom.com/wiki/Wriothesley","pageTitle":"Wriothesley"},{"code":"P04","anime":"FFXIV","seriesName":"Final Fantasy XIV","weapon":"SPHAIRAI","folder":"SLF_V2_PriorityAD","isGeneric":false,"studioFile":"images/studio/P04.jpg","status":"ok","refFile":"images/ref/P04.png","sourceUrl":"https://finalfantasy.fandom.com/wiki/Spharai","pageTitle":"Spharai"}];
+const STORE_KEY = 'slf_weapon_reviews_v1';
+let reviews = {};
+try { reviews = JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch {}
+
+function saveReviews() {
+  localStorage.setItem(STORE_KEY, JSON.stringify(reviews));
+}
+
+function getReview(code) {
+  return reviews[code] || { mark: '', note: '' };
+}
+
+function setMark(code, mark) {
+  const cur = getReview(code);
+  cur.mark = cur.mark === mark ? '' : mark;
+  reviews[code] = cur;
+  saveReviews();
+  render();
+  if (currentModalCode === code) openModal(code);
+}
+
+function googleSearchUrl(item) {
+  const q = encodeURIComponent(`${item.weapon} ${item.seriesName} anime weapon`);
+  return `https://www.google.com/search?tbm=isch&q=${q}`;
+}
+
+// Populate series filter
+const seriesSet = new Map();
+ITEMS.forEach(it => {
+  if (!it.isGeneric) seriesSet.set(it.anime, `${it.anime} — ${it.seriesName}`);
+});
+const sf = document.getElementById('seriesFilter');
+[...seriesSet.entries()].sort((a,b) => a[0].localeCompare(b[0])).forEach(([k,v]) => {
+  const opt = document.createElement('option');
+  opt.value = k;
+  opt.textContent = v;
+  sf.appendChild(opt);
+});
+
+let filtered = [];
+let currentModalCode = null;
+
+function renderStats() {
+  const total = ITEMS.length;
+  const ok = ITEMS.filter(x => x.status === 'ok').length;
+  const miss = ITEMS.filter(x => x.status === 'missing').length;
+  const gen = ITEMS.filter(x => x.isGeneric).length;
+  const marked = Object.values(reviews).filter(r => r.mark).length;
+  document.getElementById('stats').innerHTML = `
+    <span class="pill">Tổng: <b>${total}</b></span>
+    <span class="pill ok">Có ảnh gốc: <b>${ok}</b></span>
+    <span class="pill miss">Thiếu ảnh: <b>${miss}</b></span>
+    <span class="pill">Original: <b>${gen}</b></span>
+    <span class="pill">Đã chấm: <b>${marked}</b></span>
+  `;
+}
+
+function render() {
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  const series = document.getElementById('seriesFilter').value;
+  const status = document.getElementById('statusFilter').value;
+  const hideGen = document.getElementById('hideGeneric').checked;
+
+  filtered = ITEMS.filter(it => {
+    if (hideGen && it.isGeneric) return false;
+    if (series && it.anime !== series) return false;
+    const rev = getReview(it.code);
+    if (status === 'ok' && it.status !== 'ok') return false;
+    if (status === 'missing' && it.status !== 'missing') return false;
+    if (status === 'generic' && !it.isGeneric) return false;
+    if (status === 'mark-ok' && rev.mark !== 'ok') return false;
+    if (status === 'mark-warn' && rev.mark !== 'warn') return false;
+    if (status === 'mark-bad' && rev.mark !== 'bad') return false;
+    if (q) {
+      const hay = `${it.code} ${it.anime} ${it.seriesName} ${it.weapon}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const grid = document.getElementById('grid');
+  const empty = document.getElementById('empty');
+  renderStats();
+
+  if (!filtered.length) {
+    grid.innerHTML = '';
+    empty.style.display = 'block';
+    return;
+  }
+  empty.style.display = 'none';
+
+  grid.innerHTML = filtered.map(it => {
+    const rev = getReview(it.code);
+    const markCls = rev.mark ? `mark-${rev.mark}` : '';
+    const refHtml = it.refFile
+      ? `<img src="${it.refFile}" loading="lazy" alt="${it.weapon}">`
+      : `<div class="img-placeholder">${it.isGeneric ? 'Model gốc / Generic<br>(không thuộc anime)' : 'Chưa tìm thấy ảnh wiki<br>Nhấn "Tìm Google" bên dưới'}</div>`;
+    return `
+      <div class="card ${markCls}">
+        <div class="card-head">
+          <div class="card-title-wrap">
+            <div class="badges">
+              <span class="code-badge">${it.code}</span>
+              <span class="series-badge ${it.isGeneric ? 'generic' : ''}" title="${it.seriesName}">${it.isGeneric ? it.anime + ' · Original' : it.anime + ' · ' + it.seriesName}</span>
+              ${rev.note ? '<span title="Có ghi chú">📝</span>' : ''}
+            </div>
+            <div class="weapon-name" title="${it.weapon}">${it.weapon}</div>
+          </div>
+        </div>
+        <div class="compare" onclick="openModal('${it.code}')">
+          <div class="img-box">
+            <span class="img-label">STUDIO</span>
+            <img src="${it.studioFile}" loading="lazy" alt="${it.code} Studio">
+          </div>
+          <div class="img-box">
+            <span class="img-label">${it.isGeneric ? 'ORIGINAL' : 'ANIME / GỐC'}</span>
+            ${refHtml}
+          </div>
+        </div>
+        <div class="card-foot">
+          <div class="rate-btns">
+            <button class="rate-btn ${rev.mark==='ok'?'active-ok':''}" onclick="setMark('${it.code}','ok')">✅ Khớp</button>
+            <button class="rate-btn ${rev.mark==='warn'?'active-warn':''}" onclick="setMark('${it.code}','warn')">⚠️ Chỉnh</button>
+            <button class="rate-btn ${rev.mark==='bad'?'active-bad':''}" onclick="setMark('${it.code}','bad')">❌ Sai</button>
+          </div>
+          <div class="links">
+            ${it.sourceUrl ? `<a href="${it.sourceUrl}" target="_blank" rel="noopener">Wiki</a>` : ''}
+            <a href="${googleSearchUrl(it)}" target="_blank" rel="noopener">Tìm Google</a>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function openModal(code) {
+  const it = ITEMS.find(x => x.code === code);
+  if (!it) return;
+  currentModalCode = code;
+  const rev = getReview(code);
+  document.getElementById('modalTitle').innerHTML = `
+    <span class="code-badge">${it.code}</span>
+    <b style="margin:0 8px;">${it.weapon}</b>
+    <span class="series-badge ${it.isGeneric?'generic':''}">${it.seriesName}</span>
+  `;
+  const refHtml = it.refFile
+    ? `<img src="${it.refFile}" alt="${it.weapon}">`
+    : `<div class="img-placeholder" style="padding:60px 20px;">${it.isGeneric ? 'Vũ khí gốc / Generic (G01–G35)' : 'Chưa có ảnh tự động — hãy bấm "Tìm Google Images" để xem thêm.'}</div>`;
+  document.getElementById('modalBody').innerHTML = `
+    <div class="modal-img-wrap">
+      <div style="color:var(--gold);font-size:12px;margin-bottom:6px;font-weight:700;">ROBLOX STUDIO (${it.folder})</div>
+      <img src="${it.studioFile}" alt="${it.code} Studio">
+    </div>
+    <div class="modal-img-wrap">
+      <div style="color:var(--cyan);font-size:12px;margin-bottom:6px;font-weight:700;">${it.pageTitle ? 'NGUỒN: ' + it.pageTitle : 'ANIME / NGUỒN GỐC'}</div>
+      ${refHtml}
+    </div>
+  `;
+  document.getElementById('modalRateBtns').innerHTML = `
+    <button class="rate-btn ${rev.mark==='ok'?'active-ok':''}" onclick="setMark('${it.code}','ok')">✅ Khớp (1)</button>
+    <button class="rate-btn ${rev.mark==='warn'?'active-warn':''}" onclick="setMark('${it.code}','warn')">⚠️ Chỉnh nhẹ (2)</button>
+    <button class="rate-btn ${rev.mark==='bad'?'active-bad':''}" onclick="setMark('${it.code}','bad')">❌ Sai (3)</button>
+  `;
+  const noteEl = document.getElementById('modalNote');
+  noteEl.value = rev.note || '';
+  noteEl.oninput = () => {
+    const cur = getReview(code);
+    cur.note = noteEl.value;
+    reviews[code] = cur;
+    saveReviews();
+  };
+  document.getElementById('modalLinks').innerHTML = `
+    ${it.sourceUrl ? `<a href="${it.sourceUrl}" target="_blank" rel="noopener">Mở trang Wiki</a>` : ''}
+    <a href="${googleSearchUrl(it)}" target="_blank" rel="noopener">Tìm Google Images</a>
+  `;
+  document.getElementById('modalBg').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('modalBg').classList.remove('open');
+  currentModalCode = null;
+  render();
+}
+
+function stepModal(delta) {
+  if (!currentModalCode || !filtered.length) return;
+  const idx = filtered.findIndex(x => x.code === currentModalCode);
+  if (idx === -1) return;
+  const next = (idx + delta + filtered.length) % filtered.length;
+  openModal(filtered[next].code);
+}
+
+document.getElementById('prevBtn').onclick = () => stepModal(-1);
+document.getElementById('nextBtn').onclick = () => stepModal(1);
+document.getElementById('closeBtn').onclick = closeModal;
+document.getElementById('modalBg').onclick = e => { if (e.target.id === 'modalBg') closeModal(); };
+document.getElementById('search').oninput = render;
+document.getElementById('seriesFilter').onchange = render;
+document.getElementById('statusFilter').onchange = render;
+document.getElementById('hideGeneric').onchange = render;
+document.getElementById('exportBtn').onclick = () => {
+  const blob = new Blob([JSON.stringify(reviews, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'slf_weapon_reviews.json';
+  a.click();
+};
+window.addEventListener('keydown', e => {
+  if (!currentModalCode) return;
+  if (e.target.tagName === 'INPUT') return;
+  if (e.key === 'Escape') closeModal();
+  if (e.key === 'ArrowLeft') stepModal(-1);
+  if (e.key === 'ArrowRight') stepModal(1);
+  if (e.key === '1') setMark(currentModalCode, 'ok');
+  if (e.key === '2') setMark(currentModalCode, 'warn');
+  if (e.key === '3') setMark(currentModalCode, 'bad');
+});
+
+render();
+</script>
+</body>
+</html>

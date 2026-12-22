@@ -1,0 +1,3390 @@
+﻿[
+    {
+        "id":  "B01",
+        "code":  "B01",
+        "anime":  "DQ",
+        "weapon":  "CYPRESS STICK",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B01  /  DQ  /  CYPRESS STICK",
+        "pos":  [
+                    -2043.7,
+                    3.5,
+                    -2602.5
+                ],
+        "size":  [
+                     7.8,
+                     7,
+                     3.5
+                 ],
+        "children":  [
+                         "B01_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B02",
+        "code":  "B02",
+        "anime":  "ER",
+        "weapon":  "CLUB",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B02  /  ER  /  CLUB",
+        "pos":  [
+                    -2030.7,
+                    3.1,
+                    -2602.5
+                ],
+        "size":  [
+                     7.8,
+                     6.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B02_V2"
+                     ]
+    },
+    {
+        "id":  "B03",
+        "code":  "B03",
+        "anime":  "ER",
+        "weapon":  "SHORT SPEAR",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B03  /  ER  /  SHORT SPEAR",
+        "pos":  [
+                    -2017.7,
+                    5.4,
+                    -2602.5
+                ],
+        "size":  [
+                     7.8,
+                     10.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B03_V2"
+                     ]
+    },
+    {
+        "id":  "B04",
+        "code":  "B04",
+        "anime":  "DQ",
+        "weapon":  "COPPER SWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B04  /  DQ  /  COPPER SWORD",
+        "pos":  [
+                    -2095.7,
+                    3.2,
+                    -2618.5
+                ],
+        "size":  [
+                     7.8,
+                     6.4,
+                     3.5
+                 ],
+        "children":  [
+                         "B04_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B05",
+        "code":  "B05",
+        "anime":  "TERRARIA",
+        "weapon":  "COPPER SHORTSWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B05  /  TERRARIA  /  COPPER SHORTSWORD",
+        "pos":  [
+                    -2082.7,
+                    2.4,
+                    -2618.5
+                ],
+        "size":  [
+                     7.8,
+                     4.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B05_V2"
+                     ]
+    },
+    {
+        "id":  "B06",
+        "code":  "B06",
+        "anime":  "ER",
+        "weapon":  "LONGSWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B06  /  ER  /  LONGSWORD",
+        "pos":  [
+                    -2115.2,
+                    3.8,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     7.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B06_V2"
+                     ]
+    },
+    {
+        "id":  "B07",
+        "code":  "B07",
+        "anime":  "ER",
+        "weapon":  "BROADSWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B07  /  ER  /  BROADSWORD",
+        "pos":  [
+                    -2069.7,
+                    3.2,
+                    -2618.5
+                ],
+        "size":  [
+                     7.8,
+                     6.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B07_V2"
+                     ]
+    },
+    {
+        "id":  "B08",
+        "code":  "B08",
+        "anime":  "ER",
+        "weapon":  "SHORT SWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B08  /  ER  /  SHORT SWORD",
+        "pos":  [
+                    -2056.7,
+                    2.6,
+                    -2618.5
+                ],
+        "size":  [
+                     7.8,
+                     5.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B08_V2"
+                     ]
+    },
+    {
+        "id":  "B09",
+        "code":  "B09",
+        "anime":  "ER",
+        "weapon":  "ESTOC",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B09  /  ER  /  ESTOC",
+        "pos":  [
+                    -2043.7,
+                    3.9,
+                    -2618.5
+                ],
+        "size":  [
+                     7.8,
+                     7.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B09_V2"
+                     ]
+    },
+    {
+        "id":  "B10",
+        "code":  "B10",
+        "anime":  "ER",
+        "weapon":  "GREAT KNIFE",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B10  /  ER  /  GREAT KNIFE",
+        "pos":  [
+                    -2030.7,
+                    2.2,
+                    -2618.5
+                ],
+        "size":  [
+                     7.8,
+                     4.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B10_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B11",
+        "code":  "B11",
+        "anime":  "ER",
+        "weapon":  "SCIMITAR",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B11  /  ER  /  SCIMITAR",
+        "pos":  [
+                    -2017.7,
+                    3.4,
+                    -2618.5
+                ],
+        "size":  [
+                     7.8,
+                     6.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B11_V2"
+                     ]
+    },
+    {
+        "id":  "B12",
+        "code":  "B12",
+        "anime":  "ER",
+        "weapon":  "BATTLE AXE",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B12  /  ER  /  BATTLE AXE",
+        "pos":  [
+                    -2095.7,
+                    3.2,
+                    -2634.5
+                ],
+        "size":  [
+                     7.8,
+                     6.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B12_V2"
+                     ]
+    },
+    {
+        "id":  "B13",
+        "code":  "B13",
+        "anime":  "SAO",
+        "weapon":  "SMALL SWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B13  /  SAO  /  SMALL SWORD",
+        "pos":  [
+                    -2082.7,
+                    3,
+                    -2634.5
+                ],
+        "size":  [
+                     7.8,
+                     6,
+                     3.5
+                 ],
+        "children":  [
+                         "B13_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B14",
+        "code":  "B14",
+        "anime":  "SAO",
+        "weapon":  "BRONZE SWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B14  /  SAO  /  BRONZE SWORD",
+        "pos":  [
+                    -2069.7,
+                    3.2,
+                    -2634.5
+                ],
+        "size":  [
+                     7.8,
+                     6.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B14_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B15",
+        "code":  "B15",
+        "anime":  "OG",
+        "weapon":  "MAMON\u0027S GREATSWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B15  /  OG  /  MAMON\u0027S GREATSWORD",
+        "pos":  [
+                    -2056.7,
+                    4.6,
+                    -2634.5
+                ],
+        "size":  [
+                     7.8,
+                     9.2,
+                     3.5
+                 ],
+        "children":  [
+                         "B15_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B16",
+        "code":  "B16",
+        "anime":  "OG",
+        "weapon":  "SMITH\u0027S OLD AXE",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B16  /  OG  /  SMITH\u0027S OLD AXE",
+        "pos":  [
+                    -2043.7,
+                    2.7,
+                    -2634.5
+                ],
+        "size":  [
+                     7.8,
+                     5.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B16_V2"
+                     ]
+    },
+    {
+        "id":  "B17",
+        "code":  "B17",
+        "anime":  "OG",
+        "weapon":  "BLACKSMITH\u0027S HAMMER",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B17  /  OG  /  BLACKSMITH\u0027S HAMMER",
+        "pos":  [
+                    -2030.7,
+                    2.2,
+                    -2634.5
+                ],
+        "size":  [
+                     7.8,
+                     4.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B17_V2"
+                     ]
+    },
+    {
+        "id":  "B18",
+        "code":  "B18",
+        "anime":  "OG",
+        "weapon":  "IDEAL DAGGER",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B18  /  OG  /  IDEAL DAGGER",
+        "pos":  [
+                    -2017.7,
+                    2.2,
+                    -2634.5
+                ],
+        "size":  [
+                     7.8,
+                     4.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B18_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B19",
+        "code":  "B19",
+        "anime":  "SL",
+        "weapon":  "KIM SANGSHIKS STEEL SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B19  /  SL  /  KIM SANGSHIKS STEEL SWORD",
+        "pos":  [
+                    -2076.2,
+                    3.4,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     6.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B19_V2"
+                     ]
+    },
+    {
+        "id":  "B20",
+        "code":  "B20",
+        "anime":  "SL",
+        "weapon":  "KASAKAS VENOM FANG",
+        "folder":  "SLF_V2_120",
+        "label":  "B20  /  SL  /  KASAKAS VENOM FANG",
+        "pos":  [
+                    -2063.2,
+                    2.3,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     4.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B20_V2"
+                     ]
+    },
+    {
+        "id":  "B21",
+        "code":  "B21",
+        "anime":  "BF",
+        "weapon":  "STARTER GREAT SHIELD",
+        "folder":  "SLF_V2_120",
+        "label":  "B21  /  BF  /  STARTER GREAT SHIELD",
+        "pos":  [
+                    -2050.2,
+                    4.4,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     8.8,
+                     3.5
+                 ],
+        "children":  [
+                         "B21_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B22",
+        "code":  "B22",
+        "anime":  "BF",
+        "weapon":  "STARTER SHORT SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B22  /  BF  /  STARTER SHORT SWORD",
+        "pos":  [
+                    -2037.2,
+                    2.5,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     5.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B22_V2"
+                     ]
+    },
+    {
+        "id":  "B23",
+        "code":  "B23",
+        "anime":  "BF",
+        "weapon":  "STARTER TWIN KNIVES",
+        "folder":  "SLF_V2_120",
+        "label":  "B23  /  BF  /  STARTER TWIN KNIVES",
+        "pos":  [
+                    -2024.2,
+                    2.1,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     4.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B23_V2"
+                     ]
+    },
+    {
+        "id":  "B24",
+        "code":  "B24",
+        "anime":  "BF",
+        "weapon":  "NEW MOON",
+        "folder":  "SLF_V2_120",
+        "label":  "B24  /  BF  /  NEW MOON",
+        "pos":  [
+                    -2011.2,
+                    2.7,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     5.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B24_V2"
+                     ]
+    },
+    {
+        "id":  "B25",
+        "code":  "B25",
+        "anime":  "BF",
+        "weapon":  "MIRROR OF THE DARK NIGHT",
+        "folder":  "SLF_V2_120",
+        "label":  "B25  /  BF  /  MIRROR OF THE DARK NIGHT",
+        "pos":  [
+                    -1998.2,
+                    4.2,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     8.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B25_V2"
+                     ]
+    },
+    {
+        "id":  "B26",
+        "code":  "B26",
+        "anime":  "LMS",
+        "weapon":  "HARD IRON SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B26  /  LMS  /  HARD IRON SWORD",
+        "pos":  [
+                    -2115.2,
+                    3,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     6.2,
+                     3.5
+                 ],
+        "children":  [
+                         "B26_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B27",
+        "code":  "B27",
+        "anime":  "LMS",
+        "weapon":  "ZAHAB SCULPTING KNIFE",
+        "folder":  "SLF_V2_120",
+        "label":  "B27  /  LMS  /  ZAHAB SCULPTING KNIFE",
+        "pos":  [
+                    -2102.2,
+                    1.7,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     3.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B27_V2"
+                     ]
+    },
+    {
+        "id":  "B28",
+        "code":  "B28",
+        "anime":  "LMS",
+        "weapon":  "SCULPTURE HAMMER AND CHISEL",
+        "folder":  "SLF_V2_120",
+        "label":  "B28  /  LMS  /  SCULPTURE HAMMER AND CHISEL",
+        "pos":  [
+                    -2089.2,
+                    2.1,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     4.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B28_V2"
+                     ]
+    },
+    {
+        "id":  "B29",
+        "code":  "B29",
+        "anime":  "TKA",
+        "weapon":  "MYRIAD MANIFESTATIONS UMBRELLA",
+        "folder":  "SLF_V2_120",
+        "label":  "B29  /  TKA  /  MYRIAD MANIFESTATIONS UMBRELLA",
+        "pos":  [
+                    -2076.2,
+                    4.5,
+                    -2568.5
+                ],
+        "size":  [
+                     8.5,
+                     9.1,
+                     6.6
+                 ],
+        "children":  [
+                         "Stand",
+                         "B29_V2"
+                     ]
+    },
+    {
+        "id":  "B30",
+        "code":  "B30",
+        "anime":  "G01",
+        "weapon":  "OAK BUCKLER",
+        "folder":  "SLF_V2_120",
+        "label":  "B30  /  G01  /  OAK BUCKLER",
+        "pos":  [
+                    -2063.2,
+                    2.4,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     4.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B30_V2"
+                     ]
+    },
+    {
+        "id":  "B31",
+        "code":  "B31",
+        "anime":  "G02",
+        "weapon":  "ASH KITE",
+        "folder":  "SLF_V2_120",
+        "label":  "B31  /  G02  /  ASH KITE",
+        "pos":  [
+                    -2050.2,
+                    4.2,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     8.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B31_V2"
+                     ]
+    },
+    {
+        "id":  "B32",
+        "code":  "B32",
+        "anime":  "G03",
+        "weapon":  "IRON TOWER",
+        "folder":  "SLF_V2_120",
+        "label":  "B32  /  G03  /  IRON TOWER",
+        "pos":  [
+                    -2037.2,
+                    4.4,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     8.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B32_V2"
+                     ]
+    },
+    {
+        "id":  "B33",
+        "code":  "B33",
+        "anime":  "G04",
+        "weapon":  "SUN DISC",
+        "folder":  "SLF_V2_120",
+        "label":  "B33  /  G04  /  SUN DISC",
+        "pos":  [
+                    -2024.2,
+                    3.2,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     6.5,
+                     3.6
+                 ],
+        "children":  [
+                         "Stand",
+                         "B33_V2"
+                     ]
+    },
+    {
+        "id":  "B34",
+        "code":  "B34",
+        "anime":  "G05",
+        "weapon":  "THORN GUARD",
+        "folder":  "SLF_V2_120",
+        "label":  "B34  /  G05  /  THORN GUARD",
+        "pos":  [
+                    -2011.2,
+                    4,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     8.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B34_V2"
+                     ]
+    },
+    {
+        "id":  "B35",
+        "code":  "B35",
+        "anime":  "G06",
+        "weapon":  "FROST WARD",
+        "folder":  "SLF_V2_120",
+        "label":  "B35  /  G06  /  FROST WARD",
+        "pos":  [
+                    -1998.2,
+                    3.8,
+                    -2568.5
+                ],
+        "size":  [
+                     7.8,
+                     7.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B35_V2"
+                     ]
+    },
+    {
+        "id":  "B36",
+        "code":  "B36",
+        "anime":  "G07",
+        "weapon":  "ROOT STAFF",
+        "folder":  "SLF_V2_120",
+        "label":  "B36  /  G07  /  ROOT STAFF",
+        "pos":  [
+                    -2115.2,
+                    4.7,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     9.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B36_V2"
+                     ]
+    },
+    {
+        "id":  "B37",
+        "code":  "B37",
+        "anime":  "G08",
+        "weapon":  "TIDE TRIDENT",
+        "folder":  "SLF_V2_120",
+        "label":  "B37  /  G08  /  TIDE TRIDENT",
+        "pos":  [
+                    -2102.2,
+                    5.2,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     10.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B37_V2"
+                     ]
+    },
+    {
+        "id":  "B38",
+        "code":  "B38",
+        "anime":  "G09",
+        "weapon":  "DAWN ROD",
+        "folder":  "SLF_V2_120",
+        "label":  "B38  /  G09  /  DAWN ROD",
+        "pos":  [
+                    -2089.2,
+                    3.8,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     7.6,
+                     3.5
+                 ],
+        "children":  [
+                         "B38_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B39",
+        "code":  "B39",
+        "anime":  "G10",
+        "weapon":  "FLAME MAUL",
+        "folder":  "SLF_V2_120",
+        "label":  "B39  /  G10  /  FLAME MAUL",
+        "pos":  [
+                    -2076.2,
+                    3.4,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     6.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B39_V2"
+                     ]
+    },
+    {
+        "id":  "B40",
+        "code":  "B40",
+        "anime":  "G11",
+        "weapon":  "CLOUD FAN",
+        "folder":  "SLF_V2_120",
+        "label":  "B40  /  G11  /  CLOUD FAN",
+        "pos":  [
+                    -2063.2,
+                    3.4,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     6.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B40_V2"
+                     ]
+    },
+    {
+        "id":  "B41",
+        "code":  "B41",
+        "anime":  "G12",
+        "weapon":  "STAR LANCE",
+        "folder":  "SLF_V2_120",
+        "label":  "B41  /  G12  /  STAR LANCE",
+        "pos":  [
+                    -2050.2,
+                    5.7,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     11.4,
+                     3.5
+                 ],
+        "children":  [
+                         "B41_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B42",
+        "code":  "B42",
+        "anime":  "G13",
+        "weapon":  "LOTUS BELL",
+        "folder":  "SLF_V2_120",
+        "label":  "B42  /  G13  /  LOTUS BELL",
+        "pos":  [
+                    -2037.2,
+                    3.2,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     6.4,
+                     3.5
+                 ],
+        "children":  [
+                         "B42_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B43",
+        "code":  "B43",
+        "anime":  "G14",
+        "weapon":  "WILLOW BOW",
+        "folder":  "SLF_V2_120",
+        "label":  "B43  /  G14  /  WILLOW BOW",
+        "pos":  [
+                    -2024.2,
+                    5.1,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     10.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B43_V2"
+                     ]
+    },
+    {
+        "id":  "B44",
+        "code":  "B44",
+        "anime":  "G15",
+        "weapon":  "FALCON BOW",
+        "folder":  "SLF_V2_120",
+        "label":  "B44  /  G15  /  FALCON BOW",
+        "pos":  [
+                    -2011.2,
+                    4,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B44_V2"
+                     ]
+    },
+    {
+        "id":  "B45",
+        "code":  "B45",
+        "anime":  "G16",
+        "weapon":  "MOON RING",
+        "folder":  "SLF_V2_120",
+        "label":  "B45  /  G16  /  MOON RING",
+        "pos":  [
+                    -1998.2,
+                    2.3,
+                    -2552.5
+                ],
+        "size":  [
+                     7.8,
+                     4.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B45_V2"
+                     ]
+    },
+    {
+        "id":  "B46",
+        "code":  "B46",
+        "anime":  "G17",
+        "weapon":  "RUNE TOME",
+        "folder":  "SLF_V2_120",
+        "label":  "B46  /  G17  /  RUNE TOME",
+        "pos":  [
+                    -2115.2,
+                    2.2,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     4.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B46_V2"
+                     ]
+    },
+    {
+        "id":  "B47",
+        "code":  "B47",
+        "anime":  "G18",
+        "weapon":  "JADE CLAWS",
+        "folder":  "SLF_V2_120",
+        "label":  "B47  /  G18  /  JADE CLAWS",
+        "pos":  [
+                    -2102.2,
+                    2.3,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     4.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B47_V2"
+                     ]
+    },
+    {
+        "id":  "B48",
+        "code":  "B48",
+        "anime":  "G19",
+        "weapon":  "SKY HARP",
+        "folder":  "SLF_V2_120",
+        "label":  "B48  /  G19  /  SKY HARP",
+        "pos":  [
+                    -2089.2,
+                    2.6,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     5.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B48_V2"
+                     ]
+    },
+    {
+        "id":  "B49",
+        "code":  "B49",
+        "anime":  "G20",
+        "weapon":  "FROST SCYTHE",
+        "folder":  "SLF_V2_120",
+        "label":  "B49  /  G20  /  FROST SCYTHE",
+        "pos":  [
+                    -2076.2,
+                    5.2,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     10.4,
+                     3.5
+                 ],
+        "children":  [
+                         "B49_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B50",
+        "code":  "B50",
+        "anime":  "ER",
+        "weapon":  "UCHIGATANA",
+        "folder":  "SLF_V2_120",
+        "label":  "B50  /  ER  /  UCHIGATANA",
+        "pos":  [
+                    -2102.2,
+                    3.7,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     7.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B50_V2"
+                     ]
+    },
+    {
+        "id":  "B51",
+        "code":  "B51",
+        "anime":  "SAO",
+        "weapon":  "LAMBENT LIGHT",
+        "folder":  "SLF_V2_120",
+        "label":  "B51  /  SAO  /  LAMBENT LIGHT",
+        "pos":  [
+                    -2063.2,
+                    3.8,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     7.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B51_V2"
+                     ]
+    },
+    {
+        "id":  "B52",
+        "code":  "B52",
+        "anime":  "JJK",
+        "weapon":  "PLAYFUL CLOUD",
+        "folder":  "SLF_V2_120",
+        "label":  "B52  /  JJK  /  PLAYFUL CLOUD",
+        "pos":  [
+                    -2050.2,
+                    2.7,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     5.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B52_V2"
+                     ]
+    },
+    {
+        "id":  "B53",
+        "code":  "B53",
+        "anime":  "JJK",
+        "weapon":  "INVERTED SPEAR OF HEAVEN",
+        "folder":  "SLF_V2_120",
+        "label":  "B53  /  JJK  /  INVERTED SPEAR OF HEAVEN",
+        "pos":  [
+                    -2037.2,
+                    2.3,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     4.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B53_V2"
+                     ]
+    },
+    {
+        "id":  "B54",
+        "code":  "B54",
+        "anime":  "TOG",
+        "weapon":  "BLACK MARCH",
+        "folder":  "SLF_V2_120",
+        "label":  "B54  /  TOG  /  BLACK MARCH",
+        "pos":  [
+                    -2024.2,
+                    4.3,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     8.6,
+                     3.5
+                 ],
+        "children":  [
+                         "B54_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B55",
+        "code":  "B55",
+        "anime":  "BB",
+        "weapon":  "SAW CLEAVER",
+        "folder":  "SLF_V2_120",
+        "label":  "B55  /  BB  /  SAW CLEAVER",
+        "pos":  [
+                    -2011.2,
+                    3.8,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     7.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B55_V2"
+                     ]
+    },
+    {
+        "id":  "B56",
+        "code":  "B56",
+        "anime":  "FF",
+        "weapon":  "BUSTER SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B56  /  FF  /  BUSTER SWORD",
+        "pos":  [
+                    -1998.2,
+                    5.1,
+                    -2536.5
+                ],
+        "size":  [
+                     7.8,
+                     10.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B56_V2"
+                     ]
+    },
+    {
+        "id":  "B57",
+        "code":  "B57",
+        "anime":  "G21",
+        "weapon":  "IRON CROSSBOW",
+        "folder":  "SLF_V2_120",
+        "label":  "B57  /  G21  /  IRON CROSSBOW",
+        "pos":  [
+                    -2115.2,
+                    3,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     6.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B57_V2"
+                     ]
+    },
+    {
+        "id":  "B58",
+        "code":  "B58",
+        "anime":  "G22",
+        "weapon":  "STEEL GAUNTLETS",
+        "folder":  "SLF_V2_120",
+        "label":  "B58  /  G22  /  STEEL GAUNTLETS",
+        "pos":  [
+                    -2102.2,
+                    1.7,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     3.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B58_V2"
+                     ]
+    },
+    {
+        "id":  "B59",
+        "code":  "B59",
+        "anime":  "G23",
+        "weapon":  "ROYAL HALBERD",
+        "folder":  "SLF_V2_120",
+        "label":  "B59  /  G23  /  ROYAL HALBERD",
+        "pos":  [
+                    -2089.2,
+                    6,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     12,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B59_V2"
+                     ]
+    },
+    {
+        "id":  "B60",
+        "code":  "B60",
+        "anime":  "G24",
+        "weapon":  "SHADOW KUSARIGAMA",
+        "folder":  "SLF_V2_120",
+        "label":  "B60  /  G24  /  SHADOW KUSARIGAMA",
+        "pos":  [
+                    -2076.2,
+                    3.4,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     6.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B60_V2"
+                     ]
+    },
+    {
+        "id":  "B61",
+        "code":  "B61",
+        "anime":  "G25",
+        "weapon":  "DESERT KHOPESH",
+        "folder":  "SLF_V2_120",
+        "label":  "B61  /  G25  /  DESERT KHOPESH",
+        "pos":  [
+                    -2063.2,
+                    3.3,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     6.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B61_V2"
+                     ]
+    },
+    {
+        "id":  "B62",
+        "code":  "B62",
+        "anime":  "G26",
+        "weapon":  "STAR ASTROLABE",
+        "folder":  "SLF_V2_120",
+        "label":  "B62  /  G26  /  STAR ASTROLABE",
+        "pos":  [
+                    -2050.2,
+                    2.8,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     5.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B62_V2"
+                     ]
+    },
+    {
+        "id":  "B63",
+        "code":  "B63",
+        "anime":  "G27",
+        "weapon":  "INK BRUSH",
+        "folder":  "SLF_V2_120",
+        "label":  "B63  /  G27  /  INK BRUSH",
+        "pos":  [
+                    -2037.2,
+                    4.3,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     8.7,
+                     3.5
+                 ],
+        "children":  [
+                         "B63_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B64",
+        "code":  "B64",
+        "anime":  "ER",
+        "weapon":  "MOONLIGHT GREATSWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B64  /  ER  /  MOONLIGHT GREATSWORD",
+        "pos":  [
+                    -2024.2,
+                    4.8,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     9.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B64_V2"
+                     ]
+    },
+    {
+        "id":  "B65",
+        "code":  "B65",
+        "anime":  "SH",
+        "weapon":  "SMALL SHIELD",
+        "folder":  "SLF_V2_120",
+        "label":  "B65  /  SH  /  SMALL SHIELD",
+        "pos":  [
+                    -2011.2,
+                    2.1,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     4.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B65_V2"
+                     ]
+    },
+    {
+        "id":  "B66",
+        "code":  "B66",
+        "anime":  "FR",
+        "weapon":  "FRIEREN STAFF",
+        "folder":  "SLF_V2_120",
+        "label":  "B66  /  FR  /  FRIEREN STAFF",
+        "pos":  [
+                    -1998.2,
+                    5,
+                    -2520.5
+                ],
+        "size":  [
+                     7.8,
+                     10,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B66_V2"
+                     ]
+    },
+    {
+        "id":  "B67",
+        "code":  "B67",
+        "anime":  "HK",
+        "weapon":  "PURE NAIL",
+        "folder":  "SLF_V2_120",
+        "label":  "B67  /  HK  /  PURE NAIL",
+        "pos":  [
+                    -2115.2,
+                    3.5,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B67_V2"
+                     ]
+    },
+    {
+        "id":  "B68",
+        "code":  "B68",
+        "anime":  "FF",
+        "weapon":  "BROTHERHOOD",
+        "folder":  "SLF_V2_120",
+        "label":  "B68  /  FF  /  BROTHERHOOD",
+        "pos":  [
+                    -2102.2,
+                    3.7,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     7.4,
+                     3.5
+                 ],
+        "children":  [
+                         "B68_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B69",
+        "code":  "B69",
+        "anime":  "SL",
+        "weapon":  "KNIGHT KILLER",
+        "folder":  "SLF_V2_120",
+        "label":  "B69  /  SL  /  KNIGHT KILLER",
+        "pos":  [
+                    -2089.2,
+                    2.4,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     4.8,
+                     3.5
+                 ],
+        "children":  [
+                         "B69_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B70",
+        "code":  "B70",
+        "anime":  "G28",
+        "weapon":  "FLINTLOCK PISTOL",
+        "folder":  "SLF_V2_120",
+        "label":  "B70  /  G28  /  FLINTLOCK PISTOL",
+        "pos":  [
+                    -2076.2,
+                    1.9,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     3.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B70_V2"
+                     ]
+    },
+    {
+        "id":  "B71",
+        "code":  "B71",
+        "anime":  "G29",
+        "weapon":  "MORNINGSTAR FLAIL",
+        "folder":  "SLF_V2_120",
+        "label":  "B71  /  G29  /  MORNINGSTAR FLAIL",
+        "pos":  [
+                    -2063.2,
+                    4.1,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     8.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B71_V2"
+                     ]
+    },
+    {
+        "id":  "B72",
+        "code":  "B72",
+        "anime":  "G30",
+        "weapon":  "AZURE NAGINATA",
+        "folder":  "SLF_V2_120",
+        "label":  "B72  /  G30  /  AZURE NAGINATA",
+        "pos":  [
+                    -2050.2,
+                    6.6,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     13.3,
+                     3.5
+                 ],
+        "children":  [
+                         "B72_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B73",
+        "code":  "B73",
+        "anime":  "G31",
+        "weapon":  "IRON TONFA",
+        "folder":  "SLF_V2_120",
+        "label":  "B73  /  G31  /  IRON TONFA",
+        "pos":  [
+                    -2037.2,
+                    2.4,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     4.8,
+                     3.5
+                 ],
+        "children":  [
+                         "B73_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B74",
+        "code":  "B74",
+        "anime":  "G32",
+        "weapon":  "OBSIDIAN MACUAHUITL",
+        "folder":  "SLF_V2_120",
+        "label":  "B74  /  G32  /  OBSIDIAN MACUAHUITL",
+        "pos":  [
+                    -2024.2,
+                    3.5,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     7.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B74_V2"
+                     ]
+    },
+    {
+        "id":  "B75",
+        "code":  "B75",
+        "anime":  "G33",
+        "weapon":  "SOUL LANTERN",
+        "folder":  "SLF_V2_120",
+        "label":  "B75  /  G33  /  SOUL LANTERN",
+        "pos":  [
+                    -2011.2,
+                    3,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B75_V2"
+                     ]
+    },
+    {
+        "id":  "B76",
+        "code":  "B76",
+        "anime":  "G34",
+        "weapon":  "SHIP ANCHOR",
+        "folder":  "SLF_V2_120",
+        "label":  "B76  /  G34  /  SHIP ANCHOR",
+        "pos":  [
+                    -1998.2,
+                    3.7,
+                    -2504.5
+                ],
+        "size":  [
+                     7.8,
+                     7.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B76_V2"
+                     ]
+    },
+    {
+        "id":  "B77",
+        "code":  "B77",
+        "anime":  "G35",
+        "weapon":  "DRILL LANCE",
+        "folder":  "SLF_V2_120",
+        "label":  "B77  /  G35  /  DRILL LANCE",
+        "pos":  [
+                    -2115.2,
+                    4.9,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     9.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B77_V2"
+                     ]
+    },
+    {
+        "id":  "B78",
+        "code":  "B78",
+        "anime":  "ID",
+        "weapon":  "NEMESIS BLACK GREATSWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B78  /  ID  /  NEMESIS BLACK GREATSWORD",
+        "pos":  [
+                    -2102.2,
+                    4.7,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     9.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B78_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B79",
+        "code":  "B79",
+        "anime":  "HLW",
+        "weapon":  "ETHANS GOLDEN SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B79  /  HLW  /  ETHANS GOLDEN SWORD",
+        "pos":  [
+                    -2089.2,
+                    3.8,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     7.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B79_V2"
+                     ]
+    },
+    {
+        "id":  "B80",
+        "code":  "B80",
+        "anime":  "LH",
+        "weapon":  "KRUSTYS DOUBLE BATTLE AXE",
+        "folder":  "SLF_V2_120",
+        "label":  "B80  /  LH  /  KRUSTYS DOUBLE BATTLE AXE",
+        "pos":  [
+                    -2076.2,
+                    5.1,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     10.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B80_V2"
+                     ]
+    },
+    {
+        "id":  "B81",
+        "code":  "B81",
+        "anime":  "LH",
+        "weapon":  "STAFF OF THE GREAT SAGE",
+        "folder":  "SLF_V2_120",
+        "label":  "B81  /  LH  /  STAFF OF THE GREAT SAGE",
+        "pos":  [
+                    -2063.2,
+                    5.3,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     10.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B81_V2"
+                     ]
+    },
+    {
+        "id":  "B82",
+        "code":  "B82",
+        "anime":  "LH",
+        "weapon":  "HAKUUN",
+        "folder":  "SLF_V2_120",
+        "label":  "B82  /  LH  /  HAKUUN",
+        "pos":  [
+                    -2050.2,
+                    2.8,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     5.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B82_V2"
+                     ]
+    },
+    {
+        "id":  "B83",
+        "code":  "B83",
+        "anime":  "DM",
+        "weapon":  "HESTIA KNIFE",
+        "folder":  "SLF_V2_120",
+        "label":  "B83  /  DM  /  HESTIA KNIFE",
+        "pos":  [
+                    -2037.2,
+                    2.3,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     4.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B83_V2"
+                     ]
+    },
+    {
+        "id":  "B84",
+        "code":  "B84",
+        "anime":  "ORV",
+        "weapon":  "UNBROKEN FAITH",
+        "folder":  "SLF_V2_120",
+        "label":  "B84  /  ORV  /  UNBROKEN FAITH",
+        "pos":  [
+                    -2024.2,
+                    3.7,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     7.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B84_V2"
+                     ]
+    },
+    {
+        "id":  "B85",
+        "code":  "B85",
+        "anime":  "SMLN",
+        "weapon":  "TWIN FANG DAGGERS",
+        "folder":  "SLF_V2_120",
+        "label":  "B85  /  SMLN  /  TWIN FANG DAGGERS",
+        "pos":  [
+                    -2011.2,
+                    2.2,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     4.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B85_V2"
+                     ]
+    },
+    {
+        "id":  "B86",
+        "code":  "B86",
+        "anime":  "RWL",
+        "weapon":  "VIGRID",
+        "folder":  "SLF_V2_120",
+        "label":  "B86  /  RWL  /  VIGRID",
+        "pos":  [
+                    -1998.2,
+                    3.9,
+                    -2488.5
+                ],
+        "size":  [
+                     7.8,
+                     7.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B86_V2"
+                     ]
+    },
+    {
+        "id":  "B87",
+        "code":  "B87",
+        "anime":  "SSSK",
+        "weapon":  "HAN BINS GREATSWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B87  /  SSSK  /  HAN BINS GREATSWORD",
+        "pos":  [
+                    -2115.2,
+                    5.7,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     11.4,
+                     3.5
+                 ],
+        "children":  [
+                         "B87_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B88",
+        "code":  "B88",
+        "anime":  "RC",
+        "weapon":  "SILVERINE SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B88  /  RC  /  SILVERINE SWORD",
+        "pos":  [
+                    -2102.2,
+                    4.2,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     8.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B88_V2"
+                     ]
+    },
+    {
+        "id":  "B89",
+        "code":  "B89",
+        "anime":  "DME",
+        "weapon":  "KENSUKE",
+        "folder":  "SLF_V2_120",
+        "label":  "B89  /  DME  /  KENSUKE",
+        "pos":  [
+                    -2089.2,
+                    3.4,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     6.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B89_V2"
+                     ]
+    },
+    {
+        "id":  "B90",
+        "code":  "B90",
+        "anime":  "DME",
+        "weapon":  "SENSHIS MITHRIL WOK AND LADLE",
+        "folder":  "SLF_V2_120",
+        "label":  "B90  /  DME  /  SENSHIS MITHRIL WOK AND LADLE",
+        "pos":  [
+                    -2076.2,
+                    2.8,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     5.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B90_V2"
+                     ]
+    },
+    {
+        "id":  "B91",
+        "code":  "B91",
+        "anime":  "TOG",
+        "weapon":  "GREEN APRIL",
+        "folder":  "SLF_V2_120",
+        "label":  "B91  /  TOG  /  GREEN APRIL",
+        "pos":  [
+                    -2063.2,
+                    4.1,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     8.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B91_V2"
+                     ]
+    },
+    {
+        "id":  "B92",
+        "code":  "B92",
+        "anime":  "GOH",
+        "weapon":  "YEOUI",
+        "folder":  "SLF_V2_120",
+        "label":  "B92  /  GOH  /  YEOUI",
+        "pos":  [
+                    -2050.2,
+                    5.6,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     11.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B92_V2"
+                     ]
+    },
+    {
+        "id":  "B93",
+        "code":  "B93",
+        "anime":  "GOH",
+        "weapon":  "CRIMSON GOLD SEALING GOURD",
+        "folder":  "SLF_V2_120",
+        "label":  "B93  /  GOH  /  CRIMSON GOLD SEALING GOURD",
+        "pos":  [
+                    -2037.2,
+                    3,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B93_V2"
+                     ]
+    },
+    {
+        "id":  "B94",
+        "code":  "B94",
+        "anime":  "GOH",
+        "weapon":  "PACHO FAN",
+        "folder":  "SLF_V2_120",
+        "label":  "B94  /  GOH  /  PACHO FAN",
+        "pos":  [
+                    -2024.2,
+                    4.2,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     8.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B94_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B95",
+        "code":  "B95",
+        "anime":  "GOH",
+        "weapon":  "MANDALA",
+        "folder":  "SLF_V2_120",
+        "label":  "B95  /  GOH  /  MANDALA",
+        "pos":  [
+                    -2011.2,
+                    2.9,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     5.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B95_V2"
+                     ]
+    },
+    {
+        "id":  "B96",
+        "code":  "B96",
+        "anime":  "GOH",
+        "weapon":  "INDRAS SCEPTER",
+        "folder":  "SLF_V2_120",
+        "label":  "B96  /  GOH  /  INDRAS SCEPTER",
+        "pos":  [
+                    -1998.2,
+                    5.7,
+                    -2472.5
+                ],
+        "size":  [
+                     7.8,
+                     11.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B96_V2"
+                     ]
+    },
+    {
+        "id":  "B97",
+        "code":  "B97",
+        "anime":  "GOH",
+        "weapon":  "BLADE OF TATHAGATA",
+        "folder":  "SLF_V2_120",
+        "label":  "B97  /  GOH  /  BLADE OF TATHAGATA",
+        "pos":  [
+                    -2115.2,
+                    4.8,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     9.6,
+                     3.5
+                 ],
+        "children":  [
+                         "B97_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B98",
+        "code":  "B98",
+        "anime":  "GOH",
+        "weapon":  "HEAVENLY HALBERD",
+        "folder":  "SLF_V2_120",
+        "label":  "B98  /  GOH  /  HEAVENLY HALBERD",
+        "pos":  [
+                    -2102.2,
+                    6.1,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     12.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B98_V2"
+                     ]
+    },
+    {
+        "id":  "B99",
+        "code":  "B99",
+        "anime":  "GOH",
+        "weapon":  "CANE OF THE SAGE",
+        "folder":  "SLF_V2_120",
+        "label":  "B99  /  GOH  /  CANE OF THE SAGE",
+        "pos":  [
+                    -2089.2,
+                    3.7,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     7.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B99_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B100",
+        "code":  "B100",
+        "anime":  "OL",
+        "weapon":  "STAFF OF AINZ OOAL GOWN",
+        "folder":  "SLF_V2_120",
+        "label":  "B100  /  OL  /  STAFF OF AINZ OOAL GOWN",
+        "pos":  [
+                    -2076.2,
+                    5.8,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     11.6,
+                     3.5
+                 ],
+        "children":  [
+                         "B100_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B101",
+        "code":  "B101",
+        "anime":  "OL",
+        "weapon":  "SPUIT LANCE",
+        "folder":  "SLF_V2_120",
+        "label":  "B101  /  OL  /  SPUIT LANCE",
+        "pos":  [
+                    -2063.2,
+                    6.5,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     13,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B101_V2"
+                     ]
+    },
+    {
+        "id":  "B102",
+        "code":  "B102",
+        "anime":  "OL",
+        "weapon":  "TAKEMIKAZUCHI MK8",
+        "folder":  "SLF_V2_120",
+        "label":  "B102  /  OL  /  TAKEMIKAZUCHI MK8",
+        "pos":  [
+                    -2050.2,
+                    5.3,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     10.7,
+                     3.5
+                 ],
+        "children":  [
+                         "B102_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B103",
+        "code":  "B103",
+        "anime":  "OL",
+        "weapon":  "HOUYIS BOW",
+        "folder":  "SLF_V2_120",
+        "label":  "B103  /  OL  /  HOUYIS BOW",
+        "pos":  [
+                    -2037.2,
+                    4.9,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     9.9,
+                     3.5
+                 ],
+        "children":  [
+                         "B103_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B104",
+        "code":  "B104",
+        "anime":  "OL",
+        "weapon":  "GOD SLAYING EMPEROR BLADE",
+        "folder":  "SLF_V2_120",
+        "label":  "B104  /  OL  /  GOD SLAYING EMPEROR BLADE",
+        "pos":  [
+                    -2024.2,
+                    4.8,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     9.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B104_V2"
+                     ]
+    },
+    {
+        "id":  "B105",
+        "code":  "B105",
+        "anime":  "OL",
+        "weapon":  "SHADOW OF YGGDRASIL",
+        "folder":  "SLF_V2_120",
+        "label":  "B105  /  OL  /  SHADOW OF YGGDRASIL",
+        "pos":  [
+                    -2011.2,
+                    5.5,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     11.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B105_V2"
+                     ]
+    },
+    {
+        "id":  "B106",
+        "code":  "B106",
+        "anime":  "SAO",
+        "weapon":  "ELUCIDATOR",
+        "folder":  "SLF_V2_120",
+        "label":  "B106  /  SAO  /  ELUCIDATOR",
+        "pos":  [
+                    -2089.2,
+                    3.7,
+                    -2584.5
+                ],
+        "size":  [
+                     7.8,
+                     7.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B106_V2"
+                     ]
+    },
+    {
+        "id":  "B107",
+        "code":  "B107",
+        "anime":  "SAO",
+        "weapon":  "DARK REPULSER",
+        "folder":  "SLF_V2_120",
+        "label":  "B107  /  SAO  /  DARK REPULSER",
+        "pos":  [
+                    -1998.2,
+                    3.8,
+                    -2456.5
+                ],
+        "size":  [
+                     7.8,
+                     7.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B107_V2"
+                     ]
+    },
+    {
+        "id":  "B108",
+        "code":  "B108",
+        "anime":  "SAO",
+        "weapon":  "BLUE ROSE SWORD",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B108  /  SAO  /  BLUE ROSE SWORD",
+        "pos":  [
+                    -2095.7,
+                    3.7,
+                    -2602.5
+                ],
+        "size":  [
+                     7.8,
+                     7.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B108_V2"
+                     ]
+    },
+    {
+        "id":  "B109",
+        "code":  "B109",
+        "anime":  "SAO",
+        "weapon":  "NIGHT SKY SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B109  /  SAO  /  NIGHT SKY SWORD",
+        "pos":  [
+                    -2115.2,
+                    3.6,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     7.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B109_V2"
+                     ]
+    },
+    {
+        "id":  "B110",
+        "code":  "B110",
+        "anime":  "SAO",
+        "weapon":  "FRAGRANT OLIVE SWORD",
+        "folder":  "SLF_V2_120",
+        "label":  "B110  /  SAO  /  FRAGRANT OLIVE SWORD",
+        "pos":  [
+                    -2102.2,
+                    3.8,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     7.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B110_V2"
+                     ]
+    },
+    {
+        "id":  "B111",
+        "code":  "B111",
+        "anime":  "SAO",
+        "weapon":  "KAGEMITSU G4",
+        "folder":  "SLF_V2_120",
+        "label":  "B111  /  SAO  /  KAGEMITSU G4",
+        "pos":  [
+                    -2089.2,
+                    4,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     8.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B111_V2"
+                     ]
+    },
+    {
+        "id":  "B112",
+        "code":  "B112",
+        "anime":  "SAO",
+        "weapon":  "PGMULTIMA RATIO HECATE II",
+        "folder":  "SLF_V2_120",
+        "label":  "B112  /  SAO  /  PGMULTIMA RATIO HECATE II",
+        "pos":  [
+                    -2076.2,
+                    4.5,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     9.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B112_V2"
+                     ]
+    },
+    {
+        "id":  "B113",
+        "code":  "B113",
+        "anime":  "AS",
+        "weapon":  "TRIAL MUSKET",
+        "folder":  "SLF_V2_120",
+        "label":  "B113  /  AS  /  TRIAL MUSKET",
+        "pos":  [
+                    -2063.2,
+                    4.9,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     9.8,
+                     3.5
+                 ],
+        "children":  [
+                         "B113_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B114",
+        "code":  "B114",
+        "anime":  "SL",
+        "weapon":  "KAMISH\u0027S WRATH",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B114  /  SL  /  KAMISH\u0027S WRATH",
+        "pos":  [
+                    -2082.7,
+                    2.5,
+                    -2602.5
+                ],
+        "size":  [
+                     7.8,
+                     5.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B114_V2"
+                     ]
+    },
+    {
+        "id":  "B115",
+        "code":  "B115",
+        "anime":  "SL",
+        "weapon":  "DEMON KINGS DAGGERS",
+        "folder":  "SLF_V2_120",
+        "label":  "B115  /  SL  /  DEMON KINGS DAGGERS",
+        "pos":  [
+                    -2050.2,
+                    2.4,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     4.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B115_V2"
+                     ]
+    },
+    {
+        "id":  "B116",
+        "code":  "B116",
+        "anime":  "SL",
+        "weapon":  "KNIGHT KILLER HEAVY",
+        "folder":  "SLF_V2_120",
+        "label":  "B116  /  SL  /  KNIGHT KILLER HEAVY",
+        "pos":  [
+                    -2037.2,
+                    2.7,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     5.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B116_V2"
+                     ]
+    },
+    {
+        "id":  "B117",
+        "code":  "B117",
+        "anime":  "SL",
+        "weapon":  "VULCANS HORN",
+        "folder":  "SLF_V2_120",
+        "label":  "B117  /  SL  /  VULCANS HORN",
+        "pos":  [
+                    -2024.2,
+                    3.2,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     6.5,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B117_V2"
+                     ]
+    },
+    {
+        "id":  "B118",
+        "code":  "B118",
+        "anime":  "SL",
+        "weapon":  "FANG OF RAKAN",
+        "folder":  "SLF_V2_120",
+        "label":  "B118  /  SL  /  FANG OF RAKAN",
+        "pos":  [
+                    -2011.2,
+                    2.4,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     4.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B118_V2"
+                     ]
+    },
+    {
+        "id":  "B119",
+        "code":  "B119",
+        "anime":  "OG",
+        "weapon":  "FAILURE",
+        "folder":  "SLF_V2_120",
+        "label":  "B119  /  OG  /  FAILURE",
+        "pos":  [
+                    -1998.2,
+                    5.4,
+                    -2440.5
+                ],
+        "size":  [
+                     7.8,
+                     10.8,
+                     3.5
+                 ],
+        "children":  [
+                         "B119_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B120",
+        "code":  "B120",
+        "anime":  "OG",
+        "weapon":  "BELIALS STAFF",
+        "folder":  "SLF_V2_120",
+        "label":  "B120  /  OG  /  BELIALS STAFF",
+        "pos":  [
+                    -2115.2,
+                    5.3,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     10.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B120_V2"
+                     ]
+    },
+    {
+        "id":  "B121",
+        "code":  "B121",
+        "anime":  "OG",
+        "weapon":  "RED PHOENIX BOW",
+        "folder":  "SLF_V2_120",
+        "label":  "B121  /  OG  /  RED PHOENIX BOW",
+        "pos":  [
+                    -2102.2,
+                    4.8,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     9.6,
+                     3.5
+                 ],
+        "children":  [
+                         "B121_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B122",
+        "code":  "B122",
+        "anime":  "OG",
+        "weapon":  "IYARUGT",
+        "folder":  "SLF_V2_120",
+        "label":  "B122  /  OG  /  IYARUGT",
+        "pos":  [
+                    -2089.2,
+                    3.9,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     7.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B122_V2"
+                     ]
+    },
+    {
+        "id":  "B123",
+        "code":  "B123",
+        "anime":  "OG",
+        "weapon":  "RAPHAELS SPEAR",
+        "folder":  "SLF_V2_120",
+        "label":  "B123  /  OG  /  RAPHAELS SPEAR",
+        "pos":  [
+                    -2076.2,
+                    6.7,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     13.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B123_V2"
+                     ]
+    },
+    {
+        "id":  "B124",
+        "code":  "B124",
+        "anime":  "OG",
+        "weapon":  "ALEXS MAGIC ENGINEERING GUN",
+        "folder":  "SLF_V2_120",
+        "label":  "B124  /  OG  /  ALEXS MAGIC ENGINEERING GUN",
+        "pos":  [
+                    -2063.2,
+                    2.7,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     5.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B124_V2"
+                     ]
+    },
+    {
+        "id":  "B125",
+        "code":  "B125",
+        "anime":  "GOH",
+        "weapon":  "19YEOUIJU",
+        "folder":  "SLF_V2_120",
+        "label":  "B125  /  GOH  /  19YEOUIJU",
+        "pos":  [
+                    -2050.2,
+                    6,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     12.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B125_V2"
+                     ]
+    },
+    {
+        "id":  "B126",
+        "code":  "B126",
+        "anime":  "GOH",
+        "weapon":  "BONGSEON",
+        "folder":  "SLF_V2_120",
+        "label":  "B126  /  GOH  /  BONGSEON",
+        "pos":  [
+                    -2037.2,
+                    5.1,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     10.3,
+                     3.5
+                 ],
+        "children":  [
+                         "B126_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B127",
+        "code":  "B127",
+        "anime":  "GOH",
+        "weapon":  "BOW OF HERACLES",
+        "folder":  "SLF_V2_120",
+        "label":  "B127  /  GOH  /  BOW OF HERACLES",
+        "pos":  [
+                    -2024.2,
+                    5.4,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     10.8,
+                     3.5
+                 ],
+        "children":  [
+                         "B127_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B128",
+        "code":  "B128",
+        "anime":  "TKA",
+        "weapon":  "EVIL ANNIHILATION",
+        "folder":  "SLF_V2_120",
+        "label":  "B128  /  TKA  /  EVIL ANNIHILATION",
+        "pos":  [
+                    -2011.2,
+                    6.4,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     12.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B128_V2"
+                     ]
+    },
+    {
+        "id":  "B129",
+        "code":  "B129",
+        "anime":  "TKA",
+        "weapon":  "DANCING FIRE FLOWING FLAME",
+        "folder":  "SLF_V2_120",
+        "label":  "B129  /  TKA  /  DANCING FIRE FLOWING FLAME",
+        "pos":  [
+                    -1998.2,
+                    6.3,
+                    -2424.5
+                ],
+        "size":  [
+                     7.8,
+                     12.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B129_V2"
+                     ]
+    },
+    {
+        "id":  "B130",
+        "code":  "B130",
+        "anime":  "TKA",
+        "weapon":  "DEVOURING SUN",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B130  /  TKA  /  DEVOURING SUN",
+        "pos":  [
+                    -2056.7,
+                    3.8,
+                    -2602.5
+                ],
+        "size":  [
+                     7.8,
+                     7.6,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B130_V2"
+                     ]
+    },
+    {
+        "id":  "B131",
+        "code":  "B131",
+        "anime":  "TKA",
+        "weapon":  "ICE RAIN",
+        "folder":  "SLF_V2_120",
+        "label":  "B131  /  TKA  /  ICE RAIN",
+        "pos":  [
+                    -2115.2,
+                    3.7,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     7.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B131_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B132",
+        "code":  "B132",
+        "anime":  "TKA",
+        "weapon":  "DEATH\u0027S HAND",
+        "folder":  "SLF_V2_Wave21",
+        "label":  "B132  /  TKA  /  DEATH\u0027S HAND",
+        "pos":  [
+                    -2069.7,
+                    4.5,
+                    -2602.5
+                ],
+        "size":  [
+                     7.8,
+                     9.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B132_V2"
+                     ]
+    },
+    {
+        "id":  "B133",
+        "code":  "B133",
+        "anime":  "TKA",
+        "weapon":  "SHATTERED FROST AND WILDFIRE",
+        "folder":  "SLF_V2_120",
+        "label":  "B133  /  TKA  /  SHATTERED FROST AND WILDFIRE",
+        "pos":  [
+                    -2102.2,
+                    1.9,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     3.9,
+                     3.5
+                 ],
+        "children":  [
+                         "B133_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B134",
+        "code":  "B134",
+        "anime":  "TOG",
+        "weapon":  "BLACK MARCH AMBER",
+        "folder":  "SLF_V2_120",
+        "label":  "B134  /  TOG  /  BLACK MARCH AMBER",
+        "pos":  [
+                    -2089.2,
+                    4.2,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     8.4,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B134_V2"
+                     ]
+    },
+    {
+        "id":  "B135",
+        "code":  "B135",
+        "anime":  "TOG",
+        "weapon":  "ENRYUS THORN",
+        "folder":  "SLF_V2_120",
+        "label":  "B135  /  TOG  /  ENRYUS THORN",
+        "pos":  [
+                    -2076.2,
+                    3.9,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     7.8,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B135_V2"
+                     ]
+    },
+    {
+        "id":  "B136",
+        "code":  "B136",
+        "anime":  "TOG",
+        "weapon":  "COLORLESS DECEMBER",
+        "folder":  "SLF_V2_120",
+        "label":  "B136  /  TOG  /  COLORLESS DECEMBER",
+        "pos":  [
+                    -2063.2,
+                    4.3,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     8.6,
+                     3.5
+                 ],
+        "children":  [
+                         "B136_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B137",
+        "code":  "B137",
+        "anime":  "TOG",
+        "weapon":  "DONGHAE",
+        "folder":  "SLF_V2_120",
+        "label":  "B137  /  TOG  /  DONGHAE",
+        "pos":  [
+                    -2050.2,
+                    4.1,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     8.3,
+                     3.5
+                 ],
+        "children":  [
+                         "B137_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B138",
+        "code":  "B138",
+        "anime":  "AW",
+        "weapon":  "PILE DRIVER",
+        "folder":  "SLF_V2_120",
+        "label":  "B138  /  AW  /  PILE DRIVER",
+        "pos":  [
+                    -2037.2,
+                    3.4,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     6.8,
+                     3.5
+                 ],
+        "children":  [
+                         "B138_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B139",
+        "code":  "B139",
+        "anime":  "AW",
+        "weapon":  "GALE THRUSTER",
+        "folder":  "SLF_V2_120",
+        "label":  "B139  /  AW  /  GALE THRUSTER",
+        "pos":  [
+                    -2024.2,
+                    3.1,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     6.3,
+                     3.9
+                 ],
+        "children":  [
+                         "Stand",
+                         "B139_V2"
+                     ]
+    },
+    {
+        "id":  "B140",
+        "code":  "B140",
+        "anime":  "AW",
+        "weapon":  "LUCID BLADE",
+        "folder":  "SLF_V2_120",
+        "label":  "B140  /  AW  /  LUCID BLADE",
+        "pos":  [
+                    -2011.2,
+                    3.8,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     7.7,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B140_V2"
+                     ]
+    },
+    {
+        "id":  "B141",
+        "code":  "B141",
+        "anime":  "AW",
+        "weapon":  "CHOIR CHIME",
+        "folder":  "SLF_V2_120",
+        "label":  "B141  /  AW  /  CHOIR CHIME",
+        "pos":  [
+                    -1998.2,
+                    3,
+                    -2408.5
+                ],
+        "size":  [
+                     7.8,
+                     6,
+                     3.6
+                 ],
+        "children":  [
+                         "Stand",
+                         "B141_V2"
+                     ]
+    },
+    {
+        "id":  "B143",
+        "code":  "B143",
+        "anime":  "RK",
+        "weapon":  "SAKABATO",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B143  /  RK  /  SAKABATO",
+        "pos":  [
+                    -2037.2,
+                    3.6,
+                    -2376.5
+                ],
+        "size":  [
+                     7.8,
+                     7.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B143_V2"
+                     ]
+    },
+    {
+        "id":  "B144",
+        "code":  "B144",
+        "anime":  "JJK",
+        "weapon":  "SPLIT SOUL",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B144  /  JJK  /  SPLIT SOUL",
+        "pos":  [
+                    -2076.2,
+                    3.8,
+                    -2392.5
+                ],
+        "size":  [
+                     7.8,
+                     7.7,
+                     3.5
+                 ],
+        "children":  [
+                         "B144_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B145",
+        "code":  "B145",
+        "anime":  "SK",
+        "weapon":  "MORTAL BLADE",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B145  /  SK  /  MORTAL BLADE",
+        "pos":  [
+                    -2102.2,
+                    4.1,
+                    -2376.5
+                ],
+        "size":  [
+                     7.8,
+                     8.2,
+                     3.5
+                 ],
+        "children":  [
+                         "B145_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B146",
+        "code":  "B146",
+        "anime":  "ER",
+        "weapon":  "RIVERS OF BLOOD",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B146  /  ER  /  RIVERS OF BLOOD",
+        "pos":  [
+                    -2063.2,
+                    3.9,
+                    -2376.5
+                ],
+        "size":  [
+                     7.8,
+                     7.9,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B146_V2"
+                     ]
+    },
+    {
+        "id":  "B147",
+        "code":  "B147",
+        "anime":  "INU",
+        "weapon":  "TESSAIGA",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B147  /  INU  /  TESSAIGA",
+        "pos":  [
+                    -2102.2,
+                    4,
+                    -2392.5
+                ],
+        "size":  [
+                     7.8,
+                     8.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B147_V2"
+                     ]
+    },
+    {
+        "id":  "B148",
+        "code":  "B148",
+        "anime":  "MGR",
+        "weapon":  "HF MURASAMA",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B148  /  MGR  /  HF MURASAMA",
+        "pos":  [
+                    -2089.2,
+                    4,
+                    -2392.5
+                ],
+        "size":  [
+                     7.8,
+                     8.1,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B148_V2"
+                     ]
+    },
+    {
+        "id":  "B149",
+        "code":  "B149",
+        "anime":  "NIER",
+        "weapon":  "VIRTUOUS CONTRACT",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B149  /  NIER  /  VIRTUOUS CONTRACT",
+        "pos":  [
+                    -2076.2,
+                    4.1,
+                    -2376.5
+                ],
+        "size":  [
+                     7.8,
+                     8.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B149_V2"
+                     ]
+    },
+    {
+        "id":  "B150",
+        "code":  "B150",
+        "anime":  "ER",
+        "weapon":  "MOONVEIL",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B150  /  ER  /  MOONVEIL",
+        "pos":  [
+                    -2050.2,
+                    4.1,
+                    -2376.5
+                ],
+        "size":  [
+                     7.8,
+                     8.2,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B150_V2"
+                     ]
+    },
+    {
+        "id":  "B159",
+        "code":  "B159",
+        "anime":  "DMC5",
+        "weapon":  "BALROG",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B159  /  DMC5  /  BALROG",
+        "pos":  [
+                    -2037.2,
+                    2.2,
+                    -2392.5
+                ],
+        "size":  [
+                     7.8,
+                     4.5,
+                     3.5
+                 ],
+        "children":  [
+                         "B159_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "B161",
+        "code":  "B161",
+        "anime":  "HADES",
+        "weapon":  "MALPHON",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "B161  /  HADES  /  MALPHON",
+        "pos":  [
+                    -2089.2,
+                    2.1,
+                    -2376.5
+                ],
+        "size":  [
+                     7.8,
+                     4.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "B161_V2"
+                     ]
+    },
+    {
+        "id":  "P01",
+        "code":  "P01",
+        "anime":  "ZZZ",
+        "weapon":  "LIGHTER",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "P01  /  ZZZ  /  LIGHTER",
+        "pos":  [
+                    -2063.2,
+                    2.1,
+                    -2392.5
+                ],
+        "size":  [
+                     7.8,
+                     4.3,
+                     3.5
+                 ],
+        "children":  [
+                         "P01_V2",
+                         "Stand"
+                     ]
+    },
+    {
+        "id":  "P02",
+        "code":  "P02",
+        "anime":  "GI",
+        "weapon":  "WRIOTHESLEY",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "P02  /  GI  /  WRIOTHESLEY",
+        "pos":  [
+                    -2050.2,
+                    2.1,
+                    -2392.5
+                ],
+        "size":  [
+                     7.8,
+                     4.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "P02_V2"
+                     ]
+    },
+    {
+        "id":  "P04",
+        "code":  "P04",
+        "anime":  "FFXIV",
+        "weapon":  "SPHAIRAI",
+        "folder":  "SLF_V2_PriorityAD",
+        "label":  "P04  /  FFXIV  /  SPHAIRAI",
+        "pos":  [
+                    -2024.2,
+                    2.1,
+                    -2392.5
+                ],
+        "size":  [
+                     7.8,
+                     4.3,
+                     3.5
+                 ],
+        "children":  [
+                         "Stand",
+                         "P04_V2"
+                     ]
+    }
+]

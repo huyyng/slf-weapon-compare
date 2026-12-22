@@ -1,0 +1,590 @@
+﻿[
+    {
+        "id":  "signature",
+        "name":  "Vũ khí \u0026 Pháp bảo Đặc sắc Donghua 3D / Manhua (天元笔 · 玄重尺 · 遁天梭 · 非攻 · 魂幡...)",
+        "desc":  "Tuyển chọn các vũ khí \u0026 pháp bảo tạo hình độc đáo nhất từ Nguyên Tôn, Đấu La, Phàm Nhân, Già Thiên, Đấu Phá, Thôn Phệ Tinh Không, Tiên Nghịch, Tần Thời Minh Nguyệt, Nhất Niệm Vĩnh Hằng...",
+        "items":  [
+                      {
+                          "file":  "images/cn-ref/signature/sig_01.jpg",
+                          "label":  "Thiên Nguyên Bút (Nguyên Tôn)",
+                          "query":  "元尊 天元笔 3D 武器",
+                          "url":  "https://vpic-cover.puui.qpic.cn/a35516dbx50/a35516dbx50_1717049865_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_02.jpg",
+                          "label":  "Thiên Nguyên Bút (Nguyên Tôn)",
+                          "query":  "元尊 天元笔 3D 武器",
+                          "url":  "https://vpic-cover.puui.qpic.cn/z3551oynka6/z3551oynka6_1716877925_hz.jpg/496"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_03.jpg",
+                          "label":  "Thất Bảo Lưu Ly Tháp (Đấu La 3D)",
+                          "query":  "斗罗大陆 七宝琉璃塔 3D",
+                          "url":  "https://img.alicdn.com/imgextra/i3/491961199/O1CN01p2FACc1KjC2OpvjQz_!!491961199.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_04.jpg",
+                          "label":  "Thất Bảo Lưu Ly Tháp (Đấu La 3D)",
+                          "query":  "斗罗大陆 七宝琉璃塔 3D",
+                          "url":  "https://img.alicdn.com/imgextra/i3/491961199/O1CN01wFkpX11KjC2P3mNpZ_!!491961199.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_05.jpg",
+                          "label":  "Hải Thần Tam Xoa Kích (Đấu La 3D)",
+                          "query":  "斗罗大陆 海神三叉戟 3D 武器",
+                          "url":  "https://img.alicdn.com/i2/1081758588/O1CN01XGly9m2DJM8z2XIhl_!!1081758588.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_06.jpg",
+                          "label":  "Hải Thần Tam Xoa Kích (Đấu La 3D)",
+                          "query":  "斗罗大陆 海神三叉戟 3D 武器",
+                          "url":  "https://down-my.img.susercontent.com/file/sg-11134201-22120-e42n3paeqmkvdf"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_07.jpg",
+                          "label":  "Huyền Trọng Xích (Đấu Phá 3D)",
+                          "query":  "斗破苍穹 玄重尺 3D 武器",
+                          "url":  "https://img.alicdn.com/imgextra/i2/3357902363/O1CN01ntlKEd1TKIukxOgOY_!!3357902363.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_08.jpg",
+                          "label":  "Huyền Trọng Xích (Đấu Phá 3D)",
+                          "query":  "斗破苍穹 玄重尺 3D 武器",
+                          "url":  "https://img.alicdn.com/i4/279515615/O1CN01w6jvVB1rLieZHTbc4_!!279515615.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_09.jpg",
+                          "label":  "Chưởng Thiên Bình (Phàm Nhân 3D)",
+                          "query":  "凡人修仙传 掌天瓶 3D",
+                          "url":  "https://makerworld.bblmw.com/makerworld/model/DSM00000000379760/design/2024-03-18_964e2cb7dd603.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_10.png",
+                          "label":  "Chưởng Thiên Bình (Phàm Nhân 3D)",
+                          "query":  "凡人修仙传 掌天瓶 3D",
+                          "url":  "https://makerworld.bblmw.cn/makerworld/model/CN56fd8e1f33d96b/design/6e0c5158476fb4c5.png?x-oss-process=image/resize,w_1000/format,webp/ignore-error,1"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_11.webp",
+                          "label":  "Hư Thiên Đỉnh (Phàm Nhân 3D)",
+                          "query":  "凡人修仙传 虚天鼎 3D",
+                          "url":  "https://makerworld.bblmw.com/makerworld/model/US65ff199fbfa701/design/7488404d-1580-4d45-9bbf-57744cc826b6.webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_12.webp",
+                          "label":  "Hư Thiên Đỉnh (Phàm Nhân 3D)",
+                          "query":  "凡人修仙传 虚天鼎 3D",
+                          "url":  "https://makerworld.bblmw.com/makerworld/model/US65ff199fbfa701/design/148e949c-4fe2-473d-95d8-3a6f9c82eeaf.webp?x-oss-process=image/resize,w_1000/format,webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_13.jpg",
+                          "label":  "Vạn Vật Mẫu Khí Đỉnh (Già Thiên 3D)",
+                          "query":  "遮天 万物母气鼎 3D",
+                          "url":  "https://img.alicdn.com/imgextra/i2/2271029172/O1CN01Vmp7NY2HcpqJZe2ra_!!4611686018427381684-0-item_pic.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_14.jpg",
+                          "label":  "Vạn Vật Mẫu Khí Đỉnh (Già Thiên 3D)",
+                          "query":  "遮天 万物母气鼎 3D",
+                          "url":  "https://vpic-cover.puui.qpic.cn/v3180ngqx25/v3180ngqx25_1764054807_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_15.jpg",
+                          "label":  "Độn Thiên Thoa (Thôn Phệ Tinh Không 3D)",
+                          "query":  "吞噬星空 遁天梭 3D",
+                          "url":  "http://u5.iqiyipic.com/image/20230209/9d/ad/pv_5787325780567700_d_601_1248_720.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_16.jpeg",
+                          "label":  "Độn Thiên Thoa (Thôn Phệ Tinh Không 3D)",
+                          "query":  "吞噬星空 遁天梭 3D",
+                          "url":  "https://p0.itc.cn/q_70/images03/20220907/8211ac4985f941b5b49a2d249bf4c023.jpeg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_17.jpg",
+                          "label":  "Diễn Thần Binh (Thôn Phệ Tinh Không 3D)",
+                          "query":  "吞噬星空 衍神兵 3D",
+                          "url":  "https://inews.gtimg.com/om_bt/OkUC8R9wPXeg4cSI-njUiETn6JXBLT-MKdM_C4j7GnRpwAA/641"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_18.jpg",
+                          "label":  "Diễn Thần Binh (Thôn Phệ Tinh Không 3D)",
+                          "query":  "吞噬星空 衍神兵 3D",
+                          "url":  "https://inews.gtimg.com/om_bt/OOAODpD-5v16BSa9aYlL4ca-na-edPQb5h3avhIYz6PDMAA/641"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_19.jpg",
+                          "label":  "Hồn Phiên / Cấm Phiên (Tiên Nghịch 3D)",
+                          "query":  "仙逆 魂幡 法宝 3D",
+                          "url":  "https://img2-tc.tapimg.com/moment/etag/Frp9BVm4vHENY5iWBlwg7MFNukCF_20251113103356.jpg/_tap_ugc.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_20.jpg",
+                          "label":  "Hồn Phiên / Cấm Phiên (Tiên Nghịch 3D)",
+                          "query":  "仙逆 魂幡 法宝 3D",
+                          "url":  "https://i0.hdslb.com/bfs/new_dyn/829eb49be6cae3a19913d0ae5e23d23a2006890358.jpg@1192w"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_21.jpg",
+                          "label":  "Phi Công Cơ Quan (Tần Thời Minh Nguyệt)",
+                          "query":  "秦时明月 非攻 机关 武器 3D",
+                          "url":  "https://bkimg.cdn.bcebos.com/smart/ac345982b2b7d0a249c0157bccef76094a369ace-bkimg-process,v_1,rw_1,rh_1,pad_1,color_ffffff?x-bce-process=image/format,f_auto"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_22.jpg",
+                          "label":  "Phi Công Cơ Quan (Tần Thời Minh Nguyệt)",
+                          "query":  "秦时明月 非攻 机关 武器 3D",
+                          "url":  "https://gbaike-image.cdn.bcebos.com/c2cec3fdfc03924569cfd6ce8b94a4c27c1e25fc/c2cec3fdfc03924569cfd6ce8b94a4c27c1e25fc_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_400,limit_1"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_23.png",
+                          "label":  "Càn Khôn Quyển \u0026 Hỗn Thiên Lăng (3D)",
+                          "query":  "哪吒 乾坤圈 混天绫 3D 法宝",
+                          "url":  "https://cdn.artifactxr.com/thumbnails/seo/nezha-third-prince-with-armillary-sash-wind-fire-wheels-fire-4207.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_24.jpg",
+                          "label":  "Càn Khôn Quyển \u0026 Hỗn Thiên Lăng (3D)",
+                          "query":  "哪吒 乾坤圈 混天绫 3D 法宝",
+                          "url":  "https://pic3.zhimg.com/v2-850197c16515b34c61446a1356fd7ca8_1440w.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_25.jpg",
+                          "label":  "Quy Văn Oa (Nhất Niệm Vĩnh Hằng)",
+                          "query":  "一念永恒 龟纹锅 法宝",
+                          "url":  "https://puui.qpic.cn/vpic_cover/y3368d07avc/y3368d07avc_1672049782_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_26.jpg",
+                          "label":  "Quy Văn Oa (Nhất Niệm Vĩnh Hằng)",
+                          "query":  "一念永恒 龟纹锅 法宝",
+                          "url":  "https://puui.qpic.cn/vcover_hz_pic/0/mzc003p8z48fiva1696142948/0"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_27.jpg",
+                          "label":  "Khổng Tước Linh (Cổ Long / Kiếm hiệp 3D)",
+                          "query":  "孔雀翎 暗器 武器 3D",
+                          "url":  "https://down-tw.img.susercontent.com/file/tw-11134207-7qul3-lhyei7azt09c10"
+                      },
+                      {
+                          "file":  "images/cn-ref/signature/sig_28.jpg",
+                          "label":  "Khổng Tước Linh (Cổ Long / Kiếm hiệp 3D)",
+                          "query":  "孔雀翎 暗器 武器 3D",
+                          "url":  "https://k.sinaimg.cn/n/sinacn10101/240/w642h398/20190806/aa36-iatixpm6515280.jpg/w700d1q75cms.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "brush",
+        "name":  "Cọ vẽ / Bút pháp khí (判官笔 · 法宝毛笔)",
+        "desc":  "Phán Quan Bút, Sơn Hà Bút, Thần Bút trong hoạt hình 3D \u0026 tu tiên Trung Quốc",
+        "items":  [
+                      {
+                          "file":  "images/cn-ref/brush/brush_01.jpg",
+                          "label":  "Phán Quan Bút (Tu tiên 3D)",
+                          "query":  "国漫 3D 判官笔 武器 法宝",
+                          "url":  "https://gd-hbimg.huaban.com/7c1bc50b2d1a5e92702442c8def218959a1dc33b28812-8ID2Jc_fw658webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_02.jpg",
+                          "label":  "Phán Quan Bút (Tu tiên 3D)",
+                          "query":  "国漫 3D 判官笔 武器 法宝",
+                          "url":  "https://gd-hbimg.huaban.com/3665b47cb3d1ae968312b3c60e5c44b9eabc92d65a63a-MWg8J2_fw240"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_03.jpg",
+                          "label":  "Phán Quan Bút (Tu tiên 3D)",
+                          "query":  "国漫 3D 判官笔 武器 法宝",
+                          "url":  "https://gd-hbimg.huaban.com/e5dd5b82beef6403aa790d034c20b14cb96d6583476ee-gHVCf8_fw658webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_04.jpg",
+                          "label":  "Phán Quan Bút (Tu tiên 3D)",
+                          "query":  "国漫 3D 判官笔 武器 法宝",
+                          "url":  "https://gd-hbimg.huaban.com/770d6c6a418c7f161de9557955b28843c079adea128b56-EDVhdG_fw658"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_05.jpg",
+                          "label":  "Thần Bút / Bút pháp khí",
+                          "query":  "修仙 法宝 毛笔 武器 3D",
+                          "url":  "https://www.5883d.com/data/attachment/forum/202303/19/113528eoccp4qkkxcop420.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_06.jpg",
+                          "label":  "Thần Bút / Bút pháp khí",
+                          "query":  "修仙 法宝 毛笔 武器 3D",
+                          "url":  "https://img.cgmodel.com/image/2023/0813/big/1319289-2066062572.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_07.jpg",
+                          "label":  "Thần Bút / Bút pháp khí",
+                          "query":  "修仙 法宝 毛笔 武器 3D",
+                          "url":  "https://gd-hbimg.huaban.com/7c1bc50b2d1a5e92702442c8def218959a1dc33b28812-8ID2Jc_fw658"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_08.png",
+                          "label":  "Thần Bút / Bút pháp khí",
+                          "query":  "修仙 法宝 毛笔 武器 3D",
+                          "url":  "https://img.cgmodel.com/image/2023/0813/cover/1319289-1227957564.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_09.jpg",
+                          "label":  "Bút vẽ tiên hiệp (Concept)",
+                          "query":  "仙侠 武器 毛笔 笔 法宝 原画",
+                          "url":  "https://gd-hbimg.huaban.com/74c5a9cfc299a21382738ec703a53f8d589a9946ab3b4-515ZAn_fw240"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_10.jpg",
+                          "label":  "Bút vẽ tiên hiệp (Concept)",
+                          "query":  "仙侠 武器 毛笔 笔 法宝 原画",
+                          "url":  "https://gd-hbimg.huaban.com/cbc71ad098ed6f2d31a4d0d09ec799d91199fe7aca56-xW5X03_fw658"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_11.jpg",
+                          "label":  "Bút vẽ tiên hiệp (Concept)",
+                          "query":  "仙侠 武器 毛笔 笔 法宝 原画",
+                          "url":  "https://pic.ntimg.cn/file/20250108/35479210_125154030131_2.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/brush/brush_12.jpg",
+                          "label":  "Bút vẽ tiên hiệp (Concept)",
+                          "query":  "仙侠 武器 毛笔 笔 法宝 原画",
+                          "url":  "https://gd-hbimg.huaban.com/26ff01ed429fc203f2edd5d01dc5fff12286ae3ccf1cb-ABkAGS_fw240"
+                      }
+                  ]
+    },
+    {
+        "id":  "bell",
+        "name":  "Chuông pháp khí (东皇钟 · 镇魂钟 · 铃铛)",
+        "desc":  "Đông Hoàng Chung, Hỗn Độn Chung, Trấn Hồn Chung, Nhiếp Hồn Linh trong donghua 3D \u0026 tu tiên",
+        "items":  [
+                      {
+                          "file":  "images/cn-ref/bell/bell_01.png",
+                          "label":  "Đông Hoàng Chung (3D)",
+                          "query":  "东皇钟 国漫 3D 修仙 法宝",
+                          "url":  "https://img.cgmodel.com/image/2024/0613/cover/1093920-412062530.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_02.jpg",
+                          "label":  "Đông Hoàng Chung (3D)",
+                          "query":  "东皇钟 国漫 3D 修仙 法宝",
+                          "url":  "https://img.cgmodel.com/image/2024/0626/big/1093920-2100799130.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_03.jpg",
+                          "label":  "Đông Hoàng Chung (3D)",
+                          "query":  "东皇钟 国漫 3D 修仙 法宝",
+                          "url":  "https://img.cgmodel.com/image/2020/0308/big/886165-1516946719.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_04.png",
+                          "label":  "Đông Hoàng Chung (3D)",
+                          "query":  "东皇钟 国漫 3D 修仙 法宝",
+                          "url":  "https://img.cgmodel.com/image/2024/0626/cover/1093920-330305340.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_05.jpg",
+                          "label":  "Hỗn Độn Chung / Trấn Hồn Chung",
+                          "query":  "混沌钟 镇魂钟 修仙 法宝 3D",
+                          "url":  "https://gd-hbimg.huaban.com/0756dcf7d017da1502e69fd294ee191113ce2ef2420f0-qljcr6_fw658"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_06.jpg",
+                          "label":  "Hỗn Độn Chung / Trấn Hồn Chung",
+                          "query":  "混沌钟 镇魂钟 修仙 法宝 3D",
+                          "url":  "https://i.ytimg.com/vi/FvZ8BHe6vyc/maxresdefault.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_08.jpg",
+                          "label":  "Hỗn Độn Chung / Trấn Hồn Chung",
+                          "query":  "混沌钟 镇魂钟 修仙 法宝 3D",
+                          "url":  "https://pic.ntimg.cn/file/20241105/35479210_133649085136_2.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_09.jpg",
+                          "label":  "Hỗn Độn Chung / Trấn Hồn Chung",
+                          "query":  "混沌钟 镇魂钟 修仙 法宝 3D",
+                          "url":  "https://picx.zhimg.com/v2-19be67dc24d2b54f425afcb1773f4793_1440w.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_10.jpg",
+                          "label":  "Chuông \u0026 Linh pháp khí (Concept)",
+                          "query":  "仙侠 法宝 钟 铃铛 原画 3D",
+                          "url":  "https://img.cgmodel.com/image/2017/1213/big/1126207-377181147.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_11.jpg",
+                          "label":  "Chuông \u0026 Linh pháp khí (Concept)",
+                          "query":  "仙侠 法宝 钟 铃铛 原画 3D",
+                          "url":  "https://img.cgmodel.com/image/2020/1019/cover/842010-1951631315.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_12.jpg",
+                          "label":  "Chuông \u0026 Linh pháp khí (Concept)",
+                          "query":  "仙侠 法宝 钟 铃铛 原画 3D",
+                          "url":  "https://img.cgmodel.com/image/2020/1019/cover/842010-782439762.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/bell/bell_13.jpg",
+                          "label":  "Chuông \u0026 Linh pháp khí (Concept)",
+                          "query":  "仙侠 法宝 钟 铃铛 原画 3D",
+                          "url":  "https://img.cgmodel.com/image/2022/0711/cover/842010-272166799.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "hammer",
+        "name":  "Chùy / Búa ngắn cầm tay (昊天锤 · 短柄战锤)",
+        "desc":  "Hạo Thiên Chùy (Đấu La Đại Lục), Lôi Công Chùy, Bát Lăng Chùy cầm tay trong donghua 3D \u0026 kiếm hiệp",
+        "items":  [
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_01.jpg",
+                          "label":  "Hạo Thiên Chùy (Đấu La 3D)",
+                          "query":  "斗罗大陆 昊天锤 3D 武器",
+                          "url":  "https://img.alicdn.com/i4/279515615/O1CN01oUr1Xa1rLidPRAN4q_!!279515615.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_03.jpg",
+                          "label":  "Hạo Thiên Chùy (Đấu La 3D)",
+                          "query":  "斗罗大陆 昊天锤 3D 武器",
+                          "url":  "https://img.alicdn.com/i2/279515615/O1CN01ZydCNb1rLidLtyToS_!!279515615.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_04.jpg",
+                          "label":  "Hạo Thiên Chùy (Đấu La 3D)",
+                          "query":  "斗罗大陆 昊天锤 3D 武器",
+                          "url":  "http://puui.qpic.cn/vcover_hz_pic/0/3o4kpck1tx8bfb71666837624/0"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_05.png",
+                          "label":  "Hạo Thiên Chùy (Đấu La 3D)",
+                          "query":  "斗罗大陆 昊天锤 3D 武器",
+                          "url":  "https://www.kunduo.com/u/upload/202507/1752022649818263.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_06.jpg",
+                          "label":  "Chùy ngắn / Bát Lăng Chùy",
+                          "query":  "国漫 3D 战锤 短锤 武器 修仙",
+                          "url":  "https://img.cgmodel.com/image/2024/0109/big/662167-676612317.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_07.png",
+                          "label":  "Chùy ngắn / Bát Lăng Chùy",
+                          "query":  "国漫 3D 战锤 短锤 武器 修仙",
+                          "url":  "https://p.cgmol.com/20241113/b_704316_12063189105746919.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_08.png",
+                          "label":  "Chùy ngắn / Bát Lăng Chùy",
+                          "query":  "国漫 3D 战锤 短锤 武器 修仙",
+                          "url":  "https://p.cgmol.com/20230924/b_679282_4311634037800134.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_09.jpg",
+                          "label":  "Chùy ngắn / Bát Lăng Chùy",
+                          "query":  "国漫 3D 战锤 短锤 武器 修仙",
+                          "url":  "http://puui.qpic.cn/vpic_cover/m3282j5hvmj/m3282j5hvmj_hz.jpg/496"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_10.png",
+                          "label":  "Lôi Công Chùy / Pháp chùy",
+                          "query":  "仙侠 武器 锤子 短锤 原画 3D",
+                          "url":  "https://img.cgmodel.com/image/2020/0925/cover/1080745-284007773.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_11.png",
+                          "label":  "Lôi Công Chùy / Pháp chùy",
+                          "query":  "仙侠 武器 锤子 短锤 原画 3D",
+                          "url":  "https://img.cgmodel.com/image/2020/0925/cover/1080745-689985624.png"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_12.jpg",
+                          "label":  "Lôi Công Chùy / Pháp chùy",
+                          "query":  "仙侠 武器 锤子 短锤 原画 3D",
+                          "url":  "https://gd-hbimg.huaban.com/cd3092ede45a45a228fcf8a6d7ab5ee8cc8525fa22f37-yBFt2A_fw658"
+                      },
+                      {
+                          "file":  "images/cn-ref/hammer/hammer_13.png",
+                          "label":  "Lôi Công Chùy / Pháp chùy",
+                          "query":  "仙侠 武器 锤子 短锤 原画 3D",
+                          "url":  "https://img.cgmodel.com/image/2018/1122/big/1136795-1672970123.png"
+                      }
+                  ]
+    },
+    {
+        "id":  "fan",
+        "name":  "Quạt pháp khí (芭蕉扇 · 折扇法宝)",
+        "desc":  "Ba Tiêu Phiến, Chiết Phiến, Ngọc Cốt Phiến trong hoạt hình 3D tu tiên \u0026 kiếm hiệp",
+        "items":  [
+                      {
+                          "file":  "images/cn-ref/fan/fan_01.jpg",
+                          "label":  "Quạt pháp bảo (Donghua 3D)",
+                          "query":  "国漫 3D 折扇 武器 法宝 修仙",
+                          "url":  "https://img.cgmodel.com/image/2020/0707/big/842010-1299875896.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_02.jpg",
+                          "label":  "Quạt pháp bảo (Donghua 3D)",
+                          "query":  "国漫 3D 折扇 武器 法宝 修仙",
+                          "url":  "https://makerworld.bblmw.cn/makerworld/model/CNf92c741771359a/design/8aa0b13fcff39924.jpg?x-oss-process=image/resize,w_1200/ignore-error,1"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_03.jpg",
+                          "label":  "Quạt pháp bảo (Donghua 3D)",
+                          "query":  "国漫 3D 折扇 武器 法宝 修仙",
+                          "url":  "https://img.cgmodel.com/image/2020/1228/big/842010-267777951.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_04.jpg",
+                          "label":  "Quạt pháp bảo (Donghua 3D)",
+                          "query":  "国漫 3D 折扇 武器 法宝 修仙",
+                          "url":  "https://makerworld.bblmw.cn/makerworld/model/CN2fc8af98e60193/design/cae07e1293f74787.jpg?x-oss-process=image/resize,w_1200/ignore-error,1"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_05.jpg",
+                          "label":  "Ba Tiêu Phiến / Tiên phiến",
+                          "query":  "修仙 芭蕉扇 扇子 法宝 3D",
+                          "url":  "https://img.cgmodel.com/image/2020/0926/cover/1398457-1678428514.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_06.jpg",
+                          "label":  "Ba Tiêu Phiến / Tiên phiến",
+                          "query":  "修仙 芭蕉扇 扇子 法宝 3D",
+                          "url":  "https://image.9game.cn/2019/11/15/117231961.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_07.jpg",
+                          "label":  "Ba Tiêu Phiến / Tiên phiến",
+                          "query":  "修仙 芭蕉扇 扇子 法宝 3D",
+                          "url":  "https://img.cgmodel.com/image/2019/1231/cover/886165-290842640.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_08.jpg",
+                          "label":  "Ba Tiêu Phiến / Tiên phiến",
+                          "query":  "修仙 芭蕉扇 扇子 法宝 3D",
+                          "url":  "https://gd-hbimg.huaban.com/90abd82b75b9b6a1fc7498579ff83b05c38708ef145d8-Wi3XIU_fw658"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_09.jpg",
+                          "label":  "Quạt chiến đấu (Concept)",
+                          "query":  "仙侠 武器 折扇 羽扇 原画",
+                          "url":  "https://gd-hbimg.huaban.com/d2c3c06b60feecb8d53134aafcb66c22eacc6513511ed-CjrJkb_fw658webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_10.jpg",
+                          "label":  "Quạt chiến đấu (Concept)",
+                          "query":  "仙侠 武器 折扇 羽扇 原画",
+                          "url":  "https://gd-hbimg.huaban.com/43759586da626f18befc1fee01b60b467aae75e21c5a9-u62Qh2_fw658webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_11.jpg",
+                          "label":  "Quạt chiến đấu (Concept)",
+                          "query":  "仙侠 武器 折扇 羽扇 原画",
+                          "url":  "https://gd-hbimg.huaban.com/ba6ea515e86d660ef5d17518b293b4b8f0b39e7e81ad4-HSh8DX_fw236"
+                      },
+                      {
+                          "file":  "images/cn-ref/fan/fan_12.jpg",
+                          "label":  "Quạt chiến đấu (Concept)",
+                          "query":  "仙侠 武器 折扇 羽扇 原画",
+                          "url":  "https://img.cgmodel.com/image/2020/1008/big/1398457-2003493497.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "artifacts",
+        "name":  "Pháp bảo độc đáo (宝塔 · 葫芦 · 番天印 · 八卦镜 · 拂尘)",
+        "desc":  "Linh Lung Bảo Tháp, Tử Kim Hồ Lô, Phiên Thiên Ấn, Bát Quái Kính, Phất Trần, Cổ Cầm...",
+        "items":  [
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_01.jpg",
+                          "label":  "Linh Lung Bảo Tháp (3D)",
+                          "query":  "修仙 玲珑宝塔 法宝 3D 国漫",
+                          "url":  "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc003ykis4u8yo1741224312/0"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_02.jpg",
+                          "label":  "Linh Lung Bảo Tháp (3D)",
+                          "query":  "修仙 玲珑宝塔 法宝 3D 国漫",
+                          "url":  "https://img.cgmodel.com/image/2020/0315/big/886165-1943233073.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_03.jpg",
+                          "label":  "Linh Lung Bảo Tháp (3D)",
+                          "query":  "修仙 玲珑宝塔 法宝 3D 国漫",
+                          "url":  "https://gd-hbimg.huaban.com/5120e13ae91a847217a201329f847a2515957ffea4a6-3eQSTl_fw658webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_04.jpg",
+                          "label":  "Tử Kim Hồ Lô pháp bảo",
+                          "query":  "修仙 紫金葫芦 法宝 3D 国漫",
+                          "url":  "https://i.ytimg.com/vi/huJz6uUub-M/maxresdefault.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_05.jpg",
+                          "label":  "Tử Kim Hồ Lô pháp bảo",
+                          "query":  "修仙 紫金葫芦 法宝 3D 国漫",
+                          "url":  "https://gd-hbimg.huaban.com/ae054710312621e19052163f8a598ca84ff9720ce2466-1qhqxe_fw658webp"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_06.jpg",
+                          "label":  "Tử Kim Hồ Lô pháp bảo",
+                          "query":  "修仙 紫金葫芦 法宝 3D 国漫",
+                          "url":  "https://gd-hbimg.huaban.com/a10498d954fc81a237738ccd7456d3c559f2d48251a10-91Lgnj_fw658"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_07.jpg",
+                          "label":  "Phiên Thiên Ấn / Ngọc Ấn",
+                          "query":  "修仙 番天印 法宝 3D 国漫",
+                          "url":  "https://bkimg.cdn.bcebos.com/pic/30adcbef76094b3601f8e8eaa1cc7cd98d109d4b?x-bce-process=image/resize,m_lfit,w_536,limit_1/quality,Q_70"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_08.jpg",
+                          "label":  "Phiên Thiên Ấn / Ngọc Ấn",
+                          "query":  "修仙 番天印 法宝 3D 国漫",
+                          "url":  "https://i.ytimg.com/vi/zreBE8DiHgc/maxresdefault.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_09.jpg",
+                          "label":  "Phiên Thiên Ấn / Ngọc Ấn",
+                          "query":  "修仙 番天印 法宝 3D 国漫",
+                          "url":  "https://n.sinaimg.cn/sinacn20200104ac/170/w640h330/20200104/6d57-imrkkfx6527545.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_10.jpg",
+                          "label":  "Bát Quái Kính / Âm Dương Kính",
+                          "query":  "修仙 八卦镜 阴阳镜 法宝 3D",
+                          "url":  "http://img.alicdn.com/imgextra/i2/6000000000198/O1CN01Rt2LLA1DKjOIZb8Wf_!!6000000000198-0-tmap.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_11.jpg",
+                          "label":  "Bát Quái Kính / Âm Dương Kính",
+                          "query":  "修仙 八卦镜 阴阳镜 法宝 3D",
+                          "url":  "https://pic.nximg.cn/file/20230715/14968604_120158322103_2.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_12.jpg",
+                          "label":  "Bát Quái Kính / Âm Dương Kính",
+                          "query":  "修仙 八卦镜 阴阳镜 法宝 3D",
+                          "url":  "https://cbu01.alicdn.com/img/ibank/2017/622/910/5597019226_1787796230.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_13.jpg",
+                          "label":  "Phất Trần / Cổ Cầm pháp khí",
+                          "query":  "仙侠 拂尘 古琴 法宝 武器 3D",
+                          "url":  "https://img.cgmodel.com/image/2020/0409/cover/842010-662060964.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_14.jpg",
+                          "label":  "Phất Trần / Cổ Cầm pháp khí",
+                          "query":  "仙侠 拂尘 古琴 法宝 武器 3D",
+                          "url":  "https://img.cgmodel.com/image/2021/0330/big/842010-277436890.jpg"
+                      },
+                      {
+                          "file":  "images/cn-ref/artifacts/artifacts_15.jpg",
+                          "label":  "Phất Trần / Cổ Cầm pháp khí",
+                          "query":  "仙侠 拂尘 古琴 法宝 武器 3D",
+                          "url":  "https://img.cgmodel.com/image/2021/0330/cover/842010-794442296.jpg"
+                      }
+                  ]
+    }
+]

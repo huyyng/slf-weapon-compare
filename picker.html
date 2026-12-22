@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bộ Duyệt & Lưu Ảnh Vũ Khí / Chiến Giáp — 52 Bộ Donghua 3D</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --panel: #11182c;
+    --card: #161f38;
+    --border: #253356;
+    --text: #e8eefc;
+    --muted: #8fa0c4;
+    --gold: #f5c84c;
+    --cyan: #4fd1ff;
+    --ok: #3ad29f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+  }
+  aside {
+    width: 310px;
+    background: var(--panel);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+  }
+  .aside-head {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .aside-head h2 { margin: 0 0 8px; font-size: 15px; color: var(--gold); }
+  .aside-head input {
+    width: 100%;
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 13px;
+  }
+  .series-list {
+    overflow-y: auto;
+    flex: 1;
+    padding: 8px;
+  }
+  .group-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--cyan);
+    margin: 12px 6px 6px;
+    font-weight: 700;
+  }
+  .s-item {
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+  }
+  .s-item:hover { background: var(--card); color: var(--text); }
+  .s-item.active { background: #233055; color: var(--gold); font-weight: 600; border: 1px solid rgba(245,200,76,0.4); }
+  .s-cn { font-size: 11px; opacity: 0.7; }
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .topbar {
+    padding: 12px 18px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(11, 16, 32, 0.96);
+  }
+  .top-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  .nav-links { display: flex; gap: 8px; }
+  .nav-links a {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 12px;
+    background: var(--card);
+    padding: 5px 10px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+  }
+  .search-bar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .search-bar input {
+    flex: 1;
+    min-width: 240px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 13px;
+  }
+  .search-bar button {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--gold);
+    background: #233055;
+    color: var(--gold);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .preset {
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .preset:hover { border-color: var(--cyan); color: var(--cyan); }
+  .content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 18px 40px;
+  }
+  .status-line {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .cand {
+    background: var(--card);
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    transition: 0.12s;
+  }
+  .cand:hover { border-color: var(--cyan); transform: translateY(-2px); }
+  .cand.saved { border-color: var(--ok); }
+  .cand img {
+    width: 100%;
+    aspect-ratio: 16 / 11;
+    object-fit: contain;
+    background: #080d1a;
+    display: block;
+  }
+  .cand-foot {
+    padding: 7px 10px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .save-pill {
+    background: #1f2e52;
+    color: var(--gold);
+    padding: 3px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .cand.saved .save-pill {
+    background: rgba(58, 210, 159, 0.2);
+    color: var(--ok);
+  }
+</style>
+</head>
+<body>
+<aside>
+  <div class="aside-head">
+    <h2>🐉 52 Bộ Donghua 3D</h2>
+    <input type="text" id="filterSeries" placeholder="Lọc tên bộ (VD: Thôn Phệ, Đấu La...)">
+  </div>
+  <div class="series-list" id="seriesList"></div>
+</aside>
+
+<div class="main">
+  <div class="topbar">
+    <div class="top-row">
+      <div id="curTitle" style="font-weight:700;color:var(--gold);font-size:15px;">Chọn 1 bộ bên trái để tìm ảnh (0 token!)</div>
+      <div class="nav-links">
+        <a href="/cn-series.html" target="_blank">Xem Gallery theo bộ →</a>
+        <a href="/cn-weapons.html" target="_blank">Gallery theo loại</a>
+        <a href="/" target="_blank">154 Model Studio</a>
+      </div>
+    </div>
+    <div class="search-bar">
+      <input type="text" id="queryInput" placeholder="Từ khóa tìm ảnh (tiếng Trung + 动画)...">
+      <input type="text" id="labelInput" placeholder="Tên vũ khí/giáp sẽ lưu (VD: Hắc Thần Sáo Trang)" style="max-width:280px;">
+      <button id="searchBtn">🔍 Tìm 20 ảnh</button>
+    </div>
+    <div class="presets" id="presets"></div>
+  </div>
+  <div class="content">
+    <div class="status-line" id="statusLine">Bấm chọn 1 bộ bên trái và bấm nút loại vũ khí/chiến giáp phía trên → click vào tấm ảnh đẹp để lưu ngay!</div>
+    <div class="grid" id="grid"></div>
+  </div>
+</div>
+
+<script>
+const CATALOG = [
+  { group: '1. Tu Tiên · Huyền Huyễn (32 bộ)', type: 'Donghua 3D · Tu Tiên', items: [
+    ['fanren', 'Phàm Nhân Tu Tiên', '凡人修仙传'],
+    ['wanmei', 'Thế Giới Hoàn Mỹ', '完美世界'],
+    ['zhetian', 'Già Thiên', '遮天'],
+    ['xianni', 'Tiên Nghịch', '仙逆'],
+    ['doupo', 'Đấu Phá Thương Khung', '斗破苍穹'],
+    ['wudong', 'Vũ Động Càn Khôn', '武动乾坤'],
+    ['dazhuzai', 'Đại Chúa Tể', '大主宰'],
+    ['yuanzun', 'Nguyên Tôn', '元尊'],
+    ['douluo', 'Đấu La Đại Lục 1 & 2', '斗罗大陆'],
+    ['shenyin', 'Thần Ấn Vương Tọa', '神印王座'],
+    ['xingchen', 'Tinh Thần Biến', '星辰变'],
+    ['xueying', 'Tuyết Ưng Lĩnh Chủ', '雪鹰领主'],
+    ['cangyuan', 'Thương Nguyên Đồ', '沧元图'],
+    ['zhuxian', 'Tru Tiên', '诛仙'],
+    ['jianlai', 'Kiếm Lai', '剑来'],
+    ['mushen', 'Mục Thần Ký', '牧神记'],
+    ['shixiong', 'Sư Huynh A Sư Huynh', '师兄啊师兄'],
+    ['bailian', 'Bách Luyện Thành Thần', '百炼成神'],
+    ['wushen', 'Võ Thần Chúa Tể', '武神主宰'],
+    ['lianqi', 'Luyện Khí Mười Vạn Năm', '炼气十万年'],
+    ['yongsheng', 'Vĩnh Sinh', '永生'],
+    ['shenmu', 'Thần Mộ', '神墓'],
+    ['changsheng', 'Trường Sinh Giới', '长生界'],
+    ['nitian', 'Nghịch Thiên Tà Thần', '逆天邪神'],
+    ['wanjie_duzun', 'Vạn Giới Độc Tôn', '万界独尊'],
+    ['wanjie_xianzong', 'Vạn Giới Tiên Tung', '万界仙踪'],
+    ['lingjian', 'Linh Kiếm Tôn', '灵剑尊'],
+    ['dubu', 'Độc Bộ Tiêu Dao', '独步逍遥'],
+    ['xingwu', 'Tinh Võ Thần Quyết', '星武神诀'],
+    ['yaoshen', 'Yêu Thần Ký', '妖神记'],
+    ['xixingji', 'Tây Hành Kỷ', '西行纪'],
+    ['wugengji', 'Vũ Canh Kỷ / Phong Thần Kỷ', '武庚纪']
+  ]},
+  { group: '2. Kiếm Hiệp · Cổ Phong 3D (12 bộ)', type: 'Donghua 3D · Kiếm Hiệp', items: [
+    ['qinshi', 'Tần Thời Minh Nguyệt', '秦时明月'],
+    ['tianxing', 'Thiên Hành Cửu Ca', '天行九歌'],
+    ['buliangren', 'Họa Giang Hồ: Bất Lương Nhân', '画江湖之不良人'],
+    ['shaonian', 'Thiếu Niên Ca Hành', '少年歌行'],
+    ['baima', 'Thiếu Niên Bạch Mã Túy Xuân Phong', '少年白马醉春风'],
+    ['anhe', 'Ám Hà Truyện', '暗河传'],
+    ['zhendao', 'Chẩm Đao Ca', '枕刀歌'],
+    ['juedai', 'Tuyệt Đại Song Kiêu 3D', '绝代双骄'],
+    ['shanhe', 'Sơn Hà Kiếm Tâm', '山河剑心'],
+    ['jingshuang', 'Kính Song Thành', '镜双城'],
+    ['junyouyun', 'Quân Hữu Vân', '君有云'],
+    ['zichuan', 'Tử Xuyên', '紫川']
+  ]},
+  { group: '3. Khoa Huyễn · Cơ Giáp · Chiến Giáp 3D (8 bộ)', type: 'Donghua 3D · Cơ Giáp', items: [
+    ['tunshi', 'Thôn Phệ Tinh Không', '吞噬星空'],
+    ['linglong', 'Linh Lung (Incarnation)', '灵笼'],
+    ['xinghai', 'Tinh Hải Kỵ Sĩ', '星骸骑士'],
+    ['xiongbing', 'Hùng Binh Liên / Siêu Thần', '雄兵连'],
+    ['zhanshen', 'Trảm Thần', '斩神之凡尘神域'],
+    ['quanzhi_fashi', 'Toàn Chức Pháp Sư', '全职法师'],
+    ['moshi', 'Mạt Thế Giác Tỉnh', '末世觉醒'],
+    ['juansiliang', 'Quyến Tư Lượng', '眷思量']
+  ]}
+];
+
+const PRESETS = [
+  ['⚔️ Vũ khí', '动画 武器', 'Vũ khí'],
+  ['🏮 Pháp bảo', '动画 法宝', 'Pháp bảo'],
+  ['🛡️ Chiến giáp / Cơ giáp', '动画 战甲 机甲', 'Chiến giáp / Cơ giáp'],
+  ['🖌️ Cọ / Bút', '动画 笔 武器', 'Bút pháp khí'],
+  ['🔔 Chuông', '动画 钟 法宝', 'Chuông pháp khí'],
+  ['🔨 Chùy / Búa', '动画 锤 武器', 'Chùy / Búa'],
+  ['🪭 Quạt', '动画 扇 武器', 'Quạt pháp khí'],
+  ['🗼 Tháp / Đỉnh', '动画 宝塔 鼎', 'Tháp / Đỉnh'],
+  ['🗡️ Kiếm / Đao', '动画 剑 刀 武器', 'Kiếm / Đao']
+];
+
+let selected = { id: 'tunshi', name: 'Thôn Phệ Tinh Không', cn: '吞噬星空', type: 'Donghua 3D · Cơ Giáp' };
+let savedCount = 0;
+
+function renderSidebar() {
+  const q = document.getElementById('filterSeries').value.trim().toLowerCase();
+  const el = document.getElementById('seriesList');
+  el.innerHTML = CATALOG.map(g => {
+    const rows = g.items.filter(([id, vi, cn]) => !q || `${vi} ${cn}`.toLowerCase().includes(q));
+    if (!rows.length) return '';
+    return `<div class="group-title">${g.group}</div>` + rows.map(([id, vi, cn]) => `
+      <div class="s-item ${selected.id===id?'active':''}" onclick="selectSeries('${id}','${vi.replace(/'/g,"\\'")}','${cn}','${g.type}')">
+        <span>${vi}</span><span class="s-cn">${cn}</span>
+      </div>
+    `).join('');
+  }).join('');
+}
+
+function renderPresets() {
+  document.getElementById('presets').innerHTML = PRESETS.map(([btn, suffix, label]) =>
+    `<button class="preset" onclick="runPreset('${suffix}','${label}')">${btn}</button>`
+  ).join('');
+}
+
+function selectSeries(id, name, cn, type) {
+  selected = { id, name, cn, type };
+  document.getElementById('curTitle').textContent = `${name} (${cn})`;
+  renderSidebar();
+  runPreset(type.includes('Cơ Giáp') ? '动画 战甲 机甲' : '动画 武器 法宝', type.includes('Cơ Giáp') ? 'Chiến giáp / Cơ giáp' : 'Vũ khí / Pháp bảo');
+}
+
+function runPreset(suffix, label) {
+  document.getElementById('queryInput').value = `${selected.cn} ${suffix}`;
+  document.getElementById('labelInput').value = label;
+  doSearch();
+}
+
+async function doSearch() {
+  const q = document.getElementById('queryInput').value.trim();
+  if (!q) return;
+  const st = document.getElementById('statusLine');
+  const grid = document.getElementById('grid');
+  st.textContent = `Đang tìm ảnh cho "${q}"...`;
+  grid.innerHTML = '';
+  try {
+    const r = await fetch(`/api/search?q=${encodeURIComponent(q)}`);
+    const data = await r.json();
+    if (!data.ok || !data.urls.length) {
+      st.textContent = `Không tìm thấy ảnh cho "${q}". Thử đổi từ khóa ngắn hơn.`;
+      return;
+    }
+    st.textContent = `Tìm thấy ${data.urls.length} ảnh ứng viên — Click vào ảnh bạn ưng để lưu ngay vào bộ "${selected.name}" (đã lưu phiên này: ${savedCount} ảnh).`;
+    grid.innerHTML = data.urls.map((u, i) => `
+      <div class="cand" id="cand_${i}" onclick="saveImg(${i}, '${u.replace(/'/g,"\\'")}')">
+        <img src="${u}" loading="lazy" onerror="this.parentElement.style.display='none'">
+        <div class="cand-foot">
+          <span style="color:var(--muted)">#${i+1}</span>
+          <span class="save-pill" id="pill_${i}">+ Lưu ảnh này</span>
+        </div>
+      </div>
+    `).join('');
+  } catch (e) {
+    st.textContent = `Lỗi kết nối server cục bộ: ${e}`;
+  }
+}
+
+async function saveImg(idx, url) {
+  const card = document.getElementById(`cand_${idx}`);
+  const pill = document.getElementById(`pill_${idx}`);
+  if (card.classList.contains('saved')) return;
+  pill.textContent = 'Đang lưu...';
+  const weapon = document.getElementById('labelInput').value.trim() || 'Vũ khí / Pháp bảo';
+  const query = document.getElementById('queryInput').value.trim();
+  try {
+    const r = await fetch('/api/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        seriesId: selected.id,
+        seriesName: `${selected.name} (${selected.cn})`,
+        type: selected.type,
+        weapon,
+        query,
+        url
+      })
+    });
+    const res = await r.json();
+    if (res.ok) {
+      card.classList.add('saved');
+      pill.textContent = '✅ Đã lưu!';
+      savedCount++;
+    } else {
+      pill.textContent = '❌ Lỗi tải';
+    }
+  } catch {
+    pill.textContent = '❌ Lỗi mạng';
+  }
+}
+
+document.getElementById('filterSeries').oninput = renderSidebar;
+document.getElementById('searchBtn').onclick = doSearch;
+document.getElementById('queryInput').onkeydown = e => { if (e.key === 'Enter') doSearch(); };
+
+renderSidebar();
+renderPresets();
+selectSeries('tunshi', 'Thôn Phệ Tinh Không', '吞噬星空', 'Donghua 3D · Cơ Giáp');
+</script>
+</body>
+</html>

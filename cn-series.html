@@ -1,0 +1,893 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kho Vũ Khí & Pháp Bảo Theo Từng Bộ Donghua / Manhua Trung Quốc</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --card: #131a2e;
+    --border: #24304f;
+    --text: #e8eefc;
+    --muted: #8fa0c4;
+    --gold: #f5c84c;
+    --cyan: #4fd1ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(11, 16, 32, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 20px;
+  }
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  h1 { margin: 0; font-size: 18px; color: var(--gold); }
+  .nav-links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nav-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 13px;
+    background: #1a2440;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .tab {
+    background: #161f38;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 12.5px;
+  }
+  .tab.active {
+    background: #233055;
+    border-color: var(--gold);
+    color: var(--gold);
+    font-weight: 600;
+  }
+  main {
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  .section {
+    margin-bottom: 36px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+  }
+  .sec-head h2 { margin: 0; font-size: 18px; color: var(--gold); }
+  .badge {
+    background: #1f2e52;
+    color: var(--cyan);
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(79,209,255,0.25);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.12s, border-color 0.12s;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--cyan); }
+  .img-wrap {
+    aspect-ratio: 16 / 10;
+    background: #0a0f1d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .meta {
+    padding: 8px 10px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+  }
+  .meta a { color: var(--cyan); text-decoration: none; font-size: 11px; flex-shrink: 0; }
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 18, 0.94);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    max-width: 92vw;
+    max-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .modal img {
+    max-width: 90vw;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+  }
+  .modal-bar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 14px;
+  }
+  .modal-bar button {
+    background: #1a2440;
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>🐉 Vũ Khí & Pháp Bảo Theo Từng Bộ Donghua 3D / Manhua Trung Quốc</h1>
+    <div class="nav-links">
+      <a class="nav-link" href="/cn-weapons.html">Theo loại vũ khí (Cọ · Chuông · Chùy · Quạt)</a>
+      <a class="nav-link" href="/">← 154 Model Studio</a>
+    </div>
+  </div>
+  <div class="tabs" id="tabs"></div>
+</header>
+<main id="main"></main>
+
+<div class="modal-bg" id="modalBg" onclick="if(event.target.id==='modalBg') closeModal()">
+  <div class="modal">
+    <img id="modalImg" src="">
+    <div class="modal-bar">
+      <span id="modalCaption"></span>
+      <button onclick="closeModal()">✕ Đóng</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const SERIES = [
+    {
+        "id":  "wanmei",
+        "name":  "Thế Giới Hoàn Mỹ (完美世界)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_01.jpg",
+                          "weapon":  "Đại La Kiếm Thai (大罗剑胎)",
+                          "query":  "完美世界 动画 大罗剑胎",
+                          "url":  "https://puui.qpic.cn/vcover_hz_pic/0/mzc003l7gxtxbc91717592220/0"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_02.jpg",
+                          "weapon":  "Đại La Kiếm Thai (大罗剑胎)",
+                          "query":  "完美世界 动画 大罗剑胎",
+                          "url":  "https://vpic-cover.puui.qpic.cn/y31998mdp6e/y31998mdp6e_1776418082_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_03.jpg",
+                          "weapon":  "Tiểu Tháp / Hoang Tháp (小塔 · 荒塔)",
+                          "query":  "完美世界 动画 小塔 荒塔",
+                          "url":  "https://vpic-cover.puui.qpic.cn/m3567g7d6xl/m3567g7d6xl_1729410057_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_04.jpg",
+                          "weapon":  "Tiểu Tháp / Hoang Tháp (小塔 · 荒塔)",
+                          "query":  "完美世界 动画 小塔 荒塔",
+                          "url":  "https://vpic-cover.puui.qpic.cn/f3563ouk7n5/f3563ouk7n5_1725584983_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_05.jpg",
+                          "weapon":  "Đả Thần Thạch (打神石)",
+                          "query":  "完美世界 动画 打神石",
+                          "url":  "http://puui.qpic.cn/vpic_cover/c3313gox7nw/c3313gox7nw_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_06.jpg",
+                          "weapon":  "Đả Thần Thạch (打神石)",
+                          "query":  "完美世界 动画 打神石",
+                          "url":  "https://puui.qpic.cn/vcover_hz_pic/0/mzc003nxcnnxjqz1690816020/0"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_07.jpg",
+                          "weapon":  "Vạn Vật Mẫu Khí Đỉnh (万物母气鼎)",
+                          "query":  "完美世界 动画 万物母气鼎",
+                          "url":  "https://vpic-cover.puui.qpic.cn/m3090qefi7o/m3090qefi7o_1747374194_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_08.jpg",
+                          "weapon":  "Vạn Vật Mẫu Khí Đỉnh (万物母气鼎)",
+                          "query":  "完美世界 动画 万物母气鼎",
+                          "url":  "https://vpic-cover.puui.qpic.cn/s3091o37u1y/s3091o37u1y_1748516487_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_09.jpg",
+                          "weapon":  "Hoàng Điệp \u0026 Chiến Mâu (战矛 · 武器)",
+                          "query":  "完美世界 动画 石昊 战矛 武器",
+                          "url":  "https://img.alicdn.com/bao/uploaded/i4/2811938308/O1CN01n9UwD02BF7IJ9HhRU_!!2811938308.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_11.jpg",
+                          "weapon":  "Hoàng Điệp \u0026 Chiến Mâu (战矛 · 武器)",
+                          "query":  "完美世界 动画 石昊 战矛 武器",
+                          "url":  "https://i0.hdslb.com/bfs/article/67fbe91a8daab0c27a593c7076e71b80233e70a0.jpg@1192w"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_12.jpg",
+                          "weapon":  "Đoạn Kiếm / Pháp bảo (断剑 · 法宝)",
+                          "query":  "完美世界 动画 断剑 法宝",
+                          "url":  "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc003uoqddesgd1774252020/0"
+                      },
+                      {
+                          "file":  "images/cn-series/wanmei/wanmei_13.jpg",
+                          "weapon":  "Đoạn Kiếm / Pháp bảo (断剑 · 法宝)",
+                          "query":  "完美世界 动画 断剑 法宝",
+                          "url":  "https://vcover-vt-pic.puui.qpic.cn/vcover_vt_pic/0/mcv8hkc8zk8lnov1735544792841/0?max_age=7776000"
+                      }
+                  ]
+    },
+    {
+        "id":  "doupo",
+        "name":  "Đấu Phá Thương Khung (斗破苍穹)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/doupo/doupo_01.jpg",
+                          "weapon":  "Huyền Trọng Xích (玄重尺)",
+                          "query":  "斗破苍穹 动画 玄重尺",
+                          "url":  "https://vpic-cover.puui.qpic.cn/r3189gcyx99/r3189gcyx99_1769912975_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_02.jpg",
+                          "weapon":  "Huyền Trọng Xích (玄重尺)",
+                          "query":  "斗破苍穹 动画 玄重尺",
+                          "url":  "https://img.alicdn.com/bao/uploaded/i4/412027362/O1CN01r95cOe24FqjGc6tBZ_!!412027362.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_03.jpg",
+                          "weapon":  "Dược Đỉnh / Hắc Ma Đỉnh (药鼎 · 黑魔鼎)",
+                          "query":  "斗破苍穹 动画 药鼎 黑魔鼎",
+                          "url":  "https://i.ytimg.com/vi/2cHYY-AQ6fE/maxresdefault.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_05.jpg",
+                          "weapon":  "Dược Đỉnh / Hắc Ma Đỉnh (药鼎 · 黑魔鼎)",
+                          "query":  "斗破苍穹 动画 药鼎 黑魔鼎",
+                          "url":  "https://vpic-cover.puui.qpic.cn/g356377864r/g356377864r_1725588471_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_06.jpg",
+                          "weapon":  "Phật Nộ Hỏa Liên (佛怒火莲)",
+                          "query":  "斗破苍穹 动画 佛怒火莲",
+                          "url":  "https://puui.qpic.cn/vpic_cover/m3503tjrnw1/m3503tjrnw1_1677075805_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_07.jpg",
+                          "weapon":  "Phật Nộ Hỏa Liên (佛怒火莲)",
+                          "query":  "斗破苍穹 动画 佛怒火莲",
+                          "url":  "https://puui.qpic.cn/vpic_cover/z350518y5na/z350518y5na_1678446729_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_08.jpg",
+                          "weapon":  "Dị Hỏa (异火)",
+                          "query":  "斗破苍穹 动画 异火 青莲地心火",
+                          "url":  "http://puui.qpic.cn/vcover_hz_pic/0/zs7g8oa4cp30udq1681089479/0"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_09.jpg",
+                          "weapon":  "Dị Hỏa (异火)",
+                          "query":  "斗破苍穹 动画 异火 青莲地心火",
+                          "url":  "https://puui.qpic.cn/vpic_cover/u0046vr8ufk/u0046vr8ufk_1681205338_hz.jpg/496"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_10.jpg",
+                          "weapon":  "Vũ khí Mỹ Đỗ Toa / Hải Ba Đông",
+                          "query":  "斗破苍穹 动画 武器 剑 冰枪",
+                          "url":  "https://img.alicdn.com/bao/uploaded/i2/2200689807180/O1CN01i3yccD22uUZQxyYVt_!!2200689807180.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/doupo/doupo_11.jpg",
+                          "weapon":  "Vũ khí Mỹ Đỗ Toa / Hải Ba Đông",
+                          "query":  "斗破苍穹 动画 武器 剑 冰枪",
+                          "url":  "https://cbu01.alicdn.com/img/ibank/O1CN01MOhXpq1Zx7yPi2Iq3_!!2634203260-0-cib.310x310.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "douluo",
+        "name":  "Đấu La Đại Lục (斗罗大陆)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/douluo/douluo_01.jpg",
+                          "weapon":  "Hạo Thiên Chùy (昊天锤)",
+                          "query":  "斗罗大陆 动画 昊天锤",
+                          "url":  "http://puui.qpic.cn/vpic_cover/l3269at430j/l3269at430j_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_02.jpg",
+                          "weapon":  "Hạo Thiên Chùy (昊天锤)",
+                          "query":  "斗罗大陆 动画 昊天锤",
+                          "url":  "https://puui.qpic.cn/vpic_cover/v3523y3jf5n/v3523y3jf5n_1689600020_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_03.jpg",
+                          "weapon":  "Thất Bảo Lưu Ly Tháp (七宝琉璃塔)",
+                          "query":  "斗罗大陆 动画 七宝琉璃塔",
+                          "url":  "https://puui.qpic.cn/vpic_cover/a3370iao7fe/a3370iao7fe_1673540810_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_04.jpg",
+                          "weapon":  "Thất Bảo Lưu Ly Tháp (七宝琉璃塔)",
+                          "query":  "斗罗大陆 动画 七宝琉璃塔",
+                          "url":  "https://puui.qpic.cn/vpic_cover/q35063du1jv/q35063du1jv_1696586466_hz.jpg/496"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_05.jpg",
+                          "weapon":  "Hải Thần Tam Xoa Kích (海神三叉戟)",
+                          "query":  "斗罗大陆 动画 海神三叉戟",
+                          "url":  "https://puui.qpic.cn/vpic_cover/m3351cyef9m/m3351cyef9m_old_ori.jpg/s640x360"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_06.jpg",
+                          "weapon":  "Hải Thần Tam Xoa Kích (海神三叉戟)",
+                          "query":  "斗罗大陆 动画 海神三叉戟",
+                          "url":  "http://puui.qpic.cn/vpic_cover/e3361i4fdpp/e3361i4fdpp_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_07.jpeg",
+                          "weapon":  "Tu La Ma Kiếm (修罗魔剑)",
+                          "query":  "斗罗大陆 动画 修罗魔剑",
+                          "url":  "https://nie.res.netease.com/r/pic/20241206/4719ea0f-fcda-4789-ab21-117f10792a4d.jpeg"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_08.jpg",
+                          "weapon":  "Tu La Ma Kiếm (修罗魔剑)",
+                          "query":  "斗罗大陆 动画 修罗魔剑",
+                          "url":  "https://puui.qpic.cn/vpic_cover/d3302xflyks/d3302xflyks_1679509064_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_09.jpg",
+                          "weapon":  "Thất Sát Kiếm (七杀剑)",
+                          "query":  "斗罗大陆 动画 七杀剑",
+                          "url":  "https://puui.qpic.cn/vpic_cover/c3122k7edsz/c3122k7edsz_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_10.jpg",
+                          "weapon":  "Thất Sát Kiếm (七杀剑)",
+                          "query":  "斗罗大陆 动画 七杀剑",
+                          "url":  "https://puui.qpic.cn/vpic_cover/q3249hb3tem/q3249hb3tem_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_11.jpg",
+                          "weapon":  "Phá Hồn Thương (破魂枪)",
+                          "query":  "斗罗大陆 动画 破魂枪",
+                          "url":  "http://inews.gtimg.com/newsapp_bt/0/13221468355/641"
+                      },
+                      {
+                          "file":  "images/cn-series/douluo/douluo_12.jpg",
+                          "weapon":  "Phá Hồn Thương (破魂枪)",
+                          "query":  "斗罗大陆 动画 破魂枪",
+                          "url":  "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20220827/0/16/bee64bc71f52fca284e347f9182d0b51.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "fanren",
+        "name":  "Phàm Nhân Tu Tiên (凡人修仙传)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/fanren/fanren_01.jpg",
+                          "weapon":  "Chưởng Thiên Bình (掌天瓶)",
+                          "query":  "凡人修仙传 动画 掌天瓶",
+                          "url":  "https://i0.hdslb.com/bfs/article/3fbdfc82b5032a3ef66a3e7238ef8d07477316442.jpg@1192w"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_02.jpg",
+                          "weapon":  "Chưởng Thiên Bình (掌天瓶)",
+                          "query":  "凡人修仙传 动画 掌天瓶",
+                          "url":  "http://n.sinaimg.cn/sinakd10115/154/w1080h674/20200809/1d81-ixkvvue5442736.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_03.jpg",
+                          "weapon":  "Thanh Trúc Phong Vân Kiếm (青竹蜂云剑)",
+                          "query":  "凡人修仙传 动画 青竹蜂云剑",
+                          "url":  "http://n.sinaimg.cn/sinakd20114/762/w1000h562/20240127/deec-e5997f6d993866dbcc4279460eb89f82.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_04.webp",
+                          "weapon":  "Thanh Trúc Phong Vân Kiếm (青竹蜂云剑)",
+                          "query":  "凡人修仙传 动画 青竹蜂云剑",
+                          "url":  "https://pic.3gbizhi.com/uploadmark/20251228/fceaa7f692202694c7f36b3e29ecbe9b.webp"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_05.jpeg",
+                          "weapon":  "Hư Thiên Đỉnh (虚天鼎)",
+                          "query":  "凡人修仙传 动画 虚天鼎",
+                          "url":  "https://q6.itc.cn/images01/20250221/70dbf67897e5404fbef4459c269d42e9.jpeg"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_06.jpg",
+                          "weapon":  "Hư Thiên Đỉnh (虚天鼎)",
+                          "query":  "凡人修仙传 动画 虚天鼎",
+                          "url":  "http://k.sinaimg.cn/n/sinakd20114/280/w690h390/20241228/9783-90933c37e326be47898d3c00b45581a4.jpg/w700d1q75cms.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_07.jpg",
+                          "weapon":  "Phong Lôi Sí (风雷翅)",
+                          "query":  "凡人修仙传 动画 风雷翅",
+                          "url":  "https://i2.hdslb.com/bfs/archive/a8cdb241f426ce0622e09f1d0e29456a4b823d54.jpg@1200w_630h"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_08.jpg",
+                          "weapon":  "Phong Lôi Sí (风雷翅)",
+                          "query":  "凡人修仙传 动画 风雷翅",
+                          "url":  "https://n.sinaimg.cn/sinakd20114/715/w974h541/20221015/718e-b8e132e954979a7e0bb31fc81c1eef57.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_09.png",
+                          "weapon":  "Pháp bảo \u0026 Trấn Hồn Chung (法宝)",
+                          "query":  "凡人修仙传 动画 法宝 钟 剑",
+                          "url":  "https://i0.hdslb.com/bfs/article/c8da5b1e313e137400f51f3c585425e6e97a8021.png@1192w"
+                      },
+                      {
+                          "file":  "images/cn-series/fanren/fanren_10.jpg",
+                          "weapon":  "Pháp bảo \u0026 Trấn Hồn Chung (法宝)",
+                          "query":  "凡人修仙传 动画 法宝 钟 剑",
+                          "url":  "https://pica.zhimg.com/v2-84ea08d9553ad19b0d32cb51f9e8ef72_1440w.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "zhetian",
+        "name":  "Già Thiên (遮天)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_01.jpg",
+                          "weapon":  "Vạn Vật Mẫu Khí Đỉnh (万物母气鼎)",
+                          "query":  "遮天 动画 万物母气鼎",
+                          "url":  "https://inews.gtimg.com/om_bt/OXaUa3ZgSIds7ApKYWfZHh3spJ-SYHfD7lrV0KRerze5QAA/641"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_02.jpg",
+                          "weapon":  "Vạn Vật Mẫu Khí Đỉnh (万物母气鼎)",
+                          "query":  "遮天 动画 万物母气鼎",
+                          "url":  "https://vpic-cover.puui.qpic.cn/v3180ngqx25/v3180ngqx25_1764054807_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_03.jpg",
+                          "weapon":  "Hư Không Kính (虚空镜)",
+                          "query":  "遮天 动画 虚空镜",
+                          "url":  "https://vpic-cover.puui.qpic.cn/v35486198ir/v35486198ir_1715154003_hz.jpg/496"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_04.jpg",
+                          "weapon":  "Hư Không Kính (虚空镜)",
+                          "query":  "遮天 动画 虚空镜",
+                          "url":  "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc003xa91lti171778745463/0"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_05.jpg",
+                          "weapon":  "Hằng Vũ Lô (恒宇炉)",
+                          "query":  "遮天 动画 恒宇炉",
+                          "url":  "https://vpic-cover.puui.qpic.cn/y3566phgmzx/y3566phgmzx_1727947800_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_06.jpg",
+                          "weapon":  "Hằng Vũ Lô (恒宇炉)",
+                          "query":  "遮天 动画 恒宇炉",
+                          "url":  "https://vpic-cover.puui.qpic.cn/r31784q5x5z/r31784q5x5z_1762847503_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_07.jpg",
+                          "weapon":  "Hỗn Độn Thanh Liên (混沌青莲)",
+                          "query":  "遮天 动画 混沌青莲",
+                          "url":  "https://vpic-cover.puui.qpic.cn/g3199mvqvug/g3199mvqvug_1776230608_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_08.jpg",
+                          "weapon":  "Hỗn Độn Thanh Liên (混沌青莲)",
+                          "query":  "遮天 动画 混沌青莲",
+                          "url":  "http://k.sinaimg.cn/n/sinakd20122/797/w1024h573/20240618/1bac-cce6bfea45c30e7768daeb6417ae1111.jpg/w700d1q75cms.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_09.jpg",
+                          "weapon":  "Vô Thủy Chung (无始钟)",
+                          "query":  "遮天 动画 无始钟",
+                          "url":  "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc0033t8cg9vo01773209951/0"
+                      },
+                      {
+                          "file":  "images/cn-series/zhetian/zhetian_10.jpg",
+                          "weapon":  "Vô Thủy Chung (无始钟)",
+                          "query":  "遮天 动画 无始钟",
+                          "url":  "https://vpic-cover.puui.qpic.cn/a3177wi7h9h/a3177wi7h9h_1762331077_hz.jpg/496"
+                      }
+                  ]
+    },
+    {
+        "id":  "xianni",
+        "name":  "Tiên Nghịch (仙逆)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/xianni/xianni_01.jpg",
+                          "weapon":  "Thiên Nghịch Châu (天逆珠)",
+                          "query":  "仙逆 动画 天逆珠",
+                          "url":  "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc003rfaw8p52k1779520745/0"
+                      },
+                      {
+                          "file":  "images/cn-series/xianni/xianni_02.jpg",
+                          "weapon":  "Thiên Nghịch Châu (天逆珠)",
+                          "query":  "仙逆 动画 天逆珠",
+                          "url":  "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc003i4mi2i8661779523691/0"
+                      },
+                      {
+                          "file":  "images/cn-series/xianni/xianni_03.jpg",
+                          "weapon":  "Thập Ức Tôn Hồn Phiên (魂幡)",
+                          "query":  "仙逆 动画 魂幡 禁幡",
+                          "url":  "https://vpic-cover.puui.qpic.cn/k3091mlxlb7/k3091mlxlb7_1748415478_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/xianni/xianni_04.jpg",
+                          "weapon":  "Thập Ức Tôn Hồn Phiên (魂幡)",
+                          "query":  "仙逆 动画 魂幡 禁幡",
+                          "url":  "https://vpic-cover.puui.qpic.cn/k309284xzle/k309284xzle_1749470924_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/xianni/xianni_05.jpg",
+                          "weapon":  "Xạ Thần Xa (射神车)",
+                          "query":  "仙逆 动画 射神车",
+                          "url":  "https://vpic-cover.puui.qpic.cn/y3188uflal2/y3188uflal2_1769419613_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/xianni/xianni_06.jpg",
+                          "weapon":  "Xạ Thần Xa (射神车)",
+                          "query":  "仙逆 动画 射神车",
+                          "url":  "https://vpic-cover.puui.qpic.cn/v3574to7uks/v3574to7uks_1734847514_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/xianni/xianni_07.jpg",
+                          "weapon":  "Kiếm \u0026 Pháp bảo (法宝)",
+                          "query":  "仙逆 动画 王林 法宝 武器",
+                          "url":  "https://puui.qpic.cn/vpic_cover/p3503ahqwo8/p3503ahqwo8_1695753402_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/xianni/xianni_08.jpg",
+                          "weapon":  "Kiếm \u0026 Pháp bảo (法宝)",
+                          "query":  "仙逆 动画 王林 法宝 武器",
+                          "url":  "https://vcover-hz-pic.puui.qpic.cn/vcover_hz_pic/0/mzc003ykis4u8yo1741224312/0"
+                      }
+                  ]
+    },
+    {
+        "id":  "tunshi",
+        "name":  "Thôn Phệ Tinh Không (吞噬星空)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_01.jpg",
+                          "weapon":  "Độn Thiên Thoa (遁天梭)",
+                          "query":  "吞噬星空 动画 遁天梭",
+                          "url":  "https://puui.qpic.cn/vpic_cover/r3363yvzide/r3363yvzide_1668516671_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_02.jpg",
+                          "weapon":  "Độn Thiên Thoa (遁天梭)",
+                          "query":  "吞噬星空 动画 遁天梭",
+                          "url":  "https://puui.qpic.cn/vcover_hz_pic/0/mzc003kqkvrdzjn1720686203/0?max_age=7776000"
+                      },
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_03.jpg",
+                          "weapon":  "Diễn Thần Binh (衍神兵)",
+                          "query":  "吞噬星空 动画 衍神兵",
+                          "url":  "https://inews.gtimg.com/om_bt/OkUC8R9wPXeg4cSI-njUiETn6JXBLT-MKdM_C4j7GnRpwAA/641"
+                      },
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_04.jpg",
+                          "weapon":  "Diễn Thần Binh (衍神兵)",
+                          "query":  "吞噬星空 动画 衍神兵",
+                          "url":  "http://puui.qpic.cn/vpic_cover/g30978k857o/g30978k857o_hz.jpg/496"
+                      },
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_06.jpg",
+                          "weapon":  "Huyết Ảnh Chiến Đao (血影战刀)",
+                          "query":  "吞噬星空 动画 血影战刀",
+                          "url":  "http://puui.qpic.cn/vcover_hz_pic/0/oovb0vunwmtfrce1683511846/0"
+                      },
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_07.webp",
+                          "weapon":  "Huyết Ảnh Chiến Đao (血影战刀)",
+                          "query":  "吞噬星空 动画 血影战刀",
+                          "url":  "https://cdn.talechi.com/uploads/2025-7-10/1752115890748.webp"
+                      },
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_08.jpg",
+                          "weapon":  "Phi Đao / Niệm Lực Binh Khí (念力兵器)",
+                          "query":  "吞噬星空 动画 飞刀 武器",
+                          "url":  "https://puui.qpic.cn/vcover_vt_pic/0/324olz7ilvo2j5f1696297682661/0?max_age=7776000"
+                      },
+                      {
+                          "file":  "images/cn-series/tunshi/tunshi_09.jpg",
+                          "weapon":  "Phi Đao / Niệm Lực Binh Khí (念力兵器)",
+                          "query":  "吞噬星空 动画 飞刀 武器",
+                          "url":  "https://vpic-cover.puui.qpic.cn/i3171riyd8m/i3171riyd8m_1757942768_hz.jpg/1280"
+                      }
+                  ]
+    },
+    {
+        "id":  "qinshi",
+        "name":  "Tần Thời Minh Nguyệt (秦时明月)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_01.jpg",
+                          "weapon":  "Uyên Hồng (渊虹)",
+                          "query":  "秦时明月 动画 渊虹 剑",
+                          "url":  "https://pic.baike.soso.com/ugc/baikepic2/1284/20230323180211-1755459797_jpeg_1200_800_282021.jpg/1284"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_02.jpg",
+                          "weapon":  "Uyên Hồng (渊虹)",
+                          "query":  "秦时明月 动画 渊虹 剑",
+                          "url":  "http://puui.qpic.cn/vpic_cover/n3164veb0t2/n3164veb0t2_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_03.jpg",
+                          "weapon":  "Sa Xỉ (鲨齿)",
+                          "query":  "秦时明月 动画 鲨齿 剑",
+                          "url":  "https://pic.nximg.cn/file/20230605/12402381_143057790193_2.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_05.png",
+                          "weapon":  "Sa Xỉ (鲨齿)",
+                          "query":  "秦时明月 动画 鲨齿 剑",
+                          "url":  "https://np.elegoo.com.cn/images/bbd373cfca5afb6a2037a9128a50c2a9df2b294313a933c124f6476087086e6b-1768636272255-2db0bc8b628fd3ae99277ed774834da30c099e4e4435ec75b436940bf43f01de.png?x-oss-process=image/resize,w_1200/format,webp"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_06.jpg",
+                          "weapon":  "Mặc Mi (墨眉)",
+                          "query":  "秦时明月 动画 墨眉 剑",
+                          "url":  "http://image.samanlehua.com/file/userfiles/images/325345/8.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_07.jpg",
+                          "weapon":  "Mặc Mi (墨眉)",
+                          "query":  "秦时明月 动画 墨眉 剑",
+                          "url":  "https://img.alicdn.com/i1/67870388/O1CN01GFORJN1EjkbO8wCqX_!!67870388.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_08.jpg",
+                          "weapon":  "Phi Công Cơ Quan (非攻)",
+                          "query":  "秦时明月 动画 非攻 机关",
+                          "url":  "http://puui.qpic.cn/vpic_cover/l3344bdfm9v/l3344bdfm9v_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_09.jpg",
+                          "weapon":  "Phi Công Cơ Quan (非攻)",
+                          "query":  "秦时明月 动画 非攻 机关",
+                          "url":  "https://nie.res.netease.com/r/pic/20240923/06770ccb-c4c5-485e-b181-34a9ebf37711.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_10.jpg",
+                          "weapon":  "Thủy Hàn Kiếm (水寒剑)",
+                          "query":  "秦时明月 动画 水寒剑",
+                          "url":  "https://bkimg.cdn.bcebos.com/pic/e824b899a9014c08e51a90e60c7b02087bf4f454?x-bce-process=image/format,f_auto/resize,m_lfit,limit_1,h_420"
+                      },
+                      {
+                          "file":  "images/cn-series/qinshi/qinshi_11.jpg",
+                          "weapon":  "Thủy Hàn Kiếm (水寒剑)",
+                          "query":  "秦时明月 动画 水寒剑",
+                          "url":  "https://so1.360tres.com/t013bc1dfff4f1aad2e.jpg"
+                      }
+                  ]
+    },
+    {
+        "id":  "yuanzun",
+        "name":  "Nguyên Tôn (元尊)",
+        "type":  "Donghua 3D \u0026 Manhua",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/yuanzun/yuanzun_02.jpg",
+                          "weapon":  "Thiên Nguyên Bút (天元笔 - Donghua)",
+                          "query":  "元尊 动画 天元笔",
+                          "url":  "https://i.ytimg.com/vi/qcdcB6Fld-I/maxresdefault.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/yuanzun/yuanzun_03.jpg",
+                          "weapon":  "Thiên Nguyên Bút (天元笔 - Donghua)",
+                          "query":  "元尊 动画 天元笔",
+                          "url":  "https://vpic-cover.puui.qpic.cn/z3551oynka6/z3551oynka6_1716877925_hz.jpg/496"
+                      },
+                      {
+                          "file":  "images/cn-series/yuanzun/yuanzun_04.jpg",
+                          "weapon":  "Thiên Nguyên Bút (天元笔 - Manhua)",
+                          "query":  "元尊 漫画 天元笔",
+                          "url":  "http://inews.gtimg.com/newsapp_ls/0/14673548897_640330/0"
+                      },
+                      {
+                          "file":  "images/cn-series/yuanzun/yuanzun_05.jpg",
+                          "weapon":  "Thiên Nguyên Bút (天元笔 - Manhua)",
+                          "query":  "元尊 漫画 天元笔",
+                          "url":  "https://puui.qpic.cn/vcover_vt_pic/0/mzc00200lopevdk1642149338458/450?max_age=7776000"
+                      },
+                      {
+                          "file":  "images/cn-series/yuanzun/yuanzun_06.jpg",
+                          "weapon":  "Nguyên Binh \u0026 Pháp bảo (元兵)",
+                          "query":  "元尊 动画 武器 元兵",
+                          "url":  "https://inews.gtimg.com/om_bt/O4gRqWqxrQlvgVUHSL2Ia6fjR8nUwSMZAMrHtuDfC3JYkAA/1000"
+                      },
+                      {
+                          "file":  "images/cn-series/yuanzun/yuanzun_08.png",
+                          "weapon":  "Nguyên Binh \u0026 Pháp bảo (元兵)",
+                          "query":  "元尊 动画 武器 元兵",
+                          "url":  "https://img1.dancihu.com/2023-12-04/14889324-d272-94c0-b085-14e930ec5321.png"
+                      }
+                  ]
+    },
+    {
+        "id":  "shaonian",
+        "name":  "Thiếu Niên Ca Hành (少年歌行)",
+        "type":  "Donghua 3D",
+        "items":  [
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_01.jpg",
+                          "weapon":  "Vô Cực Côn (无极棍)",
+                          "query":  "少年歌行 动画 无极棍",
+                          "url":  "https://n.sinaimg.cn/sinacn20118/600/w1920h1080/20190131/4779-hsmkfym9675241.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_02.jpg",
+                          "weapon":  "Vô Cực Côn (无极棍)",
+                          "query":  "少年歌行 动画 无极棍",
+                          "url":  "http://i2.hdslb.com/bfs/archive/2cc1fb8c6c1916783c4239ac4411d352c28c5934.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_03.jpg",
+                          "weapon":  "Thiết Mã Băng Hà (铁马冰河)",
+                          "query":  "少年歌行 动画 铁马冰河 剑",
+                          "url":  "https://n.sinaimg.cn/sinakd20230103ac/658/w1240h1018/20230103/1ad8-4f51ffa34c9a18dd0cacc77419a918cc.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_04.jpg",
+                          "weapon":  "Thiết Mã Băng Hà (铁马冰河)",
+                          "query":  "少年歌行 动画 铁马冰河 剑",
+                          "url":  "http://k.sinaimg.cn/n/sinacn20191207ac/240/w640h400/20191207/a656-ikhvemy9337238.jpg/w700d1q75cms.jpg"
+                      },
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_05.jpg",
+                          "weapon":  "Ngân Nguyệt Thương / Thương pháp (枪)",
+                          "query":  "少年歌行 动画 司空千落 枪",
+                          "url":  "https://gd-hbimg.huaban.com/e96e6095149cb8e6834250cdf25ca1c57dcfb0d657a65-Xt32JB_fw658"
+                      },
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_06.jpg",
+                          "weapon":  "Ngân Nguyệt Thương / Thương pháp (枪)",
+                          "query":  "少年歌行 动画 司空千落 枪",
+                          "url":  "http://puui.qpic.cn/vpic_cover/r3067k7vzw1/r3067k7vzw1_hz.jpg/1280"
+                      },
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_07.jpg",
+                          "weapon":  "Vũ khí kiếm hiệp (剑 · 扇)",
+                          "query":  "少年歌行 动画 武器 剑",
+                          "url":  "https://bkimg.cdn.bcebos.com/smart/359b033b5bb5c9ea5f8cc8cbda39b6003af3b39f-bkimg-process,v_1,rw_1,rh_1,maxl_400,pad_1?x-bce-process=image/format,f_auto"
+                      },
+                      {
+                          "file":  "images/cn-series/shaonian/shaonian_08.jpg",
+                          "weapon":  "Vũ khí kiếm hiệp (剑 · 扇)",
+                          "query":  "少年歌行 动画 武器 剑",
+                          "url":  "http://n.sinaimg.cn/sinacn20118/594/w1280h914/20190613/1f52-hymscpp8733972.jpg"
+                      }
+                  ]
+    }
+]
+;
+let activeId = 'all';
+
+function renderTabs() {
+  const total = SERIES.reduce((s, x) => s + x.items.length, 0);
+  const tabs = [{ id: 'all', label: `Tất cả 10 bộ (${total})` }].concat(
+    SERIES.map(s => ({ id: s.id, label: `${s.name.split('(')[0].trim()} (${s.items.length})` }))
+  );
+  document.getElementById('tabs').innerHTML = tabs.map(t =>
+    `<button class="tab ${activeId===t.id?'active':''}" onclick="setSeries('${t.id}')">${t.label}</button>`
+  ).join('');
+}
+
+function setSeries(id) {
+  activeId = id;
+  renderTabs();
+  renderMain();
+}
+
+function renderMain() {
+  const list = activeId === 'all' ? SERIES : SERIES.filter(s => s.id === activeId);
+  document.getElementById('main').innerHTML = list.map(s => `
+    <section class="section">
+      <div class="sec-head">
+        <h2>${s.name}</h2>
+        <span class="badge">${s.type}</span>
+        <span class="badge">${s.items.length} ảnh</span>
+      </div>
+      <div class="grid">
+        ${s.items.map(it => `
+          <div class="card" onclick="openModal('${it.file}', '${(s.name.split('(')[0].trim() + ' — ' + it.weapon).replace(/'/g,"\\'")}')">
+            <div class="img-wrap"><img src="${it.file}" loading="lazy" alt="${it.weapon}"></div>
+            <div class="meta">
+              <span>${it.weapon}</span>
+              <a href="${it.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ảnh gốc</a>
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </section>
+  `).join('');
+}
+
+function openModal(src, cap) {
+  document.getElementById('modalImg').src = src;
+  document.getElementById('modalCaption').textContent = cap;
+  document.getElementById('modalBg').classList.add('open');
+}
+function closeModal() {
+  document.getElementById('modalBg').classList.remove('open');
+}
+window.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+renderTabs();
+renderMain();
+</script>
+</body>
+</html>
